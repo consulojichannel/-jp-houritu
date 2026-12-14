@@ -1,0 +1,41 @@
+{
+ "平成二十五年法律第百六号": {
+  "sha256": "9f88b5fb92645e32fd7ae7f45c1725dc431d7b036d8540673b4009b9cbc0b756",
+  "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/18520131213106.htm",
+  "title": "中国残留邦人等の円滑な帰国の促進及び永住帰国後の自立の支援に関する法律の一部を改正する法律",
+  "heads": [
+   "S2",
+   "S3"
+  ],
+  "coordinates": [
+   "S2/2",
+   "S2/3",
+   "S3/1",
+   "S2/1"
+  ]
+ },
+ "平成二十四年法律第三十号": {
+  "sha256": "a87662ed97bba6f18601bcf0b72d10c6ff90c5fa29746803d0cf1f72e1ffaca0",
+  "url": "https://www.shugiin.go.jp/Internet/itdb_housei.nsf/html/housei/18020120508030.htm",
+  "title": "郵政民営化法等の一部を改正する等の法律",
+  "heads": [
+   "3"
+  ],
+  "coordinates": [
+   "3/1"
+  ]
+ },
+ "平成二十四年法律第十六号": {
+  "sha256": "5a9c1313d4533eb6881555f4b8f93e69c0d0fe36cfcc8e678c3bdfb709892385",
+  "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/18020120331016.htm",
+  "title": "租税特別措置法等の一部を改正する法律",
+  "heads": [
+   "1",
+   "S33"
+  ],
+  "coordinates": [
+   "1/1",
+   "S33/1"
+  ]
+ }
+}
