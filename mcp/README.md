@@ -2,7 +2,7 @@
 
 条文をつなぎ、法の歴史を読み解く。
 
-[追加調査の版別内訳](https://github.com/consulojichannel/-jp-houritu/blob/main/research/sweep/FIFTYSIX.md) ／ 「制定時のみ」は制定原文の条番号を確認した記録です。項号を照合できた例もあります。現行の先は未確定です。
+[追加調査の版別内訳](https://github.com/consulojichannel/-jp-houritu/blob/main/research/sweep/FIFTYSEVEN.md) ／ 「制定時のみ」は制定原文の条番号を確認した記録です。項号を照合できた例もあります。現行の先は未確定です。
 
 [調査ワークスペース](https://consulojichannel.github.io/-jp-houritu/desk.html) ／ [未解決293,419行の全件照合](https://github.com/consulojichannel/-jp-houritu/tree/main/research/sweep) ／ [Vaultの使い方とZIP](https://github.com/consulojichannel/-jp-houritu/blob/main/VAULT.md)
 
@@ -54,4 +54,4 @@ law と target はIDまたは法令名部分一致。厳密な識別にはIDを�
 
 [データ辞書と限界](../research/README.md) ／ [調査台帳](../research/INDEX.md) ／ [調査室](https://consulojichannel.github.io/-jp-houritu/research.html)
 
-第56次を含む再照合。対象は初版未解決293,419行。「制定時のみ」9,017行は収録版の先IDが未確定。例は JP261214-002633。番号表の所属は適用時期の判断を含みません。
+第57次を含む再照合。対象は初版未解決293,419行。「制定時のみ」9,034行は収録版の先IDが未確定。例は JP261214-002633。番号表の所属は適用時期の判断を含みません。
