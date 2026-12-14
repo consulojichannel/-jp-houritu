@@ -1,0 +1,11 @@
+{
+  "distinct": 99731,
+  "distinctIncludingRelative": 104631,
+  "laws": 5918,
+  "rows": 593804,
+  "addedRows": 455699,
+  "addedPairs": 92032,
+  "relativeRows": 22158,
+  "sha256": "838c28db0a9e17993168cedc9a031954b183d872f6ce70f1a7fba0d7d0a9d905",
+  "db": "415d661124390aa5e49dfba687f4fe2b3ced8d09f6f60aa770431380213e418f"
+}
