@@ -1,0 +1,72 @@
+{
+ "平成二十四年法律第六十三号": {
+  "sha256": "f3e13319be00baed555a15937f1a75e701e26ac058f9908d7e462fc9a7e282e8",
+  "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/18020120822063.htm",
+  "title": "被用者年金制度の一元化等を図るための厚生年金保険法等の一部を改正する法律",
+  "heads": [
+   "4",
+   "1"
+  ],
+  "coordinates": [
+   "4/1",
+   "1/1"
+  ]
+ },
+ "平成二十五年法律第六十三号": {
+  "sha256": "4789ff3a5fd62ebaf7e48149f00961eec4315293347ed9f0a52434cfc31713fb",
+  "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/18320130626063.htm",
+  "title": "公的年金制度の健全性及び信頼性の確保のための厚生年金保険法等の一部を改正する法律",
+  "heads": [
+   "S86",
+   "1",
+   "S5",
+   "S61"
+  ],
+  "coordinates": [
+   "S86/1",
+   "1/1",
+   "S5/1",
+   "S61/1",
+   "S61/3"
+  ]
+ },
+ "平成六年法律第九十五号": {
+  "sha256": "dfa80abbf519934742611987885a45b60486c76ce47a2bb24cbd7f35ad3e1348",
+  "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/13119941109095.htm",
+  "title": "国民年金法等の一部を改正する法律",
+  "heads": [
+   "S23",
+   "S21"
+  ],
+  "coordinates": [
+   "S23/1",
+   "S21/1"
+  ]
+ },
+ "平成十二年法律第十八号": {
+  "sha256": "cc1152e30b792a10999748b6cdbc31ec73fd7e44926b3bf8677e6a3e426714cd",
+  "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/h147018.htm",
+  "title": "国民年金法等の一部を改正する法律",
+  "heads": [
+   "S20",
+   "S24"
+  ],
+  "coordinates": [
+   "S20/1",
+   "S20/1/1",
+   "S20/2",
+   "S24/2"
+  ]
+ },
+ "平成八年法律第八十二号": {
+  "sha256": "775d10062a0b45cf0feb1cf6a0ff99fad365c99348fcff4bf0ed132e48bb62cf",
+  "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/13619960614082.htm",
+  "title": "厚生年金保険法等の一部を改正する法律",
+  "heads": [
+   "S47"
+  ],
+  "coordinates": [
+   "S47/1"
+  ]
+ }
+}
