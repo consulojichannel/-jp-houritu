@@ -1,4 +1,4 @@
-"""Run at a checkout root with Playwright + Chrome. No real Issue submission."""
+﻿"""Run at a checkout root with Playwright + Chrome. No real Issue submission."""
 import sys,json,gzip,collections,hashlib,urllib.parse as url,threading,subprocess,tempfile,re
 from pathlib import Path
 from http.server import SimpleHTTPRequestHandler,ThreadingHTTPServer
@@ -123,7 +123,7 @@ def browser():
   p.goto(base)
   check('入口の片方が初期画面外','320×640',True,all(get(x).bounding_box()['y']+get(x).bounding_box()['height']<640 for x in ('#challengeGo','#filesGo')))
   check('パズル前に重いデータ取得','初回表示',0,sum('/data/' in x for x in calls))
-  get('#challengeGo').tap()
+  get('#challengeGo').tap();get('#levels button').first.wait_for(state='visible')
   check('難易度ボタンが小さい','縦持ち',True,min(x.bounding_box()['height'] for x in get('#levels button').all())>=44)
   check('問を難度間で重複させる','deck',30,p.evaluate('new Set(deck.map(x=>x.id)).size'))
   check('上級でも単純照合だけ','上級10問',10,p.evaluate('courses[2].filter(x=>x.history.length||x.court||x.id===675).length'))

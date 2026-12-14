@@ -1,6 +1,6 @@
-﻿'use strict'
+'use strict'
 const $=id=>document.getElementById(id),esc=x=>String(x??'').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;').replaceAll("'","&#39;")
-const zip='https://github.com/consulojichannel/-jp-houritu/releases/download/vault-20261214-r2/laws-',hub='https://github.com/consulojichannel/-jp-houritu/'
+const zip='https://github.com/consulojichannel/-jp-houritu/releases/download/vault-20261214-r4/laws-',hub='https://github.com/consulojichannel/-jp-houritu/'
 const ext=(u,n)=>'<a href="'+esc(u)+'" target="_blank" rel="noopener noreferrer">'+esc(n)+' ↗</a>'
 const id=i=>'JP261214-'+String(i).padStart(6,'0'),num=n=>(n.startsWith('S')?'附則 ':'')+'第'+n.replace(/^S/,'').replaceAll('_','の')+'条'
 const cache=new Map()
@@ -15,7 +15,12 @@ function load(n){
  }
  return cache.get(n)
 }
-let C,I,F,U,N,K,S,active,tag='',tabs=[],saved=[],compare=false,serial=0
+function applyFurther(u,z,keys){
+ const map=new Map(keys.map((k,i)=>[k,i]))
+ for(const [i,v] of Object.entries(z))u[i]=[map.get(v.先)??-1,v.結果,v.附則,v.方式]
+}
+function patched(d,z){return z?{...d,...z,規則:z.方式,比較のみ:[],追加確認:'確認したのは'+z.照合版+'の番号表です。適用時点や文意は未確定です。'}:d}
+let Z,C,I,F,U,N,K,S,active,tag='',tabs=[],saved=[],compare=false,serial=0
 const title=k=>C[k]?.title||'未特定',short=(s,n=20)=>s.length>n?s.slice(0,n)+'…':s
 function row(i){let [x,s,y,t,v,w]=I.rows[i-1],st=S[v];if(U[i])[y,st,w]=U[i];return [K[x],s,K[y],(w?'S':'')+t,st]}
 function key(k,n){return k+(n?'/'+n:'')}
@@ -83,7 +88,7 @@ function graph(v,refs){
  }
 }
 async function note(v){
- if(v==='vault')return {text:'<div class=tag>DOWNLOAD　／　2026.12.14</div><h1>手元の保管庫で読む</h1><p>ZIPを展開し、Obsidian の「フォルダを保管庫として開く」で「法譜」を選び、入口.md を開きます。プラグインは不要です。</p><h2>全件版</h2>'+ext(zip+'full.zip','全件版 ZIP　104.6 MB')+'<p>9,003法令・262,078条見出し・887,430参照と再照合、判例2件。30,425ファイルのため初回索引作成に時間がかかります。</p><h2>軽量版</h2>'+ext(zip+'lite.zip','軽量版 ZIP　7.8 MB')+'<p>法令・出典索引と判例のみ。条文や調査記録はサイトまたは全件版で確認してください。</p>'+ext(hub+'blob/main/VAULT.md','検査記録・利用方法'),refs:[id(674),id(535)],back:[]}
+ if(v==='vault')return {text:'<div class=tag>DOWNLOAD　／　2026.12.14</div><h1>手元の保管庫で読む</h1><p>ZIPを展開し、Obsidian の「フォルダを保管庫として開く」で「法譜」を選び、入口.md を開きます。プラグインは不要です。</p><h2>全件版</h2>'+ext(zip+'full.zip','全件版 ZIP')+'<p>9,003法令・262,078条見出し・887,430参照と再照合、判例2件。30,425ファイルのため初回索引作成に時間がかかります。</p><h2>軽量版</h2>'+ext(zip+'lite.zip','軽量版 ZIP')+'<p>法令・出典索引と判例のみ。条文や調査記録はサイトまたは全件版で確認してください。</p>'+ext(hub+'blob/main/VAULT.md','検査記録・利用方法'),refs:[id(674),id(535)],back:[]}
  const record=kind(v)===1,judgment=kind(v)===3,i=record?+v.slice(-6):0
  const [k,s,b,t,st]=record?row(i):v.replace(/^case-/,'').split('/')
  const law=C[k],g=law.g,art=key(k,s),decision=F.cases[art],target=b?key(b,t):'',refs=[],[back,out]=edges(k,s)
@@ -91,11 +96,12 @@ async function note(v){
  const u='https://laws.e-gov.go.jp/law/'+k+'/'+law.rev.slice(16)+(anc[k][s]?'#'+anc[k][s][0]:'')
  let text='<div class=tag>'+['条文','調査ノート','法令','関連判例'][kind(v)]+'　／　'+esc(record?v:law.kind)+'</div><h1>'+esc(title(k))+' '+(s?num(s):'')+'</h1>'
  if(record){
-  const r=(await load('e'+g))[k].find(x=>x[0]===i),d=U[i]?(await load('sweep'+Math.floor(i/10000)))[i]:null
+  const r=(await load('e'+g))[k].find(x=>x[0]===i),d=U[i]?patched((await load('sweep'+Math.floor(i/10000)))[i],Z[i]):null
   refs.push(art,target,k,b)
   text+='<span class=chip>'+st+'</span> '+(d?'初版未解決・再照合':'初版の機械判定')+'<h2>参照元 → 参照先</h2>'+link(art)+' → '+(b?link(target):'法令未確定 '+num(t))
   text+='<div class=doc>'+esc(d?.前後||r[4])+'</div><h2>照合の根拠</h2><p>'+esc(d?d.規則+' ／ '+d.根拠:r[7]+' ／ '+(r[8]||F.notes[i]?.finding||''))+'</p>'
   if(d)text+='<p>'+esc(d.追加確認)+'</p>'
+  if(Z[i])text+=ext(Z[i].先出典,Z[i].照合版+' '+(Z[i].先名称||Z[i].先題名||Z[i].先法令名)+' '+(Z[i].先番号||''))
   if(N[i])text+='<p>'+esc(N[i][0])+'</p>'+ext(N[i][1],'個別資料')
   text+='<p class=meta>番号の一致は、引用先の解釈や法的な正否を確定しません。</p><a href="research.html#'+v+'">根拠・年表・誤りの報告 →</a>'
  }else if(judgment){
@@ -122,7 +128,7 @@ function timeline(el,h){
 async function openNote(){
  const ticket=++serial
  active=location.hash.slice(1)||id(674)
- if(!valid(active)){active=id(674);$('notice').textContent='IDを確認してください。民法施行法93条を表示します。'}else $('notice').textContent=''
+ if(!valid(active)){active=id(674);$('notice').textContent='IDを確認してください。民法施行法93条を表示します。'}else $('notice').textContent='ノートを読込中…'
  if(!tabs.includes(active))tabs.push(active)
  if(tabs.length>12)tabs.shift()
  pane('writer');bookmarks()
@@ -130,8 +136,10 @@ async function openNote(){
  $('tabs').querySelector('.active').scrollIntoView({block:'nearest',inline:'nearest'})
  const prev=tabs.filter(k=>k!==active).at(-1)
  $('compare').textContent=compare?'単独で読む':'並べて読む'
+ $('pages').setAttribute('aria-busy','true')
  const items=await Promise.all((compare&&prev?[active,prev]:[active]).map(note))
  if(ticket!==serial)return
+ $('pages').removeAttribute('aria-busy');$('notice').textContent=''
  $('pages').className=items.length>1?'twin':''
  $('pages').innerHTML=items.map(a=>'<article>'+a.text+'</article>').join('')
  $('pages').querySelectorAll('article').forEach((el,i)=>{if(el.querySelector('.timeline'))timeline(el.querySelector('.timeline'),items[i].history)})
@@ -143,8 +151,8 @@ async function openNote(){
 }
 function fail(){$('notice').textContent='読込に失敗しました。接続とIDを確認し再読み込みしてください。'}
 window.addEventListener('unhandledrejection',fail)
-Promise.all(['catalog','register','findings','sweepindex','sweepnotes'].map(load)).then(([c,i,f,u,n])=>{
- C=c.laws;I=i;F=f;U=u;N=n;K=i.keys;S=Object.keys(i.states);tabs=[id(674),id(535)]
+Promise.all(['catalog','register','findings','sweepindex','sweepnotes','recheck'].map(load)).then(([c,i,f,u,n,z])=>{
+ C=c.laws;I=i;F=f;U=u;N=n;K=i.keys;Z=z;applyFurther(U,Z,K);S=Object.keys(i.states);tabs=[id(674),id(535)]
  try{saved=JSON.parse(localStorage.getItem('law-notes1')||'[]').filter(valid)}catch{}
  $('special').innerHTML=[id(674),id(535),id(64617),...Object.keys(F.cases).map(k=>'case-'+k)].map(k=>link(k)).join('')
  tree();window.onhashchange=openNote
