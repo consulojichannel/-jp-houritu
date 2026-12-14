@@ -136,36 +136,38 @@ header{padding:12px max(4%,calc((100% - 1100px)/2));gap:10px}
  #play{padding-top:12px}
 }
 
+#levels,.gate{display:flex;gap:8px;margin:8px auto}#levels button,.gate a{flex:1;font-size:16px;min-height:48px;padding:8px 4px;color:#a9dfdb;text-align:center;border:1px solid #3e6971;border-radius:10px}#levels button[aria-pressed=true]{background:#80e9d7;color:#0a2330;font-weight:bold}.gate a:first-child{flex:4;background:#173548}.gate{margin-bottom:20px}#levelNote{color:#bdd8df}#play details{overflow-wrap:anywhere}#play a{display:inline-block;padding:11px 6px;overflow-wrap:anywhere}#play #sources,#play #feedback{display:block}#play #sources p,#feedback p{font-size:15px;line-height:1.8}#play progress{width:85px;accent-color:#8ae1d0}#play .startline{flex-wrap:wrap}#play .answers button{white-space:normal;overflow-wrap:anywhere;min-width:0;padding:8px}#play #from{min-width:0;overflow-wrap:anywhere}#play .stamp{flex-shrink:0}#play .desk{scroll-margin-top:80px}#play summary{min-height:46px;cursor:pointer}#play [hidden]{display:none!important}@media(max-width:500px){#levels button,.gate a,#play .answers button{font-size:15px}#play progress{width:48px}.gate{margin-bottom:8px}#levels{gap:4px}#play .startline{font-size:13px}#play .score{font-size:12px}}
 </style>
 <header><svg width="40" height="40" viewBox="0 0 40 40"><g stroke="#72e9d2" fill="none"><ellipse cx="20" cy="20" rx="18" ry="9" transform="rotate(-38 20 20)"/><ellipse cx="20" cy="20" rx="18" ry="9" transform="rotate(38 20 20)"/></g><circle cx="20" cy="20" r="4" fill="#72e9d2"/><circle cx="34" cy="10" r="3" fill="#ffac91"/></svg><h1>法令星図</h1><button id=mode class="push hero">自由探索へ ↗</button></header>
 
 <div id="play">
 <div class="shell">
-<div class="lead"><div><h2>法律の<span>バグ</span>を探せ</h2><p class="lede">条文の中に、いまは見つからない番号がある。<br>明治の手がかりから、民法をたどろう。</p></div>
+<div class="gate"><a href="research.html" id="library">調査室で検索 →</a><a href="https://github.com/consulojichannel/-jp-houritu/tree/main/mcp">MCP</a></div><div class="lead"><div><h2>法律の<span>バグ</span>を探せ</h2><p class="lede">条文の中に、いまは見つからない番号がある。<br>3つの難易度、全30問。引用から改正の跡をたどろう。</p></div>
 <svg class="headart" viewBox="0 0 224 112" aria-hidden="true"><g fill="none" stroke="#589298"><path d="M9 80 59 23 112 60 164 13 213 50 166 95 59 23"/><ellipse cx="117" cy="56" rx="100" ry="25" transform="rotate(-16 117 56)"/></g><g fill="#76ebd6"><circle cx="9" cy="80" r="4"/><circle cx="59" cy="23" r="7"/><circle cx="164" cy="13" r="4"/><circle cx="213" cy="50" r="5"/><circle cx="166" cy="95" r="3"/></g><circle cx="112" cy="60" r="27" stroke="#ffca91" stroke-width="3" fill="#0b2531"/><path d="m132 80 23 23" stroke="#ffca91" stroke-width="7" stroke-linecap="round"/><text x="112" y="70" text-anchor="middle" fill="#ffca91" font-size="30">?</text></svg></div>
-<div class="startline"><div class="progress" id="progress"></div><div class="score" id="score"></div></div>
-<div class="case">
+<div id=levels role=group aria-label="難易度"><button></button><button></button><button></button></div>
+<p id=levelNote></p><div class="startline"><div class="progress" id="progress"></div><div class="score" id="score"></div></div>
+<div id=summaryGame hidden><h3 id=endText></h3><button id=repeat>この難易度をもう一度</button></div><div id=challenge><div class="case">
 <div class="paper"><div class="folio"><span id="from"></span><span class="stamp">原文</span></div>
-<blockquote id="excerpt"></blockquote><p class="footnote">色の付いた番号を手がかりにしよう。</p></div>
+<blockquote id="excerpt"></blockquote><p class="footnote">引用周辺の抜粋。色の付いた部分が手がかり。</p></div>
 <div class="desk" id="desk">
-<div class="kicker">照合先　民法本則 ・ 2026年12月14日版</div>
+<div class="kicker">法令照合 ・ 2026年12月14日基準</div>
 <h3 class="question" id="question"></h3>
-<div class="tools" id="tools"><button id="clue" aria-expanded="false" aria-controls="hinttext">ヒントを見る</button><button id="skip">保留して解説へ</button></div>
+<details id=brief></details><div class="tools" id="tools"><button id="clue" aria-expanded="false" aria-controls="hinttext">ヒントを見る</button><button id="skip">保留して解説へ</button></div>
 <p class="hinttext" id="hinttext" hidden></p>
 <div class="answers" id="answers"><button id="yes">ある</button><button id="no">ない</button></div>
 <div id="outcome" role="status" hidden></div>
 </div></div>
-<p class="caution">判定するのは条番号の有無だけです。番号が見つからなくても、法律の誤りとは限りません。保留は採点しません。</p>
+</div><p class="caution">進捗はこの端末に保存します。番号が見つからなくても、法律の誤りとは限りません。保留は採点しません。</p>
 <div id="after" class="after" hidden>
 <h3 id="explainTitle"></h3><p id="reason"></p><div id="evidence" class="evidence"></div>
 <div class="sourcebox" id="sources"></div>
 <details id="history"><summary>誰がつくった？　立法の経緯をたどる</summary>
 <p class="note" id="role"></p><p class="note">リンクは該当コマや発言へ移動します。端末により先頭や発言冒頭で止まった場合は、記載した番号・目印を探してください。</p><ol class="trail" id="trail"></ol>
 <p class="note">記録で確かめたのは提出・説明・改正の経過です。発言者が条文を書いた、あるいは特定の人に責任があるとは判断できません。</p></details>
-<div class="actions"><button class="hero" id="nextCase">次の問題へ →</button><button id="openCase">この条文を星図で調べる</button></div>
+<div id=feedback></div><div class="actions"><button class="hero" id="nextCase">次の問題へ →</button><button id="openCase">この条文を星図で調べる</button></div>
 </div>
 </div></div>
-<div id="explore" hidden><nav><button id=home>施行法 93条へ</button><input aria-label="法令名検索" id=q type=search placeholder="全9,003法令を名称・法令IDで検索"><select id=kind><option value="">全種別</option></select><select aria-label="検索結果" id=results></select><button id=go>表示</button><button id=missing class=pink>全法令の不存在候補</button></nav>
+<div id="explore" hidden><nav><a href="research.html">調査室へ</a><button id=home>施行法 93条へ</button><input aria-label="法令名検索" id=q type=search placeholder="全9,003法令を名称・法令IDで検索"><select id=kind><option value="">全種別</option></select><select aria-label="検索結果" id=results></select><button id=go>表示</button><button id=missing class=pink>全法令の不存在候補</button></nav>
 <div id=stats></div>
 <details id="review" style="margin:14px 3vw;border:1px solid #254254;background:#102737;padding:12px 18px;border-radius:12px"><summary style="cursor:pointer;color:#72e9d2" id="summary">再検証の内訳</summary><div id="audit"></div></details><main><section><div class=pad><div class=bar><small id=meta></small><a id=origin class=push target=_blank>e-Gov 原文 ↗</a></div><h2 id=title></h2><div class=bar><small id=legend></small><button id=touchmode aria-pressed=false>3Dを指で回す</button><button id=rotate class=push>回転を開始</button></div></div>
 <div class=space><canvas id=sky></canvas><small class=hint>点を選んで移動 ・ 指で回すには上のボタンをオン</small></div>
@@ -264,7 +266,7 @@ async function edges(){let ticket=++seq;$('scope').textContent=globalMode?'全�
 $('pager').innerHTML='<button id=prev>←</button> '+(a.length?(offset+1)+'–'+(offset+Math.min(50,a.length)):'0')+' 件 <button id=next>→</button>';$('prev').disabled=!offset;$('next').disabled=a.length<=50;$('prev').onclick=()=>{offset-=50;edges()};$('next').onclick=()=>{offset+=50;edges()};document.querySelectorAll('.row').forEach(el=>el.onclick=()=>detail(el));document.querySelector('.row')?.click()}
 let chosen=0
 async function detail(el){let token=++chosen;document.querySelector('.selected')?.classList.remove('selected');el.classList.add('selected');let r=await api({op:'detail',rid:el.dataset.id});if(token!==chosen||!el.isConnected)return
-$('detail').innerHTML='<div class=bar><h3>原文と照合結果</h3><span class="badge '+(r.proved||r.native?'mint':'muted')+'">'+(r.proved?'Lean 4 証明済み・decide':r.native?'Lean 4 証明済み・native_decide':'Lean 未検証')+'</span></div><p class=mint>'+esc(r.rule)+'　'+esc(r.layer)+'</p><small>'+esc(r.evidence||'')+'</small>'+[[r.source,r.s],[r.target,r.t]].map(([l,n],i)=>l?'<hr><small>'+(i?'参照先':'参照元')+'　'+l.rev+'</small><p>'+esc(l.title)+' '+(i&&r.layer==='附則'?'附則':'')+fmt(n)+'</p><a target=_blank href="'+l.url+'">e-Gov ↗</a><button onclick="load(\''+l.id+'\')">中心にする</button><div class=text>'+esc(l.body??(r.state==='不存在候補'?'採用版の索引に該当番号なし':'条番号未確認'))+'</div>':'<p>参照先法令を特定できません。</p>').join('')}
+$('detail').innerHTML='<a href="research.html#'+stable(r.rid)+'">調査記録・引用・報告 ↗</a><div class=bar><h3>原文と照合結果</h3><span class="badge '+(r.proved||r.native?'mint':'muted')+'">'+(r.proved?'Lean 4 証明済み・decide':r.native?'Lean 4 証明済み・native_decide':'Lean 未検証')+'</span></div><p class=mint>'+esc(r.rule)+'　'+esc(r.layer)+'</p><small>'+esc(r.evidence||'')+'</small>'+[[r.source,r.s],[r.target,r.t]].map(([l,n],i)=>l?'<hr><small>'+(i?'参照先':'参照元')+'　'+l.rev+'</small><p>'+esc(l.title)+' '+(i&&r.layer==='附則'?'附則':'')+fmt(n)+'</p><a target=_blank href="'+l.url+'">e-Gov ↗</a><button onclick="load(\''+l.id+'\')">中心にする</button><div class=text>'+esc(l.body??(r.state==='不存在候補'?'採用版の索引に該当番号なし':'条番号未確認'))+'</div>':'<p>参照先法令を特定できません。</p>').join('')}
 $('home').onclick=()=>load(A,'93');$('go').onclick=()=>load($('results').value);$('results').onchange=$('go').onclick;$('q').oninput=$('kind').onchange=search;$('q').onkeydown=e=>{if(e.key==='Enter')$('go').click()};$('now').onclick=current;$('missing').onclick=()=>{globalMode=true;$('rule').value='';$('filter').value='不存在候補';$('art').value='';offset=0;edges()};$('clear').onclick=()=>load(law.id);$('art').oninput=$('rule').onchange=$('filter').onchange=()=>{offset=0;edges()}
 const cv=$('sky'),ctx=cv.getContext('2d');let nodes=[],points=[],yaw=.35,pitch=-.24,zoom=1,drag,auto=false
 function graph(out,inc,past=false){
@@ -321,46 +323,1369 @@ function timeline(){
  const guide=['提出者：政府','是ハ法典調査會','此民法施行法ハ','明治三十一年六月十五日','家督相続を廃止し','提出者：内閣','応急措置法施行前に開始した相続','民事基本法令の制定']
  $('trail').innerHTML=years.map(([date,title,desc,url,label,extra])=>'<li><time>'+date+'</time><h4>'+title+'</h4><p>'+desc+'</p><small>目印　'+(guide[refs.findIndex(x=>x[0]===date)]||(date==='1898.06.04'?'第九十三條相續財產ノ管理人':['第千五十七條','第千七條','第千百三十二條'][stage]))+'</small><br>'+link(url,label)+(extra||'')+'</li>').join('')
 }
-let stage=0,hits=0,tries=0,answered=false,opened=false
-function statusLine(){
- $('score').textContent='正解 '+hits+' ／ 採点 '+tries+' 問'
- $('progress').innerHTML='<span class="kicker">第'+(stage+1)+'問 / 全3問</span>'+cases.map((x,i)=>'<i class="'+(i<=stage?'on':'')+'"></i>').join('')
+const hub='https://github.com/consulojichannel/-jp-houritu',siteRoot='https://consulojichannel.github.io/-jp-houritu/',revision='3b459812eeb7c9d3a8e1861a902792ab3c2be3a0'
+const stable=i=>'JP261214-'+String(i).padStart(6,'0')
+const numLabel=n=>{if(!n)return '不明';let [a,...rest]=String(n).split('_');return '第'+a+'条'+rest.map(x=>'の'+x).join('')}
+const ext=(u,x)=>'<a href="'+String(u).replaceAll('&','&amp;').replaceAll('"','%22')+'" target="_blank" rel="noopener noreferrer">'+esc(x)+' ↗</a>'
+
+function reports(i,a,s,b,t,name,target,file,layer='本則'){
+ const id=stable(i),path=file||'data/register.bin',u=siteRoot+'research.html#'+id
+ const cut=x=>x.length>18?x.slice(0,18)+'…':x
+ const label=cut(name)+' '+numLabel(s)+' → '+cut(target||'未特定')+' '+(layer==='附則'?'附則':'')+numLabel(t)
+ const text=id+' ／ 2026-12-14 ／ '+revision+'\n'+label+'\n'+a+' → '+(b||'未特定')+'\n'+u+'\n'+hub+'/blob/'+revision+'/'+path+'\n\n誤りの箇所：\n修正案：\n根拠・出典：\n\n公開投稿です。個人情報を書かないでください。'
+ const params=new URLSearchParams({title:'['+id+'] '+label,body:text})
+ return '<div class="recordlinks">'+ext(u,id+' 個別記録')+ext(hub+'/blob/main/'+path,file?'GitHub 台帳':'全件索引')+ext(hub+'/blob/'+revision+'/'+path,'引用用・版固定')+ext(hub+'/commits/main/'+path,'変更履歴')+ext(hub+'/issues?q=is%3Aissue%20'+id,'既存Issueを確認')+ext(hub+'/issues/new?'+params,'調査結果の誤りを報告')+'<p>Issue は公開投稿です。ログインが必要です。個人情報は書かないでください。</p></div>'
+}
+function courtLinks(c){
+ return c?'<h3>関連裁判例</h3><b>'+esc(c.事件)+'</b><p>'+esc(c.判断)+'</p><p>'+esc(c.関係)+'</p>'+ext(c.事件概要,'事件概要')+ext(c.判断箇所,'判断 '+c.判断箇所.split('=')[1]+'頁'):''
+}
+
+let stage=0;const deck=[
+ {
+  "id": 674,
+  "level": 0,
+  "needle": "民法第千五十七条",
+  "q": "この版の民法に、第1057条はある？",
+  "options": [
+   "ある",
+   "ない"
+  ],
+  "answer": 1,
+  "hint": "千五十七は1057。本則の最後は1050条。",
+  "why": "明治の民法には公告を扱う1057条があった。今の番号表だけから施行法の誤りとは言えない。",
+  "src": "131AC0000000011",
+  "s": "93",
+  "dst": "129AC0000000089",
+  "t": "1057",
+  "statement": "相続財産ノ管理人カ民法第千五十七条ノ規定ニ依リ為スヘキ公告ハ裁判所カ同法第千五十八条ノ規定ニ依リ為スヘキ公告ト同一ノ方法ヲ以テ之ヲ為スコトヲ要ス",
+  "fromTitle": "民法施行法",
+  "toTitle": "民法",
+  "source": [
+   "https://laws.e-gov.go.jp/law/131AC0000000011/20251001_505AC0000000053#Mp-Ch_6-At_93",
+   "93"
+  ],
+  "target": [
+   "https://laws.e-gov.go.jp/law/129AC0000000089/20260624_508AC0000000045#Mp-Pa_5-Ch_10-At_1050",
+   "近傍 第1050条（参照先そのものではない）"
+  ],
+  "status": "不存在候補",
+  "proof": "Lean 4 native_decide による採用番号表の分類のみ",
+  "sample": "",
+  "history": [
+   [
+    "2016-10-13",
+    "033c9a76124cd9208604291e97038e1ffcf71592",
+    "129AC0000000089_20161013_428AC1000000027",
+    "成年後見の事務の円滑化を図るための民法及び家事事件手続法の一部を改正する法律",
+    "見出し未検出",
+    ""
+   ]
+  ],
+  "court": null
+ },
+ {
+  "id": 672,
+  "level": 0,
+  "needle": "民法第千七条",
+  "q": "民法1007条は今もある？",
+  "options": [
+   "ある",
+   "ない"
+  ],
+  "answer": 0,
+  "hint": "「千七」には百も十もない。末尾1050条より前だ。",
+  "why": "番号は残る。制定時の贈与に対し、今は遺言執行者の任務が書かれている。",
+  "src": "131AC0000000011",
+  "s": "90",
+  "dst": "129AC0000000089",
+  "t": "1007",
+  "statement": "民法第千七条及ヒ第千八条ノ規定ハ民法施行前ニ為シタル贈与ニモ亦之ヲ適用ス",
+  "fromTitle": "民法施行法",
+  "toTitle": "民法",
+  "source": [
+   "https://laws.e-gov.go.jp/law/131AC0000000011/20251001_505AC0000000053#Mp-Ch_6-At_90",
+   "90"
+  ],
+  "target": [
+   "https://laws.e-gov.go.jp/law/129AC0000000089/20260624_508AC0000000045#Mp-Pa_5-Ch_7-Se_4-At_1007",
+   "1007"
+  ],
+  "status": "存在",
+  "proof": "Lean 4 native_decide による採用番号表の分類のみ",
+  "sample": "遺言執行者が就職を承諾したときは、直ちにその任務を行わなければならない。\n遺言執行者は、その任務を開始したときは、遅滞なく、遺言の内容を相続人に通知しなければならない。",
+  "history": [
+   [
+    "2016-10-13",
+    "033c9a76124cd9208604291e97038e1ffcf71592",
+    "129AC0000000089_20161013_428AC1000000027",
+    "成年後見の事務の円滑化を図るための民法及び家事事件手続法の一部を改正する法律",
+    "見出しあり",
+    "##### 第千七条（遺言執行者の任務の開始）\n\n遺言執行者が就職を承諾したときは、直ちにその任務を行わなければならない。"
+   ],
+   [
+    "2019-07-01",
+    "95a702feb8f8a5cb89a2e1e0ff1450c38c8c2687",
+    "129AC0000000089_20190701_430AC0000000072",
+    "民法及び家事事件手続法の一部を改正する法律",
+    "見出しあり",
+    "##### 第千七条（遺言執行者の任務の開始）\n\n遺言執行者が就職を承諾したときは、直ちにその任務を行わなければならない。\n\n２ 遺言執行者は、その任務を開始したときは、遅滞なく、遺言の内容を相続人に通知しなければならない。"
+   ]
+  ],
+  "court": null
+ },
+ {
+  "id": 676,
+  "level": 0,
+  "needle": "民法第千百三十二条",
+  "q": "最初の番号は今の民法にある？",
+  "options": [
+   "ある",
+   "ない"
+  ],
+  "answer": 1,
+  "hint": "「乃至」は範囲。まず左端と1050を比べよう。",
+  "why": "1132は1050より大きい。当時の原本には遺留分に関する条文がある。",
+  "src": "131AC0000000011",
+  "s": "95",
+  "dst": "129AC0000000089",
+  "t": "1132",
+  "statement": "民法第千百三十二条乃至第千百三十六条及ヒ第千百三十八条乃至第千百四十五条ノ規定ハ民法施行前ニ為シタル贈与ニモ亦之ヲ適用ス",
+  "fromTitle": "民法施行法",
+  "toTitle": "民法",
+  "source": [
+   "https://laws.e-gov.go.jp/law/131AC0000000011/20251001_505AC0000000053#Mp-Ch_6-At_95",
+   "95"
+  ],
+  "target": [
+   "https://laws.e-gov.go.jp/law/129AC0000000089/20260624_508AC0000000045#Mp-Pa_5-Ch_10-At_1050",
+   "近傍 第1050条（参照先そのものではない）"
+  ],
+  "status": "不存在候補",
+  "proof": "Lean 4 native_decide による採用番号表の分類のみ",
+  "sample": "",
+  "history": [
+   [
+    "2016-10-13",
+    "033c9a76124cd9208604291e97038e1ffcf71592",
+    "129AC0000000089_20161013_428AC1000000027",
+    "成年後見の事務の円滑化を図るための民法及び家事事件手続法の一部を改正する法律",
+    "見出し未検出",
+    ""
+   ]
+  ],
+  "court": null
+ },
+ {
+  "id": 797,
+  "level": 0,
+  "needle": "砂防法第二条",
+  "q": "官報告示の引用先はどちら？",
+  "options": [
+   "砂防法2条",
+   "施行規程2条"
+  ],
+  "answer": 0,
+  "hint": "「第二条」の直前の名詞が決め手。",
+  "why": "規程が別の法律を名指ししている。指定する土地の根拠は砂防法2条。",
+  "src": "130IO0000000382",
+  "s": "1",
+  "dst": "130AC0000000029",
+  "t": "2",
+  "statement": "国土交通大臣ニ於テ砂防法第二条ニ依リ指定スル土地ハ官報ヲ以テ之ヲ告示スヘシ",
+  "fromTitle": "砂防法施行規程",
+  "toTitle": "砂防法",
+  "source": [
+   "https://laws.e-gov.go.jp/law/130IO0000000382/20100401_422CO0000000078#Mp-At_1",
+   "1"
+  ],
+  "target": [
+   "https://laws.e-gov.go.jp/law/130AC0000000029/20250601_504AC0000000068#Mp-Ch_1-At_2",
+   "2"
+  ],
+  "status": "存在",
+  "proof": "Lean 4 native_decide による採用番号表の分類のみ",
+  "sample": "砂防設備ヲ要スル土地又ハ此ノ法律ニ依リ治水上砂防ノ為一定ノ行為ヲ禁止若ハ制限スヘキ土地ハ国土交通大臣之ヲ指定ス",
+  "history": [],
+  "court": null
+ },
+ {
+  "id": 1,
+  "level": 0,
+  "needle": "第七条",
+  "q": "現行の民法7条に本文はある？",
+  "options": [
+   "ある",
+   "ない"
+  ],
+  "answer": 0,
+  "hint": "10条で取り消す審判の開始を探そう。",
+  "why": "7条には後見開始の審判がある。取消しを定める10条と読み比べられる。",
+  "src": "129AC0000000089",
+  "s": "10",
+  "dst": "129AC0000000089",
+  "t": "7",
+  "statement": "第七条に規定する原因が消滅したときは、家庭裁判所は、本人、配偶者、四親等内の親族、後見人（未成年後見人及び成年後見人をいう。以下同じ。）、後見監督人（未成年後見監督人及び成年後見監督人をいう。以下同じ。）又は検察官の請求により、後見開始の審判を取り消さなければならない。",
+  "fromTitle": "民法",
+  "toTitle": "民法",
+  "source": [
+   "https://laws.e-gov.go.jp/law/129AC0000000089/20260624_508AC0000000045#Mp-Pa_1-Ch_2-Se_3-At_10",
+   "10"
+  ],
+  "target": [
+   "https://laws.e-gov.go.jp/law/129AC0000000089/20260624_508AC0000000045#Mp-Pa_1-Ch_2-Se_3-At_7",
+   "7"
+  ],
+  "status": "存在",
+  "proof": "Lean 4 native_decide による採用番号表の分類のみ",
+  "sample": "精神上の障害により事理を弁識する能力を欠く常況にある者については、家庭裁判所は、本人、配偶者、四親等内の親族、未成年後見人、未成年後見監督人、保佐人、保佐監督人、補助人、補助監督人又は検察官の請求により、後見開始の審判をすることができる。",
+  "history": [],
+  "court": null
+ },
+ {
+  "id": 1160,
+  "level": 0,
+  "needle": "刑法第三百八十五条",
+  "q": "この版の刑法に385条はある？",
+  "options": [
+   "ある",
+   "ない"
+  ],
+  "answer": 1,
+  "hint": "「三百八十五」を十進数に直し、刑法の末尾を確認。",
+  "why": "水難救護法の引用を今の刑法へ機械的に結ぶと385条は見つからない。歴史上の同名法令との対応は別の課題。",
+  "src": "132AC0000000095",
+  "s": "35_1",
+  "dst": "140AC0000000045",
+  "t": "385",
+  "statement": "刑法第三百八十五条及第三百八十七条ノ規定ハ沈没品ニ亦之ヲ適用ス",
+  "fromTitle": "水難救護法",
+  "toTitle": "刑法",
+  "source": [
+   "https://laws.e-gov.go.jp/law/132AC0000000095/20250601_504AC0000000068#Mp-Ch_4-At_35_1",
+   "35_1"
+  ],
+  "target": [
+   "https://laws.e-gov.go.jp/law/140AC0000000045/20260521_507AC0000000039#Mp-Pa_2-Ch_40-At_264",
+   "近傍 第264条（参照先そのものではない）"
+  ],
+  "status": "不存在候補",
+  "proof": "Lean 4 native_decide による採用番号表の分類のみ",
+  "sample": "",
+  "history": [
+   [
+    "2016-06-23",
+    "a0c26a20438aa66e10ce118f91ef890836272f46",
+    "140AC0000000045_20160623_428AC0000000054",
+    "刑事訴訟法等の一部を改正する法律",
+    "見出し未検出",
+    ""
+   ]
+  ],
+  "court": null
+ },
+ {
+  "id": 904,
+  "level": 0,
+  "needle": "第五条第一項",
+  "q": "登録について引用された条は？",
+  "options": [
+   "船舶法1条",
+   "船舶法5条"
+  ],
+  "answer": 1,
+  "hint": "条と項は別の階層。",
+  "why": "第一項は第五条の中の位置。船舶法5条には登録に関する本文がある。",
+  "src": "132AC0000000046",
+  "s": "6_2",
+  "dst": "132AC0000000046",
+  "t": "5",
+  "statement": "第五条第一項ノ規定ニ依リ登録ヲ為シタル船舶ニ付所有者ノ変更アリタルトキハ新所有者ハ船舶国籍証書ノ書換ノ申請ヲ為シタル後ニ非ザレバ其船舶ヲ航行セシムルコトヲ得ズ\n但其事実ヲ知ルニ至ルマデノ間及其事実ヲ知リタル日ヨリ二週間内ハ此限ニ在ラズ",
+  "fromTitle": "船舶法",
+  "toTitle": "船舶法",
+  "source": [
+   "https://laws.e-gov.go.jp/law/132AC0000000046/20250601_504AC0000000068#Mp-At_6_2",
+   "6_2"
+  ],
+  "target": [
+   "https://laws.e-gov.go.jp/law/132AC0000000046/20250601_504AC0000000068#Mp-At_5",
+   "5"
+  ],
+  "status": "存在",
+  "proof": "Lean 4 native_decide による採用番号表の分類のみ",
+  "sample": "日本船舶ノ所有者ハ登記ヲ為シタル後船籍港ヲ管轄スル管海官庁ニ備ヘタル船舶原簿ニ登録ヲ為スコトヲ要ス\n前項ニ定メタル登録ヲ為シタルトキハ管海官庁ハ船舶国籍証書ヲ交付スルコトヲ要ス",
+  "history": [],
+  "court": null
+ },
+ {
+  "id": 926,
+  "level": 0,
+  "needle": "第四条",
+  "q": "後見人の登記の引用先は？",
+  "options": [
+   "商法4条",
+   "商法6条"
+  ],
+  "answer": 0,
+  "hint": "読んでいる条と指している条を区別しよう。",
+  "why": "6条は後見人の登記、4条は商人の定義。同じ法律内での参照だ。",
+  "src": "132AC0000000048",
+  "s": "6",
+  "dst": "132AC0000000048",
+  "t": "4",
+  "statement": "後見人が被後見人のために第四条の営業を行うときは、その登記をしなければならない。\n後見人の代理権に加えた制限は、善意の第三者に対抗することができない。",
+  "fromTitle": "商法",
+  "toTitle": "商法",
+  "source": [
+   "https://laws.e-gov.go.jp/law/132AC0000000048/20261202_508AC0000000090#Mp-Pa_1-Ch_2-At_6",
+   "6"
+  ],
+  "target": [
+   "https://laws.e-gov.go.jp/law/132AC0000000048/20261202_508AC0000000090#Mp-Pa_1-Ch_2-At_4",
+   "4"
+  ],
+  "status": "存在",
+  "proof": "Lean 4 native_decide による採用番号表の分類のみ",
+  "sample": "この法律において「商人」とは、自己の名をもって商行為をすることを業とする者をいう。\n店舗その他これに類似する設備によって物品を販売することを業とする者又は鉱業を営む者は、商行為を行うことを業としない者であっても、これを商人とみなす。",
+  "history": [],
+  "court": null
+ },
+ {
+  "id": 750,
+  "level": 0,
+  "needle": "第一条",
+  "q": "「物件」の参照番号は？",
+  "options": [
+   "刑法1条",
+   "通貨及証券模造取締法1条"
+  ],
+  "answer": 1,
+  "hint": "刑法という語が出る前の引用に注目。",
+  "why": "同じ法令の1条に物件の記述がある。没収の文脈で後から出る刑法とは分けて読む。",
+  "src": "128AC0000000028",
+  "s": "3",
+  "dst": "128AC0000000028",
+  "t": "1",
+  "statement": "第一条ニ掲ケタル物件ハ刑法ニ依リ没収スル場合ノ外何人ノ所有ヲ問ハス警察官ニ於テ之ヲ破毀スヘシ",
+  "fromTitle": "通貨及証券模造取締法",
+  "toTitle": "通貨及証券模造取締法",
+  "source": [
+   "https://laws.e-gov.go.jp/law/128AC0000000028/20250601_504AC0000000068#Mp-At_3",
+   "3"
+  ],
+  "target": [
+   "https://laws.e-gov.go.jp/law/128AC0000000028/20250601_504AC0000000068#Mp-At_1",
+   "1"
+  ],
+  "status": "存在",
+  "proof": "Lean 4 native_decide による採用番号表の分類のみ",
+  "sample": "貨幣、政府発行紙幣、銀行紙幣、兌換銀行券、国債証券及地方債証券ニ紛ハシキ外観ヲ有スルモノヲ製造シ又ハ販売スルコトヲ得ス",
+  "history": [],
+  "court": null
+ },
+ {
+  "id": 844,
+  "level": 0,
+  "needle": "民法第三十五条",
+  "q": "ただし書をたどる最初の条は？",
+  "options": [
+   "民法35条",
+   "民法4条"
+  ],
+  "answer": 0,
+  "hint": "括弧の中で最初に法令名が付く部分を読む。",
+  "why": "外国法人を示すのは民法35条1項ただし書。後に続く「第四条において同じ」は別の箇所だ。",
+  "src": "131AC0000000014",
+  "s": "2",
+  "dst": "129AC0000000089",
+  "t": "35",
+  "statement": "日本に事務所を設けた外国法人（民法第三十五条第一項ただし書に規定する外国法人に限る。第四条において同じ。）の登記の事務は、その事務所の所在地を管轄する法務局若しくは地方法務局若しくはこれらの支局又はこれらの出張所（第五条第一項から第三項までにおいて「法務局等」という。）が、登記所としてつかさどる。",
+  "fromTitle": "外国法人の登記及び夫婦財産契約の登記に関する法律",
+  "toTitle": "民法",
+  "source": [
+   "https://laws.e-gov.go.jp/law/131AC0000000014/20230401_503AC0000000061#Mp-At_2",
+   "2"
+  ],
+  "target": [
+   "https://laws.e-gov.go.jp/law/129AC0000000089/20260624_508AC0000000045#Mp-Pa_1-Ch_3-At_35",
+   "35"
+  ],
+  "status": "存在",
+  "proof": "Lean 4 native_decide による採用番号表の分類のみ",
+  "sample": "外国法人は、国、国の行政区画及び外国会社を除き、その成立を認許しない。\nただし、法律又は条約の規定により認許された外国法人は、この限りでない。\n前項の規定により認許された外国法人は、日本において成立する同種の法人と同一の私権を有する。\nただ",
+  "history": [],
+  "court": null
+ },
+ {
+  "id": 1042,
+  "level": 1,
+  "needle": "商法第四十七条",
+  "q": "商法47条の索引上の扱いは？",
+  "options": [
+   "番号なし",
+   "削除範囲内"
+  ],
+  "answer": 1,
+  "hint": "32条から500条を一つの見出しで表示している。",
+  "why": "32≦47≦500。削除範囲の中には入る。独立した見出しを探すだけでは区別できない。",
+  "src": "132AC0000000049",
+  "s": "23",
+  "dst": "132AC0000000048",
+  "t": "47",
+  "statement": "商法第四十七条ニ定メタル期間ハ商法施行前ニ本店ノ所在地ニ於テ設立ノ登記ヲ為シタル会社ニ付テハ其施行ノ日ヨリ之ヲ起算ス",
+  "fromTitle": "商法施行法",
+  "toTitle": "商法",
+  "source": [
+   "https://laws.e-gov.go.jp/law/132AC0000000049/20190401_430AC0000000029#Mp-At_23",
+   "23"
+  ],
+  "target": [
+   "https://laws.e-gov.go.jp/law/132AC0000000048/20261202_508AC0000000090#Mp-Pa_1-Ch_7-At_32:500",
+   "32:500"
+  ],
+  "status": "削除",
+  "proof": "Lean 4 native_decide による採用番号表の分類のみ",
+  "sample": "削除",
+  "history": [
+   [
+    "2016-04-01",
+    "c143b78f6aa53eabf6fd6eb5da630aef2a4ad31c",
+    "132AC0000000048_20160401_426AC0000000042",
+    "地方自治法の一部を改正する法律",
+    "削除表記",
+    "#### 第三十三条から第五百条まで\n\n削除"
+   ],
+   [
+    "2019-04-01",
+    "1053812d0656c4feceb3ea25c0cb7b6ad4d78fec",
+    "132AC0000000048_20190401_430AC0000000029",
+    "商法及び国際海上物品運送法の一部を改正する法律",
+    "削除表記",
+    "#### 第三十二条から第五百条まで\n\n削除"
+   ]
+  ],
+  "court": null
+ },
+ {
+  "id": 10709,
+  "level": 1,
+  "needle": "公証人法第六十二条ノ二",
+  "q": "除外されるのはどの単位？",
+  "options": [
+   "62条の2",
+   "62条2項"
+  ],
+  "answer": 0,
+  "hint": "「ノ」と「項」の位置に注目。",
+  "why": "枝番号を持つ別の条を除く書き方。今の番号表で62条そのものを見つけても答えにはならない。",
+  "src": "321IO0000000391",
+  "s": "6",
+  "dst": "141AC0000000053",
+  "t": "62_2",
+  "statement": "公証人法中商法第百六十七条の規定による定款の認証に関する規定（公証人法第六十二条ノ二を除く。）は、法第八条第二項の認証に、これを準用する。",
+  "fromTitle": "会社経理応急措置法施行令",
+  "toTitle": "公証人法",
+  "source": [
+   "https://laws.e-gov.go.jp/law/321IO0000000391/20201201_502CO0000000217#Mp-At_6",
+   "6"
+  ],
+  "target": [
+   "https://laws.e-gov.go.jp/law/141AC0000000053/20260624_508AC0000000046#Mp-Ch_5-Se_3-At_62",
+   "近傍 第62条（参照先そのものではない）"
+  ],
+  "status": "不存在候補",
+  "proof": "Lean 4 native_decide による採用番号表の分類のみ",
+  "sample": "",
+  "history": [
+   [
+    "2013-01-01",
+    "91a02a379fad1a663e0c1871f9cc942606816418",
+    "141AC0000000053_20130101_423AC0000000053",
+    "",
+    "見出しあり",
+    "### 第六十二条ノ二\n\n会社法第三十条第一項及其ノ準用規定並一般社団法人及び一般財団法人に関する法律第十三条及第百五十五条ノ規定ニ依ル定款ノ認証ノ事務ハ法人ノ本店又ハ主タル事務所ノ所在地ヲ管轄スル法務局又ハ地方法務局ノ所属公証人之ヲ取扱フ"
+   ],
+   [
+    "2025-10-01",
+    "02d3dd260719c0e3868ac45bcaf2950b935f54b8",
+    "141AC0000000053_20251001_505AC0000000053",
+    "民事関係手続等における情報通信技術の活用等の推進を図るための関係法律の整備に関する法律",
+    "見出し未検出",
+    ""
+   ]
+  ],
+  "court": null
+ },
+ {
+  "id": 14312,
+  "level": 1,
+  "needle": "第二百八十五条の一部事務組合",
+  "q": "この自動抽出で疑うべき点は？",
+  "options": [
+   "法令名の翻訳",
+   "語の切り方"
+  ],
+  "answer": 1,
+  "hint": "「一部事務組合」を一つの語として読んでみよう。",
+  "why": "「の一」を枝番号とした可能性が高い。採点は点検箇所の選択だけで、真の引用先を確定しない。",
+  "src": "322AC0000000067",
+  "s": "287_3",
+  "dst": "322AC0000000067",
+  "t": "285_1",
+  "statement": "第二百八十五条の一部事務組合の規約には、その議会の議決すべき事件のうち当該一部事務組合を組織する市町村又は特別区の",
+  "fromTitle": "地方自治法",
+  "toTitle": "地方自治法",
+  "source": [
+   "https://laws.e-gov.go.jp/law/322AC0000000067/20261203_508AC0000000027#Mp-Pa_3-Ch_3-Se_2-At_287_3",
+   "287_3"
+  ],
+  "target": [
+   "https://laws.e-gov.go.jp/law/322AC0000000067/20261203_508AC0000000027#Mp-Pa_3-Ch_3-Se_1-At_285",
+   "近傍 第285条（参照先そのものではない）"
+  ],
+  "status": "不存在候補",
+  "proof": "Lean 4 native_decide による採用番号表の分類のみ",
+  "sample": "",
+  "history": [
+   [
+    "2017-04-01",
+    "9f117cc63075ee870efc8e5a3ae111abc6874fbc",
+    "322AC0000000067_20170401_427AC0000000050",
+    "地域の自主性及び自立性を高めるための改革の推進を図るための関係法律の整備に関する法律",
+    "見出し未検出",
+    ""
+   ]
+  ],
+  "court": null
+ },
+ {
+  "id": 6260,
+  "level": 1,
+  "needle": "改正前の厚生年金保険法",
+  "q": "照合に必要な版の手がかりは？",
+  "options": [
+   "改正前の版",
+   "最新だけでよい"
+  ],
+  "answer": 0,
+  "hint": "「なおその効力」と「改正前」を一緒に読む。",
+  "why": "現行番号だけでは旧版への参照の妥当性を判定できない。旧版での法的な効力は別途確認が必要。",
+  "src": "215M10000008036",
+  "s": "159_3",
+  "dst": "329AC0000000115",
+  "t": "173_2",
+  "statement": "規定によりなおその効力を有するものとされた平成二十五年厚生年金等改正法第一条の規定による改正前の厚生年金保険法第百七十三条の二",
+  "fromTitle": "健康保険法施行規則",
+  "toTitle": "厚生年金保険法",
+  "source": [
+   "https://laws.e-gov.go.jp/law/215M10000008036/20261028_508M60000100151#Mp-Ch_8-At_159_3",
+   "159_3"
+  ],
+  "target": [
+   "https://laws.e-gov.go.jp/law/329AC0000000115/20261201_507AC0000000074#Mp-Ch_8-At_105",
+   "近傍 第105条（参照先そのものではない）"
+  ],
+  "status": "不存在候補",
+  "proof": "Lean 4 native_decide による採用番号表の分類のみ",
+  "sample": "",
+  "history": [
+   [
+    "2017-04-01",
+    "fc5ecb671c8c504d665b402f194b52f5e87b593a",
+    "329AC0000000115_20170401_424AC0000000062",
+    "公的年金制度の財政基盤及び最低保障機能の強化等のための国民年金法等の一部を改正する法律",
+    "見出し未検出",
+    ""
+   ]
+  ],
+  "court": null
+ },
+ {
+  "id": 10005,
+  "level": 1,
+  "needle": "商法第二百十三条乃至第二百二十条",
+  "q": "両端を含む整数番号はいくつ？",
+  "options": [
+   "7個",
+   "8個"
+  ],
+  "answer": 1,
+  "hint": "220から213を引き、始点も数える。",
+  "why": "213から220までの8個。商法の削除範囲内で、現行の有効な本文が8本ある意味ではない。",
+  "src": "321AC0000000039",
+  "s": "25_18",
+  "dst": "132AC0000000048",
+  "t": "213",
+  "statement": "第二十五条第一項第三号の規定による払込の場合に関しては、商法第二百十三条乃至第二百二十条の規定は、これを適用しない。",
+  "fromTitle": "金融機関再建整備法",
+  "toTitle": "商法",
+  "source": [
+   "https://laws.e-gov.go.jp/law/321AC0000000039/20080104_414AC0000000065#Mp-Ch_5-At_25_18",
+   "25_18"
+  ],
+  "target": [
+   "https://laws.e-gov.go.jp/law/132AC0000000048/20261202_508AC0000000090#Mp-Pa_1-Ch_7-At_32:500",
+   "32:500"
+  ],
+  "status": "削除",
+  "proof": "Lean 4 native_decide による採用番号表の分類のみ",
+  "sample": "削除",
+  "history": [
+   [
+    "2016-04-01",
+    "c143b78f6aa53eabf6fd6eb5da630aef2a4ad31c",
+    "132AC0000000048_20160401_426AC0000000042",
+    "地方自治法の一部を改正する法律",
+    "削除表記",
+    "#### 第三十三条から第五百条まで\n\n削除"
+   ],
+   [
+    "2019-04-01",
+    "1053812d0656c4feceb3ea25c0cb7b6ad4d78fec",
+    "132AC0000000048_20190401_430AC0000000029",
+    "商法及び国際海上物品運送法の一部を改正する法律",
+    "削除表記",
+    "#### 第三十二条から第五百条まで\n\n削除"
+   ]
+  ],
+  "court": null
+ },
+ {
+  "id": 10142,
+  "level": 1,
+  "needle": "第二百八十五条ノ七",
+  "q": "終点をデータの番号に直すと？",
+  "options": [
+   "285_7",
+   "2857"
+  ],
+  "answer": 0,
+  "hint": "「ノ七」は本体と別に扱う。",
+  "why": "枝番号は下線でつなぐ。整数の削除範囲だけで枝番号の存在を推定しない。",
+  "src": "321AC0000000039",
+  "s": "53",
+  "dst": "132AC0000000048",
+  "t": "285_7",
+  "statement": "金融機関の新勘定又は旧勘定の資産で暫定評価基準又は確定評価基準により評価したものを財産目録に記載する場合においては、その価額については、商法第二百八十五条から第二百八十五条ノ七までの規定は、これを適用しない。",
+  "fromTitle": "金融機関再建整備法",
+  "toTitle": "商法",
+  "source": [
+   "https://laws.e-gov.go.jp/law/321AC0000000039/20080104_414AC0000000065#Mp-Ch_9-At_53",
+   "53"
+  ],
+  "target": [
+   "https://laws.e-gov.go.jp/law/132AC0000000048/20261202_508AC0000000090#Mp-Pa_1-Ch_7-At_32:500",
+   "近傍 第285条（参照先そのものではない）"
+  ],
+  "status": "不存在候補",
+  "proof": "Lean 4 native_decide による採用番号表の分類のみ",
+  "sample": "",
+  "history": [
+   [
+    "2016-04-01",
+    "c143b78f6aa53eabf6fd6eb5da630aef2a4ad31c",
+    "132AC0000000048_20160401_426AC0000000042",
+    "地方自治法の一部を改正する法律",
+    "見出し未検出",
+    ""
+   ]
+  ],
+  "court": null
+ },
+ {
+  "id": 792275,
+  "level": 1,
+  "needle": "改正前厚生年金保険法第百七条",
+  "q": "この表の107条で先に調べるものは？",
+  "options": [
+   "同じ番号の別法",
+   "改正前の条文"
+  ],
+  "answer": 1,
+  "hint": "年金法の名前の前にある三文字。",
+  "why": "表は改正前を指定する。現行法での不在と当時の不在は別の命題。",
+  "src": "426CO0000000074",
+  "s": "3",
+  "dst": "329AC0000000115",
+  "t": "107",
+  "statement": "の表の上欄に掲げる規定中同表の中欄に掲げる字句は、それぞれ同表の下欄に掲げる字句とする。\n改正前厚生年金保険法第百七条\n被保険者\n被保険者（被用者年金制度の一元化等を図るための厚生年金保険法等の一部を改正する法律（",
+  "fromTitle": "公的年金制度の健全性及び信頼性の確保のための厚生年金保険法等の一部を改正する法律の施行に伴う経過措置に関する政令",
+  "toTitle": "厚生年金保険法",
+  "source": [
+   "https://laws.e-gov.go.jp/law/426CO0000000074/20261201_507CO0000000442#Mp-Ch_2-Se_1-At_3",
+   "3"
+  ],
+  "target": [
+   "https://laws.e-gov.go.jp/law/329AC0000000115/20261201_507AC0000000074#Mp-Ch_8-At_105",
+   "近傍 第105条（参照先そのものではない）"
+  ],
+  "status": "不存在候補",
+  "proof": "Lean 4 native_decide による採用番号表の分類のみ",
+  "sample": "",
+  "history": [
+   [
+    "2017-04-01",
+    "fc5ecb671c8c504d665b402f194b52f5e87b593a",
+    "329AC0000000115_20170401_424AC0000000062",
+    "公的年金制度の財政基盤及び最低保障機能の強化等のための国民年金法等の一部を改正する法律",
+    "見出し未検出",
+    ""
+   ]
+  ],
+  "court": null
+ },
+ {
+  "id": 48904,
+  "level": 1,
+  "needle": "法附則第三条",
+  "q": "本則3条があれば引用を確認できる？",
+  "options": [
+   "できる",
+   "できない"
+  ],
+  "answer": 1,
+  "hint": "番号の前に条文の区分がある。",
+  "why": "附則と本則は別に索引化する。資料不足を不在扱いしない。",
+  "src": "323CO0000000242",
+  "s": "18",
+  "dst": "323AC0000000158",
+  "t": "3",
+  "statement": "都道府県が、法附則第三条第二項の規定により、馬匹組合連合会又は県を区域とする馬匹組合の資産及び負債を承継したときは、資産",
+  "fromTitle": "競馬法施行令",
+  "toTitle": "競馬法",
+  "source": [
+   "https://laws.e-gov.go.jp/law/323CO0000000242/20230501_505CO0000000038#Mp-Ch_3-At_18",
+   "18"
+  ],
+  "target": [
+   "https://laws.e-gov.go.jp/law/323AC0000000158/20250601_504AC0000000068",
+   "版冒頭・条番号で検索"
+  ],
+  "status": "附則資料不足",
+  "proof": "Lean 判定対象外",
+  "sample": "",
+  "history": [],
+  "court": null
+ },
+ {
+  "id": 532,
+  "level": 1,
+  "needle": "第八百八十六条及び第八百九十一条",
+  "q": "引用の形はどちら？",
+  "options": [
+   "2条を列挙",
+   "6条の連続範囲"
+  ],
+  "answer": 0,
+  "hint": "「及び」と「から…まで」の違いを確認。",
+  "why": "886条と891条の二つを列挙している。間の番号を勝手に足さない。",
+  "src": "129AC0000000089",
+  "s": "965",
+  "dst": "129AC0000000089",
+  "t": "891",
+  "statement": "第八百八十六条及び第八百九十一条の規定は、受遺者について準用する。",
+  "fromTitle": "民法",
+  "toTitle": "民法",
+  "source": [
+   "https://laws.e-gov.go.jp/law/129AC0000000089/20260624_508AC0000000045#Mp-Pa_5-Ch_7-Se_1-At_965",
+   "965"
+  ],
+  "target": [
+   "https://laws.e-gov.go.jp/law/129AC0000000089/20260624_508AC0000000045#Mp-Pa_5-Ch_2-At_891",
+   "891"
+  ],
+  "status": "存在",
+  "proof": "Lean 4 native_decide による採用番号表の分類のみ",
+  "sample": "次に掲げる者は、相続人となることができない。\n故意に被相続人又は相続について先順位若しくは同順位にある者を死亡するに至らせ、又は至らせようとしたために、刑に処せられた者\n被相続人の殺害されたことを知って、これを告発せず、又は告訴しなかった者",
+  "history": [],
+  "court": null
+ },
+ {
+  "id": 3383,
+  "level": 1,
+  "needle": "非訟事件手続法第二百八条",
+  "q": "明記された法名と番号を現行索引で引くと？",
+  "options": [
+   "208条あり",
+   "208条なし"
+  ],
+  "answer": 1,
+  "hint": "新旧の法令名が同じ場合も、採用版の末尾を見る。",
+  "why": "この照合先に208条はない。当時の制度に関する結論は出せない。",
+  "src": "212AC0000000050",
+  "s": "112",
+  "dst": "423AC0000000051",
+  "t": "208",
+  "statement": "過料ノ裁判ハ陪審員ヲ呼出シタル裁判所検察官ノ意見ヲ聴キ決定ヲ以テ之ヲ為スヘシ\n前項ノ決定ニ対シテハ抗告ヲ為スコトヲ得此ノ抗告ハ執行ヲ停止スル効力ヲ有ス\n過料ノ裁判ノ執行ニ付テハ非訟事件手続法第二百八条ノ規定ヲ準用ス",
+  "fromTitle": "陪審法",
+  "toTitle": "非訟事件手続法",
+  "source": [
+   "https://laws.e-gov.go.jp/law/212AC0000000050/20230401_503AC0000000061#Mp-Ch_5-At_112",
+   "112"
+  ],
+  "target": [
+   "https://laws.e-gov.go.jp/law/423AC0000000051/20260624_508AC0000000046#Mp-Pa_5-At_122",
+   "近傍 第122条（参照先そのものではない）"
+  ],
+  "status": "不存在候補",
+  "proof": "Lean 4 native_decide による採用番号表の分類のみ",
+  "sample": "",
+  "history": [
+   [
+    "2013-01-01",
+    "0a94feae523dfdeac7e67a6f24b4df2d3bffa81d",
+    "423AC0000000051_20130101_000000000000000",
+    "",
+    "見出し未検出",
+    ""
+   ]
+  ],
+  "court": null
+ },
+ {
+  "id": 1770,
+  "level": 2,
+  "needle": "改正前ノ刑法第十三条",
+  "q": "2016年版は禁錮、2025年6月版は削除。原文が名指すのは？",
+  "options": [
+   "改正前",
+   "改正後"
+  ],
+  "answer": 0,
+  "hint": "引用の直前に時間の指定がある。",
+  "why": "後の削除表記と、改正前を明示する引用は両立する。収録日を禁錮の成立日と読まない。",
+  "src": "141AC0000000029",
+  "s": "1",
+  "dst": "140AC0000000045",
+  "t": "13",
+  "statement": "改正前ノ刑法第十二条ニ定メタル懲役ヲ謂ヒ禁錮（旧刑法ノ禁錮ヲ除ク）ト称スルハ刑法等一部改正法ニ依ル改正前ノ刑法第十三条ニ定メタル禁錮ヲ謂ヒ拘留（旧刑法ノ拘留ヲ除ク）ト称スルハ刑法等一部改正法ニ依ル改正前ノ刑法第十六",
+  "fromTitle": "刑法施行法",
+  "toTitle": "刑法",
+  "source": [
+   "https://laws.e-gov.go.jp/law/141AC0000000029/20250601_504AC0000000068#Mp-At_1",
+   "1"
+  ],
+  "target": [
+   "https://laws.e-gov.go.jp/law/140AC0000000045/20260521_507AC0000000039#Mp-Pa_1-Ch_2-At_13",
+   "13"
+  ],
+  "status": "削除",
+  "proof": "Lean 4 native_decide による採用番号表の分類のみ",
+  "sample": "削除",
+  "history": [
+   [
+    "2016-06-23",
+    "a0c26a20438aa66e10ce118f91ef890836272f46",
+    "140AC0000000045_20160623_428AC0000000054",
+    "刑事訴訟法等の一部を改正する法律",
+    "見出しあり",
+    "#### 第十三条（禁錮）\n\n禁錮は、無期及び有期とし、有期禁錮は、一月以上二十年以下とする。\n\n２ 禁錮は、刑事施設に拘置する。"
+   ],
+   [
+    "2025-06-01",
+    "403bc407cd9b1f52345314bb73b5e1786c10280f",
+    "140AC0000000045_20250601_504AC0000000067",
+    "刑法等の一部を改正する法律",
+    "削除表記",
+    "#### 第十三条\n\n削除"
+   ]
+  ],
+  "court": null
+ },
+ {
+  "id": 1114,
+  "level": 2,
+  "needle": "第五百六十八条",
+  "q": "2016年に単独見出し、2019年に565〜568条削除。568条の変化は？",
+  "options": [
+   "範囲の外へ",
+   "削除の終点に"
+  ],
+  "answer": 1,
+  "hint": "末尾も含めて範囲を追う。",
+  "why": "古い版には本文がある。後の削除範囲は568までで、番号自体を見失ったわけではない。",
+  "src": "132AC0000000049",
+  "s": "129",
+  "dst": "132AC0000000048",
+  "t": "568",
+  "statement": "商法第五百五十八条乃至第五百六十八条及ヒ第五百七十条乃至第五百七十四条ノ規定ハ商法施行ノ日ヨリ其施行前ニ選任シタル船長ニモ亦之ヲ適用ス",
+  "fromTitle": "商法施行法",
+  "toTitle": "商法",
+  "source": [
+   "https://laws.e-gov.go.jp/law/132AC0000000049/20190401_430AC0000000029#Mp-At_129",
+   "129"
+  ],
+  "target": [
+   "https://laws.e-gov.go.jp/law/132AC0000000048/20261202_508AC0000000090#Mp-Pa_2-Ch_7-At_565:568",
+   "565:568"
+  ],
+  "status": "削除",
+  "proof": "Lean 4 native_decide による採用番号表の分類のみ",
+  "sample": "削除",
+  "history": [
+   [
+    "2016-04-01",
+    "c143b78f6aa53eabf6fd6eb5da630aef2a4ad31c",
+    "132AC0000000048_20160401_426AC0000000042",
+    "地方自治法の一部を改正する法律",
+    "見出しあり",
+    "#### 第五百六十八条\n\n第五百七十八条及ヒ第五百八十三条ノ規定ハ運送取扱営業ニ之ヲ準用ス"
+   ],
+   [
+    "2019-04-01",
+    "1053812d0656c4feceb3ea25c0cb7b6ad4d78fec",
+    "132AC0000000048_20190401_430AC0000000029",
+    "商法及び国際海上物品運送法の一部を改正する法律",
+    "削除表記",
+    "#### 第五百六十五条から第五百六十八条まで\n\n削除"
+   ]
+  ],
+  "court": null
+ },
+ {
+  "id": 9792,
+  "level": 2,
+  "needle": "公証人法第六十二条ノ二",
+  "q": "2013年収録版に定款認証の条、2025年10月版で見出しなし。言えるのは？",
+  "options": [
+   "初めから存在しない",
+   "収録版間で変化"
+  ],
+  "answer": 1,
+  "hint": "過去の本文は反例になる。",
+  "why": "初めからなかったとは言えない。見出し未検出だけでは規律の消滅も証明できない。",
+  "src": "321AC0000000006",
+  "s": "8",
+  "dst": "141AC0000000053",
+  "t": "62_2",
+  "statement": "金融機関は、指定時における新勘定に属する資産について目録を作成し、命令で定める日までに、公証人の認証を受けなければならない。\n公証人法中商法第百六十七条の規定による定款の認証に関する規定（公証人法第六十二条ノ二を除く。）は、前項に規定する目録の認証について、これを準用する。",
+  "fromTitle": "金融機関経理応急措置法",
+  "toTitle": "公証人法",
+  "source": [
+   "https://laws.e-gov.go.jp/law/321AC0000000006/19801001_354AC0000000005#Mp-At_8",
+   "8"
+  ],
+  "target": [
+   "https://laws.e-gov.go.jp/law/141AC0000000053/20260624_508AC0000000046#Mp-Ch_5-Se_3-At_62",
+   "近傍 第62条（参照先そのものではない）"
+  ],
+  "status": "不存在候補",
+  "proof": "Lean 4 native_decide による採用番号表の分類のみ",
+  "sample": "",
+  "history": [
+   [
+    "2013-01-01",
+    "91a02a379fad1a663e0c1871f9cc942606816418",
+    "141AC0000000053_20130101_423AC0000000053",
+    "",
+    "見出しあり",
+    "### 第六十二条ノ二\n\n会社法第三十条第一項及其ノ準用規定並一般社団法人及び一般財団法人に関する法律第十三条及第百五十五条ノ規定ニ依ル定款ノ認証ノ事務ハ法人ノ本店又ハ主タル事務所ノ所在地ヲ管轄スル法務局又ハ地方法務局ノ所属公証人之ヲ取扱フ"
+   ],
+   [
+    "2025-10-01",
+    "02d3dd260719c0e3868ac45bcaf2950b935f54b8",
+    "141AC0000000053_20251001_505AC0000000053",
+    "民事関係手続等における情報通信技術の活用等の推進を図るための関係法律の整備に関する法律",
+    "見出し未検出",
+    ""
+   ]
+  ],
+  "court": null
+ },
+ {
+  "id": 63947,
+  "level": 2,
+  "needle": "第五十七条",
+  "q": "2016年に指図証券等の記述、2020年4月に削除。後者の57条は？",
+  "options": [
+   "削除として収録",
+   "番号自体がない"
+  ],
+  "answer": 0,
+  "hint": "民法施行法の見出しと本文を別々に追う。",
+  "why": "後の本文は削除の二文字。現行番号の存在だけでは過去の規定を復元できない。",
+  "src": "324CO0000000291",
+  "s": "5",
+  "dst": "131AC0000000011",
+  "t": "57",
+  "statement": "該記名証券は無効とし、特殊整理人は、その再発行を請求することができる。\n民法施行法（明治三十一年法律第十一号）第五十七条、商法（明治三十二年法律第四十八号）第二百三十条及び国債に関する法律（明治三十九年法律第三十四号",
+  "fromTitle": "旧日本占領地域に本店を有する会社の本邦内にある財産の整理に関する政令",
+  "toTitle": "民法施行法",
+  "source": [
+   "https://laws.e-gov.go.jp/law/324CO0000000291/20250601_504AC0000000068#Mp-Ch_1-At_5",
+   "5"
+  ],
+  "target": [
+   "https://laws.e-gov.go.jp/law/131AC0000000011/20251001_505AC0000000053#Mp-Ch_4-At_57",
+   "57"
+  ],
+  "status": "削除",
+  "proof": "Lean 4 native_decide による採用番号表の分類のみ",
+  "sample": "削除",
+  "history": [
+   [
+    "2016-04-01",
+    "71edb4e3f27157ed8a95710994f209ad8f0a3b25",
+    "131AC0000000011_20160401_426AC0000000069",
+    "行政不服審査法の施行に伴う関係法律の整備等に関する法律",
+    "見出しあり",
+    "### 第五十七条\n\n指図証券、無記名証券及ヒ民法第四百七十一条ニ掲ケタル証券ハ非訟事件手続法（平成二十三年法律第五十一号）第百条ニ規定スル公示催告手続ニ依リテ之ヲ無効ト為スコトヲ得"
+   ],
+   [
+    "2020-04-01",
+    "35b8df4bc777372717bfa574c7b64c2fb1e2993b",
+    "131AC0000000011_20200401_429AC0000000045",
+    "民法の一部を改正する法律の施行に伴う関係法律の整備等に関する法律",
+    "削除表記",
+    "### 第五十七条\n\n削除"
+   ]
+  ],
+  "court": null
+ },
+ {
+  "id": 154088,
+  "level": 2,
+  "needle": "所得税法第二十条",
+  "q": "原文に昭和29年。2017年と2023年の2版だけで1954年当時の内容は確定する？",
+  "options": [
+   "する",
+   "しない"
+  ],
+  "answer": 1,
+  "hint": "それぞれの年を西暦順に並べる。",
+  "why": "2017年の納税地の異動の届出と2023年の削除は、1954年時点の条文の直接資料ではない。",
+  "src": "328CO0000000407",
+  "s": "21",
+  "dst": "340AC0000000033",
+  "t": "20",
+  "statement": "処分に係る通知並びに事業の開始、変更及び廃止の申告は、所得税法の相当規定によりなされたものとみなす。\n所得税法第二十条の規定は、第一項に規定する者については、昭和二十九年一月一日以後開始した事業又は増設した設備から",
+  "fromTitle": "奄美群島の復帰に伴う国税関係法令の適用の暫定措置等に関する政令",
+  "toTitle": "所得税法",
+  "source": [
+   "https://laws.e-gov.go.jp/law/328CO0000000407/19660331_341CO0000000078#Mp-Ch_2-At_21",
+   "21"
+  ],
+  "target": [
+   "https://laws.e-gov.go.jp/law/340AC0000000033/20261201_508AC0000000012#Mp-Pa_1-Ch_5-At_20",
+   "20"
+  ],
+  "status": "削除",
+  "proof": "Lean 4 native_decide による採用番号表の分類のみ",
+  "sample": "削除",
+  "history": [
+   [
+    "2017-04-01",
+    "3429caedaa52bd0ae7ebb8428f72021439934baf",
+    "340AC0000000033_20170401_429AC0000000004",
+    "所得税法等の一部を改正する等の法律",
+    "見出しあり",
+    "#### 第二十条（納税地の異動の届出）\n\n納税義務者は、その所得税の納税地に異動があつた場合（第十六条第三項から第五項まで（納税地の特例）に規定する書類の提出又は第十八条第一項（納税地の指定）の指定によりその納税地に異動があつた場合を除く。）には、政令で定めるところにより、その異動前の納税地の所轄"
+   ],
+   [
+    "2023-01-01",
+    "6a58e240f069c2f52c16b6c980bd0f8fd778032a",
+    "340AC0000000033_20230101_504AC0000000004",
+    "所得税法等の一部を改正する法律",
+    "削除表記",
+    "#### 第二十条\n\n削除"
+   ]
+  ],
+  "court": null
+ },
+ {
+  "id": 50469,
+  "level": 2,
+  "needle": "施行日前国家戦略特別区域法",
+  "q": "2025年6月版に見出し、10月版に未検出。先に比較すべき資料は？",
+  "options": [
+   "施行前後の版",
+   "最新の目次だけ"
+  ],
+  "answer": 0,
+  "hint": "略称に時間の境目が含まれる。",
+  "why": "施行日前という限定がある。6月と10月の差は手がかりで、適用版は施行日規定を別に確かめる。",
+  "src": "323M40000100011",
+  "s": "1_32",
+  "dst": "425AC0000000107",
+  "t": "12_5",
+  "statement": "別区域法（平成二十五年法律第百七号。以下この条及び第六条の十一において「施行日前国家戦略特別区域法」という。）第十二条の五第三項に規定する事業実施区域であつた区域（以下「事業実施区域」という。）内にある家庭的保育事業を",
+  "fromTitle": "児童福祉法施行規則",
+  "toTitle": "国家戦略特別区域法",
+  "source": [
+   "https://laws.e-gov.go.jp/law/323M40000100011/20261001_508M60000100144#Mp-Ch_1-At_1_32",
+   "1_32"
+  ],
+  "target": [
+   "https://laws.e-gov.go.jp/law/425AC0000000107/20261120_508AC0000000029#Mp-Ch_3-At_12",
+   "近傍 第12条（参照先そのものではない）"
+  ],
+  "status": "不存在候補",
+  "proof": "Lean 4 native_decide による採用番号表の分類のみ",
+  "sample": "",
+  "history": [
+   [
+    "2025-06-01",
+    "fed26621b307864c5e7dd8174796508f77ecdeda",
+    "425AC0000000107_20250601_504AC0000000068",
+    "刑法等の一部を改正する法律の施行に伴う関係法律の整理等に関する法律",
+    "見出しあり",
+    "### 第十二条の五\n\n国家戦略特別区域会議が、第八条第二項第二号に規定する特定事業として、国家戦略特別区域限定保育士事業（国家戦略特別区域における保育の需要に応ずるため、国家戦略特別区域限定保育士（次項に規定する国家戦略特別区域限定保育士をいう。以下この項において同じ。）の資格を定める事業をいう。"
+   ],
+   [
+    "2025-10-01",
+    "ba8ca9a7bb0014e60839ebe8b58da61ec5fa153a",
+    "425AC0000000107_20251001_507AC0000000029",
+    "児童福祉法等の一部を改正する法律",
+    "見出し未検出",
+    ""
+   ]
+  ],
+  "court": null
+ },
+ {
+  "id": 376566,
+  "level": 2,
+  "needle": "卸売市場法第五十五条",
+  "q": "旧見出し「開設の許可」と2020年の未検出から「一年間」の起点は決まる？",
+  "options": [
+   "決まる",
+   "決まらない"
+  ],
+  "answer": 1,
+  "hint": "引用元の「法の施行の日」と収録版の日を比べよう。",
+  "why": "許可の旧見出しを確認できても、期間の起点は引用元が指定する法の施行日を調べる必要がある。",
+  "src": "347CO0000000158",
+  "s": "3",
+  "dst": "346AC0000000035",
+  "t": "55",
+  "statement": "ている者又は当該地方卸売市場において卸売の業務を行なつている者は、法の施行の日から起算して一年間は、卸売市場法第五十五条又は第五十八条第一項の許可を受けないで、引き続きその業務を行なうことができる。\nその者がその期間",
+  "fromTitle": "沖縄の復帰に伴う農林水産省関係法令の適用の特別措置等に関する政令",
+  "toTitle": "卸売市場法",
+  "source": [
+   "https://laws.e-gov.go.jp/law/347CO0000000158/20250601_507CO0000000193#Mp-Ch_1-At_3",
+   "3"
+  ],
+  "target": [
+   "https://laws.e-gov.go.jp/law/346AC0000000035/20260401_507AC0000000069#Mp-Ch_6-At_19",
+   "近傍 第19条（参照先そのものではない）"
+  ],
+  "status": "不存在候補",
+  "proof": "Lean 4 native_decide による採用番号表の分類のみ",
+  "sample": "",
+  "history": [
+   [
+    "2013-06-14",
+    "4fb2fff3091846302fcb65fc082f1d0d88ea8fe1",
+    "346AC0000000035_20130614_425AC0000000044",
+    "",
+    "見出しあり",
+    "#### 第五十五条（開設の許可）\n\n地方卸売市場を開設しようとする者は、都道府県の条例で定めるところにより、市場ごとに、都道府県知事の許可を受けなければならない。"
+   ],
+   [
+    "2020-06-21",
+    "1e52e7ea946b2a45edf6b52be531ed197bfda848",
+    "346AC0000000035_20200621_430AC0000000062",
+    "卸売市場法及び食品流通構造改善促進法の一部を改正する法律",
+    "見出し未検出",
+    ""
+   ]
+  ],
+  "court": null
+ },
+ {
+  "id": 460,
+  "level": 2,
+  "needle": "第九百条",
+  "q": "2013年の最高裁が扱った旧900条4号の相続分の差は、今回の900条にもそのままある？",
+  "options": [
+   "ない",
+   "ある"
+  ],
+  "answer": 0,
+  "hint": "決定1・11頁と今の4号を区別する。",
+  "why": "最高裁が違憲とした旧規定の差は現行4号にはない。今も残る兄弟姉妹に関するただし書とは別だ。",
+  "src": "129AC0000000089",
+  "s": "898",
+  "dst": "129AC0000000089",
+  "t": "900",
+  "statement": "相続人が数人あるときは、相続財産は、その共有に属する。\n相続財産について共有に関する規定を適用するときは、第九百条から第九百二条までの規定により算定した相続分をもって各相続人の共有持分とする。",
+  "fromTitle": "民法",
+  "toTitle": "民法",
+  "source": [
+   "https://laws.e-gov.go.jp/law/129AC0000000089/20260624_508AC0000000045#Mp-Pa_5-Ch_3-Se_1-At_898",
+   "898"
+  ],
+  "target": [
+   "https://laws.e-gov.go.jp/law/129AC0000000089/20260624_508AC0000000045#Mp-Pa_5-Ch_3-Se_2-At_900",
+   "900"
+  ],
+  "status": "存在",
+  "proof": "Lean 4 native_decide による採用番号表の分類のみ",
+  "sample": "同順位の相続人が数人あるときは、その相続分は、次の各号の定めるところによる。\n子及び配偶者が相続人であるときは、子の相続分及び配偶者の相続分は、各二分の一とする。\n配偶者及び直系尊属が相続人であるときは、配偶者の相続分は、三分の二とし、直系",
+  "history": [
+   [
+    "2016-10-13",
+    "033c9a76124cd9208604291e97038e1ffcf71592",
+    "129AC0000000089_20161013_428AC1000000027",
+    "成年後見の事務の円滑化を図るための民法及び家事事件手続法の一部を改正する法律",
+    "見出しあり",
+    "##### 第九百条（法定相続分）\n\n同順位の相続人が数人あるときは、その相続分は、次の各号の定めるところによる。\n\n- 一 子及び配偶者が相続人であるときは、子の相続分及び配偶者の相続分は、各二分の一とする。\n\n- 二 配偶者及び直系尊属が相続人であるときは、配偶者の相続分は、三分の二とし、直系尊"
+   ]
+  ],
+  "court": {
+   "事件": "最高裁判所大法廷 平成24年（ク）第984号・第985号 2013年9月4日決定",
+   "判断": "婚外子の法定相続分を半分とした旧900条4号ただし書について、遅くとも2001年7月には憲法14条1項違反と判断。確定した法律関係等への効力には留保がある。現行4号の兄弟姉妹の区別とは別。",
+   "関係": "旧条文についての直接判断。各参照元の引用の不整合を判定したものではない。該当判断箇所にその指摘は確認できない。",
+   "事件概要": "https://www.courts.go.jp/assets/hanrei/hanrei-pdf-83520.pdf#page=1",
+   "判断箇所": "https://www.courts.go.jp/assets/hanrei/hanrei-pdf-83520.pdf#page=11"
+  }
+ },
+ {
+  "id": 489,
+  "level": 2,
+  "needle": "第七百二十四条",
+  "q": "2024年判決が扱う旧724条後段と今回の724条。今回の20年は何の文言？",
+  "options": [
+   "除斥期間",
+   "時効"
+  ],
+  "answer": 1,
+  "hint": "旧法下の判決の年だけで適用条文を選ばない。",
+  "why": "現行本文は時効。最高裁の旧法下での除斥期間の主張に関する結論をそのまま置き換えない。",
+  "src": "129AC0000000089",
+  "s": "934",
+  "dst": "129AC0000000089",
+  "t": "724",
+  "statement": "の規定は、情を知って不当に弁済を受けた相続債権者又は受遺者に対する他の相続債権者又は受遺者の求償を妨げない。\n第七百二十四条の規定は、前二項の場合について準用する。",
+  "fromTitle": "民法",
+  "toTitle": "民法",
+  "source": [
+   "https://laws.e-gov.go.jp/law/129AC0000000089/20260624_508AC0000000045#Mp-Pa_5-Ch_4-Se_2-Ss_2-At_934",
+   "934"
+  ],
+  "target": [
+   "https://laws.e-gov.go.jp/law/129AC0000000089/20260624_508AC0000000045#Mp-Pa_3-Ch_5-At_724",
+   "724"
+  ],
+  "status": "存在",
+  "proof": "Lean 4 native_decide による採用番号表の分類のみ",
+  "sample": "不法行為による損害賠償の請求権は、次に掲げる場合には、時効によって消滅する。\n被害者又はその法定代理人が損害及び加害者を知った時から三年間行使しないとき。\n不法行為の時から二十年間行使しないとき。",
+  "history": [],
+  "court": {
+   "事件": "最高裁判所大法廷 令和5年（受）第1319号 2024年7月3日判決",
+   "判断": "旧優生保護法に関する国家賠償請求。改正前724条後段の除斥期間の主張をこの事案では信義則に反し権利濫用として許さなかった。今回の724条は時効と明記。",
+   "関係": "旧条文についての直接判断。各参照元の引用の不整合を判定したものではない。該当判断箇所にその指摘は確認できない。",
+   "事件概要": "https://www.courts.go.jp/assets/hanrei/hanrei-pdf-93159.pdf#page=1",
+   "判断箇所": "https://www.courts.go.jp/assets/hanrei/hanrei-pdf-93159.pdf#page=15"
+  }
+ },
+ {
+  "id": 675,
+  "level": 2,
+  "needle": "同法第千五十八条",
+  "q": "1898年の訂正と原本、1947年の改正を比べる。1058条の公告を担ったのは？",
+  "options": [
+   "裁判所",
+   "管理人"
+  ],
+  "answer": 0,
+  "hint": "「同法」の直前の主語と旧民法118コマを照合。",
+  "why": "管理人の1057条と裁判所の1058条を区別する。1947年の改正趣旨は93条を残した個別理由を示さない。",
+  "src": "131AC0000000011",
+  "s": "93",
+  "dst": "129AC0000000089",
+  "t": "1058",
+  "statement": "相続財産ノ管理人カ民法第千五十七条ノ規定ニ依リ為スヘキ公告ハ裁判所カ同法第千五十八条ノ規定ニ依リ為スヘキ公告ト同一ノ方法ヲ以テ之ヲ為スコトヲ要ス",
+  "fromTitle": "民法施行法",
+  "toTitle": "民法",
+  "source": [
+   "https://laws.e-gov.go.jp/law/131AC0000000011/20251001_505AC0000000053#Mp-Ch_6-At_93",
+   "93"
+  ],
+  "target": [
+   "https://laws.e-gov.go.jp/law/129AC0000000089/20260624_508AC0000000045#Mp-Pa_5-Ch_10-At_1050",
+   "近傍 第1050条（参照先そのものではない）"
+  ],
+  "status": "不存在候補",
+  "proof": "Lean 4 native_decide による採用番号表の分類のみ",
+  "sample": "",
+  "history": [
+   [
+    "2016-10-13",
+    "033c9a76124cd9208604291e97038e1ffcf71592",
+    "129AC0000000089_20161013_428AC1000000027",
+    "成年後見の事務の円滑化を図るための民法及び家事事件手続法の一部を改正する法律",
+    "見出し未検出",
+    ""
+   ]
+  ],
+  "court": null
+ }
+]
+const levels=['初級','中級','上級'],courses=levels.map((_,i)=>deck.filter(q=>q.level===i))
+let level=0,opened=false,answered=false,active,progress=levels.map(()=>[]),storeKey='law-261214-30-v1'
+try{const old=JSON.parse(localStorage.getItem(storeKey));if(Array.isArray(old)&&old.length===3&&old.every(a=>Array.isArray(a)&&a.length<=10&&a.every(x=>[0,1,null].includes(x))))progress=old}catch{}
+function save(){try{localStorage.setItem(storeKey,JSON.stringify(progress))}catch{}}
+function showScore(){
+ let done=progress[level],p=done.filter(x=>x!==null)
+ $('score').textContent='正解 '+p.filter(Boolean).length+' ／ 採点 '+p.length+' 問'
+ $('progress').innerHTML='<span class="kicker">'+levels[level]+'　'+Math.min(10,done.length+(answered?0:1))+' / 10</span><progress max=10 value='+done.length+' aria-label=回答済み></progress>'
+ document.querySelectorAll('#levels button').forEach((b,i)=>{b.textContent=levels[i]+' '+progress[i].length+'/10';b.setAttribute('aria-pressed',i===level)})
 }
 function render(){
- const c=cases[stage];answered=false;statusLine()
- $('from').textContent='民法施行法　第'+c.s+'条'
- $('excerpt').innerHTML=esc(c.statement).replace(c.needle,'<mark>'+c.needle+'</mark>')
- $('question').textContent='この版の民法に、第'+c.t+'条はある？'
- $('hinttext').textContent=stories[stage][1];$('hinttext').hidden=true;$('clue').setAttribute('aria-expanded','false');$('clue').textContent='ヒントを見る'
- $('tools').hidden=$('answers').hidden=false;$('outcome').hidden=$('after').hidden=true;$('history').open=false
+ active=courses[level][progress[level].length];answered=false;showScore()
+ $('after').hidden=$('outcome').hidden=$('hinttext').hidden=true;$('history').open=false
+ $('summaryGame').hidden=!!active;$('challenge').hidden=!active
+ $('levelNote').textContent=['引用先の法令と番号を見つけよう。','枝番号、削除範囲、旧法の指定を見分けよう。','改正前後の資料と裁判例を読み解こう。'][level]
+ if(!active){$('endText').textContent=levels[level]+' 全10問を完走！　保留 '+progress[level].filter(x=>x===null).length+'問';return}
+ let c=active;$('from').textContent=c.fromTitle+' '+numLabel(c.s)
+ $('excerpt').innerHTML=esc(c.statement).replace(c.needle,'<mark>'+esc(c.needle)+'</mark>')
+ $('question').textContent=c.q
+ $('hinttext').textContent=c.hint;$('clue').setAttribute('aria-expanded','false');$('clue').textContent='ヒントを見る'
+ $('tools').hidden=$('answers').hidden=false
+ $('yes').textContent=c.options[0];$('no').textContent=c.options[1]
+ $('brief').innerHTML=level===2?'<summary>資料を読む</summary>'+historical(c)+ext(c.source[0],'引用元の原文')+ext(c.target[0],'採用版・'+c.target[1])+(c.id===675?ext(scan('155157#118'),'民法原本118コマ'):'')+(c.court?ext(c.court.判断箇所,'判断箇所'):''):''
+ $('brief').hidden=level!==2;$('brief').open=false
 }
-$('clue').onclick=()=>{let hidden=$('hinttext').hidden;$('hinttext').hidden=!hidden;$('clue').setAttribute('aria-expanded',String(hidden));$('clue').textContent=hidden?'ヒントを閉じる':'ヒントを見る'}
-function judge(guess){
- if(answered)return;answered=true
- const c=cases[stage],exists=!!c.answer,right=guess===exists
- if(guess!==null){tries++;if(right)hits++}statusLine()
- $('hinttext').hidden=$('tools').hidden=$('answers').hidden=true
- $('outcome').hidden=$('after').hidden=false
- $('outcome').innerHTML='<b>'+(guess===null?'保留 ・ 採点なし':right?'正解！':'惜しい！')+'</b><p>'+stories[stage][2]+'</p>'
- $('explainTitle').textContent=stories[stage][0];$('reason').textContent=stories[stage][3]
- $('evidence').textContent=(c.answer?'民法 第'+c.t+'条\n'+c.answer:'この版の民法本則は第1050条まで。第'+c.t+'条は番号集合に含まれません。')+'\nLean 4 で照合したのは番号の有無です。'
- $('sources').innerHTML=link('https://laws.e-gov.go.jp/law/131AC0000000011/20251001_505AC0000000053#Mp-Ch_6-At_'+c.s,'e-Gov 施行法'+c.s+'条')+link('https://laws.e-gov.go.jp/law/129AC0000000089/20260624_508AC0000000045#Mp-Pa_5-Ch_'+(exists?'7-Se_4-At_1007':'10-At_1050'),'e-Gov 民法'+(exists?'1007':'末尾の1050')+'条')+link(oldLaw(),'施行法原本・第'+(stage===1?32:33)+'コマ')+link(oldCivil(),'民法原本・第'+[117,100,142][stage]+'コマ')
- timeline();$('nextCase').textContent=stage===2?'もう一度遊ぶ ↻':'次の問題へ →'
- $('desk').scrollIntoView({block:'start'})
+function historical(c){
+ return c.history.map(([day,sha,rev,am,st,txt])=>'<p>'+ext('https://github.com/Kohei-Wada/houritsu/commit/'+sha,day+' 施行版')+' '+esc(st)+'</p><small>'+esc(am)+'</small><p>'+esc(txt)+'</p>').join('')
 }
-$('yes').onclick=()=>judge(true);$('no').onclick=()=>judge(false);$('skip').onclick=()=>judge(null)
-$('nextCase').onclick=()=>{stage=(stage+1)%cases.length;if(!stage)hits=tries=0;render();window.scrollTo(0,0)}
+$('clue').onclick=()=>{let open=$('hinttext').hidden;$('hinttext').hidden=!open;$('clue').setAttribute('aria-expanded',open);$('clue').textContent=open?'ヒントを閉じる':'ヒントを見る'}
+function judge(n){
+ if(answered||!active)return
+ answered=true;const c=active,ok=n===c.answer
+ progress[level].push(n===null?null:+ok);save();showScore()
+ $('tools').hidden=$('answers').hidden=$('hinttext').hidden=true;$('outcome').hidden=$('after').hidden=false
+ $('outcome').innerHTML='<b>'+(n===null?'保留 ・ 採点なし':ok?'正解！':'惜しい！')+'</b><p>'+esc(c.options[c.answer])+'</p>'
+ $('explainTitle').textContent=c.toTitle+' '+numLabel(c.t)+' ／ '+c.status
+ $('reason').textContent=c.why
+ $('evidence').textContent=(c.sample?'冒頭抜粋　'+c.sample+'\n':'')+c.proof+'。参照先推定と設問の解釈は証明外です。'
+ const j=[674,672,676].indexOf(c.id);stage=c.id===675?0:j
+ $('sources').innerHTML=ext(c.source[0],'e-Gov 引用元')+ext(c.target[0],'照合先 '+c.target[1])+(stage>=0?ext(oldLaw(),'施行法原本')+ext(oldCivil(),'民法原本'):'')+courtLinks(c.court)
+ if(stage>=0)timeline()
+ else{
+ $('role').textContent='個別起草者は未調査。収録版の変化と法案の経緯は調査室の記録を参照。'
+ $('trail').innerHTML='<li>'+(historical(c)||'個別の比較資料は未収録。')+'</li>'
+ }
+ $('feedback').innerHTML=reports(c.id,c.src,c.s,c.dst,c.t,c.fromTitle,c.toTitle,'research/records/'+String(c.id).padStart(6,'0').slice(0,2)+'/'+stable(c.id)+'.md',c.id===48904?'附則':'本則')
+ $('nextCase').textContent=progress[level].length===10?'結果を見る →':'次の問題へ →'
+ $('desk').scrollIntoView()
+}
+$('yes').onclick=()=>judge(0);$('no').onclick=()=>judge(1);$('skip').onclick=()=>judge(null)
+$('nextCase').onclick=()=>{render();window.scrollTo(0,0)}
+$('repeat').onclick=()=>{progress[level]=[];save();render()}
+document.querySelectorAll('#levels button').forEach((b,i)=>b.onclick=()=>{if(i!==level){level=i;render()}})
+
 function route(){
- let m=location.hash.match(/^#explore(?:-(90|93|95))?$/)
+ let m=location.hash.match(/^#explore(?:-(?:([A-Z0-9]{15})-)?([0-9_]+))?$/)
  $('play').hidden=!!m;$('explore').hidden=!m;$('mode').textContent=m?'パズルに戻る':'自由探索へ ↗'
  if(m){
    if(!opened){opened=true;stats();api({op:'laws'}).then(a=>{laws=a;for(let k of new Set(a.map(r=>r.kind)))$('kind').add(new Option(k,k));search();$('results').value=A})}
-   load(A,m[1]||'93')
+   load(m[1]||A,m[2]||'93')
  }else{auto=false;$('rotate').textContent='回転を開始'}
  window.scrollTo(0,0)
 }
 $('mode').onclick=()=>{location.hash=$('play').hidden?'play':'explore'}
-$('openCase').onclick=()=>{location.hash='explore-'+cases[stage].s}
+$('openCase').onclick=()=>{location.hash='explore-'+active.src+'-'+active.s}
 $('touchmode').onclick=()=>{let on=cv.classList.toggle('grab');$('touchmode').textContent=on?'縦スクロールに戻す':'3Dを指で回す';$('touchmode').setAttribute('aria-pressed',String(on))}
 cv.onpointercancel=()=>{drag=null}
 window.addEventListener('hashchange',route);render();route()

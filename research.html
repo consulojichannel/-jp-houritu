@@ -1,0 +1,141 @@
+<!doctype html><html lang=ja><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>調査室｜法令星図</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;max-width:1060px;padding:18px;font:16px/1.8 system-ui,sans-serif;background:#081924;color:#edf5f5;overflow-wrap:anywhere}h1,h2,h3{line-height:1.45;margin:.65em 0}h1{font-size:clamp(27px,5vw,44px)}h3,.num{color:#ffcd98}a{color:#7cead8;text-underline-offset:4px;padding:10px 6px;display:inline-block}small,label{color:#b8ced7}header,nav,.buttons{display:flex;gap:8px;flex-wrap:wrap;align-items:center}header{border-bottom:1px solid #315265}header strong{margin-right:auto;font-size:20px}section,details,form{border:1px solid #345166;background:#102736;border-radius:14px;padding:16px;margin:14px 0}summary{cursor:pointer;font-weight:bold;padding:6px}button,input,select{color:inherit;background:#183a4a;border:1px solid #486575;border-radius:9px;min-height:46px;padding:9px;font:inherit;max-width:100%}button{cursor:pointer}button:disabled{opacity:.48}button:hover,.tag{background:#225063}.primary{color:#09262a;background:#86efd8;font-weight:bold}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(212px,100%),1fr));gap:12px}input,select{display:block;width:100%}.buttons{margin-top:14px}.row{display:block;text-decoration:none;padding:14px 4px;border-bottom:1px solid #315265;color:#f4faff}.row:hover{background:#132e42}.row b{color:#89efd8}blockquote,pre{margin:12px 0;white-space:pre-wrap;padding:15px;border-radius:10px;background:#faf3df;color:#203445;font:17px/1.95 serif;max-height:50vh;overflow:auto}code{word-break:break-all}p{margin:8px 0}.recordlinks{border-top:1px solid #386175;margin-top:20px;padding:10px 0}#status{color:#9ad9e7}#cards{margin-bottom:8px}#panel:focus{outline:none}a:focus-visible,button:focus-visible{outline:3px solid orange}@media(max-width:480px){body{padding:12px}section,details,form{padding:11px}h2{font-size:21px}.grid{gap:6px}a{padding:10px 4px}}
+</style>
+<header><strong>法令星図 ・ 調査室</strong><a href="./">パズル</a><a href="./#explore">4D探索</a><a href="https://github.com/consulojichannel/-jp-houritu/tree/main/research">GitHub 台帳</a><a href="https://github.com/consulojichannel/-jp-houritu/tree/main/mcp">MCP</a></header>
+<div id=status role=status>データを照合しています…</div>
+<main id=list>
+<h1>条文のつながりを調べる</h1>
+<p>2026年12月14日基準　9,003法令 ／ 887,430参照</p>
+<p>番号の不一致は調査の出発点です。旧法や経過措置、機械抽出の誤りが含まれます。</p>
+<nav><a href="#JP261214-000674">施行法93条</a><a href="#JP261214-792280">改正前の年金法</a><a href="#JP261214-014312">枝番号の誤読</a><a href="#JP261214-000460">裁判例・相続分</a><a href="#JP261214-000489">裁判例・時効</a></nav>
+<details><summary>調査した範囲と残件</summary><div id=counts></div>
+<p>本則の「第…条」から抽出。参照先の基本附則は区別。未解決の引用先は確定していません。候補・削除・保留等2,952件と出題・裁判例関連45件に台帳があります。立法資料は766法令中336法令で索引または制定法律一覧まで照合。両側未確認257件。履歴比較は参照元2,952件、先の本則2,769件。附則183件の旧版比較、個人起草者や個別の立法理由の全件調査は未実施。裁判例確認は旧民法2条文、2件のみ。</p></details>
+<form id=form><div class=grid>
+<label>参照元の法令名・ID<input id=src placeholder="民法施行法"></label><label>元の条番号<input id=sn placeholder="93 / 12の2"></label>
+<label>参照先の法令名・ID<input id=dst placeholder="民法"></label><label>先の条番号<input id=tn placeholder="1057"></label>
+<label>状態<select id=state><option value="">全状態</option></select></label>
+<label>参照先の区分<select id=layer><option value="">本則と附則</option><option>本則</option><option>附則</option></select></label>
+<label>記録ID<input id=rid placeholder="JP261214-000674"></label>
+<label>対象<select id=scope><option>全参照</option><option>調査台帳</option><option>関連裁判例</option><option>法令一覧</option></select></label></div>
+<div class=buttons><button class=primary>検索</button><button type=button id=reset>条件をクリア</button><button type=button id=csv>絞込CSV</button></div></form>
+<div id=total role=status></div><div id=cards></div><nav><button id=prev>前の25件</button><button id=next>次の25件</button></nav></main>
+<article id=panel hidden tabindex=-1></article>
+<footer><p>非公式の調査記録です。官報が正本です。法的助言ではありません。</p><a href="sources.html">出典・再利用条件</a><a href="https://github.com/consulojichannel/-jp-houritu/blob/main/research/README.md">調査手順・辞書・限界</a></footer>
+<script>
+const hub='https://github.com/consulojichannel/-jp-houritu',siteRoot='https://consulojichannel.github.io/-jp-houritu/',revision='3b459812eeb7c9d3a8e1861a902792ab3c2be3a0'
+const stable=i=>'JP261214-'+String(i).padStart(6,'0')
+const numLabel=n=>{if(!n)return '不明';let [a,...rest]=String(n).split('_');return '第'+a+'条'+rest.map(x=>'の'+x).join('')}
+const ext=(u,x)=>'<a href="'+String(u).replaceAll('&','&amp;').replaceAll('"','%22')+'" target="_blank" rel="noopener noreferrer">'+esc(x)+' ↗</a>'
+
+function reports(i,a,s,b,t,name,target,file,layer='本則'){
+ const id=stable(i),path=file||'data/register.bin',u=siteRoot+'research.html#'+id
+ const cut=x=>x.length>18?x.slice(0,18)+'…':x
+ const label=cut(name)+' '+numLabel(s)+' → '+cut(target||'未特定')+' '+(layer==='附則'?'附則':'')+numLabel(t)
+ const text=id+' ／ 2026-12-14 ／ '+revision+'\n'+label+'\n'+a+' → '+(b||'未特定')+'\n'+u+'\n'+hub+'/blob/'+revision+'/'+path+'\n\n誤りの箇所：\n修正案：\n根拠・出典：\n\n公開投稿です。個人情報を書かないでください。'
+ const params=new URLSearchParams({title:'['+id+'] '+label,body:text})
+ return '<div class="recordlinks">'+ext(u,id+' 個別記録')+ext(hub+'/blob/main/'+path,file?'GitHub 台帳':'全件索引')+ext(hub+'/blob/'+revision+'/'+path,'引用用・版固定')+ext(hub+'/commits/main/'+path,'変更履歴')+ext(hub+'/issues?q=is%3Aissue%20'+id,'既存Issueを確認')+ext(hub+'/issues/new?'+params,'調査結果の誤りを報告')+'<p>Issue は公開投稿です。ログインが必要です。個人情報は書かないでください。</p></div>'
+}
+function courtLinks(c){
+ return c?'<h3>関連裁判例</h3><b>'+esc(c.事件)+'</b><p>'+esc(c.判断)+'</p><p>'+esc(c.関係)+'</p>'+ext(c.事件概要,'事件概要')+ext(c.判断箇所,'判断 '+c.判断箇所.split('=')[1]+'頁'):''
+}
+
+const cached=new Map(),recent=new Map()
+async function getPack(name){
+ if(!cached.has(name)){
+  let p=(async()=>{
+   let resp
+   for(let attempt=0;attempt<3;attempt++){
+    try{resp=await fetch(new URL('data/'+name+'.bin',document.baseURI));if(resp.ok)break}
+    catch(e){if(attempt===2)throw e}
+    await new Promise(done=>setTimeout(done,300*(attempt+1)))
+   }
+   if(!resp.ok)throw new Error(name+' '+resp.status)
+   let bytes=await resp.arrayBuffer()
+   if(new Uint8Array(bytes)[0]!==31)return JSON.parse(new TextDecoder().decode(bytes))
+   return new Response(new Blob([bytes]).stream().pipeThrough(new DecompressionStream('gzip'))).json()
+  })()
+  cached.set(name,p);p.catch(()=>{cached.delete(name);})
+  if(cached.size>16)cached.delete(cached.keys().next().value)
+ }
+ return cached.get(name)
+}
+
+const $=id=>document.getElementById(id),esc=x=>String(x??'').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;')
+let C,I,F,K,S,rows=[],page=0,mode=false,serial=0
+const title=i=>C.laws[K[i]]?.title||'未特定',fn=x=>x.toLocaleString('ja'),norm=x=>x.trim().normalize('NFKC').replace(/第|条|\s/g,'').replace(/[のノ-]/g,'_')
+const go=i=>'#'+stable(i),nm=(i,s)=>esc(title(i))+' '+numLabel(s)
+function search(){
+ const val=k=>$(k).value.trim().normalize('NFKC'),q=val('src'),to=val('dst'),a=norm(val('sn')),b=norm(val('tn')),state=val('state'),layer=val('layer'),scope=val('scope'),id=val('rid').toUpperCase()
+ const match=(i,x)=>!x||K[i]===x.toUpperCase()||title(i).normalize('NFKC').includes(x)
+ const left=K.map((_,i)=>match(i,q)),right=K.map((_,i)=>match(i,to))
+ mode=scope==='法令一覧';rows=[];page=0
+ if(mode){rows=K.map((_,i)=>i).filter(i=>left[i]);$('total').textContent='法令一覧は参照元の法令名・IDのみで検索　'}
+ else I.rows.forEach(([x,s,y,t,v,w],j)=>{
+ if(!left[x]||to&&!right[y]||a&&a!==s||b&&b!==t||state&&state!==S[v]||layer&&layer!==(w?'附則':'本則')||id&&id!==stable(j+1)&&id!==String(j+1)||scope==='調査台帳'&&!F.notes[j+1]||scope==='関連裁判例'&&(w||!F.cases[K[y]+'/'+t]))return
+ rows.push(j+1)})
+ paint()
+}
+function paint(){
+ $('total').textContent=(mode?'法令名・IDのみで抽出　':'')+fn(rows.length)+'件　'+(rows.length?fn(page+1)+'〜'+fn(Math.min(page+25,rows.length)):'該当なし')
+ $('prev').disabled=!page;$('next').disabled=page+25>=rows.length;$('csv').disabled=!rows.length
+ $('cards').innerHTML=rows.slice(page,page+25).map(i=>{
+ if(mode)return '<a class=row href="#'+K[i]+'"><b>'+K[i]+'</b>　'+esc(title(i))+'</a>'
+ let [x,s,y,t,v,w]=I.rows[i-1]
+ return '<a class=row href="'+go(i)+'"><b>'+stable(i)+'　'+S[v]+'</b>　<small>'+(F.notes[i]?'台帳あり':'機械抽出')+'</small><br>'+nm(x,s)+' → '+(w?'附則 ':'')+nm(y,t)+'</a>'}).join('')
+}
+function exportCSV(){
+ const parts=['\ufeff'],fields=mode?['法令ID','法令名','版']:['ID','元ID','元法令','元条','先ID','先法令','先条','状態','区分','基準日','URL']
+ const line=xs=>xs.map(x=>'"'+String(x??'').replace(/^[=+@-]/,"'$&").replaceAll('"','""')+'"').join(',')+'\r\n'
+ parts.push(line(fields))
+ for(let start=0;start<rows.length;start+=5000)parts.push(rows.slice(start,start+5000).map(i=>{
+ if(mode)return line([K[i],title(i),C.laws[K[i]].rev])
+ let [x,s,y,t,v,w]=I.rows[i-1];return line([stable(i),K[x],title(x),s,K[y],title(y),t,S[v],w?'附則':'本則','2026-12-14',siteRoot+'research.html'+go(i)])}).join(''))
+ const a=document.createElement('a');a.href=URL.createObjectURL(new Blob(parts,{type:'text/csv;charset=utf-8'}));a.download='JP261214.csv';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),30000)
+}
+function refs(k){
+ const data=o=>Object.entries(o||{}).map(([j,v])=>v.startsWith('https://')?ext(v,j):'<p>'+esc(j)+'　'+esc(v)+'</p>').join('')
+ return data(F.enact[k])+(F.sources[k]?data(F.sources[k]):'<p>追加立法資料の詳細未取得・未確認</p>')+'<p>提出者・議案区分は法案全体の情報。議事日程は索引掲載の会議例で、個々の条の審議を示すとは限りません。</p>'
+}
+async function block(i,n,isSupp,official,changes,label){
+ const k=K[i];if(!k)return '<section>参照先法令は未特定です。</section>'
+ const law=C.laws[k],g=law.g,base='https://laws.e-gov.go.jp/law/'+k+'/'+law.rev.slice(16)
+ const [b,a]=await Promise.all([getPack('b'+g),getPack('anchors'+g)])
+ let anchor=!isSupp&&a[k][n]?.[0],body=b[k][(isSupp?'S':'')+n]
+ let h=changes?.map(([day,sha,rev,am,st,raw])=>'<hr>'+ext('https://github.com/Kohei-Wada/houritsu/commit/'+sha,day+' 施行版')+'　'+esc(st)+'<p>'+esc(am)+'</p><code>'+esc(rev)+'</code>'+(raw?'<blockquote>'+esc(raw)+'</blockquote>':'')).join('')
+ return '<section><small>'+label+' ／ '+esc(law.rev)+'</small><h2>'+esc(law.title)+' '+(isSupp?'附則':'')+numLabel(n)+'</h2>'+ext(official?.[0]||base+(anchor?'#'+anchor:''),'e-Gov '+(official?.[1]||(anchor?'該当条':'版冒頭・条番号で検索')))+'<blockquote>'+esc(body||'該当本文を取得できません。判定は状態欄を参照。')+'</blockquote><details><summary>改正前後と制定資料</summary>'+refs(k)+(h||'<p>個別見出しの履歴未調査または対象外</p>')+'<p>初回観測と見出し・本文の変化を表示。主に2015年頃以降。収録時期は成立日を意味しません。見出し未検出は抄録や表記差でも生じます。</p></details></section>'
+}
+async function route(){
+ const ticket=++serial,key=location.hash.slice(1),panel=$('panel')
+ $('list').hidden=!!key;panel.hidden=!key;$('status').textContent=''
+ if(!key)return
+ panel.innerHTML='<a href="#">← 検索結果へ</a><p>資料を開いています…</p>'
+ const back='<a href="#">← 検索結果へ</a>'
+ if(C.laws[key]){
+ const l=C.laws[key],body=(await getPack('b'+l.g))[key]
+ if(ticket!==serial)return
+ panel.innerHTML=back+'<h1>'+esc(l.title)+'</h1><code>'+l.rev+'</code>'+ext('https://laws.e-gov.go.jp/law/'+key+'/'+l.rev.slice(16),'e-Gov')+'<p>収録条数（基本附則含む） '+Object.keys(body).length+'</p><button id=related>参照元として検索</button>'+refs(key)
+ $('related').onclick=()=>{$('reset').click();$('src').value=key;search();location.hash=''};return
+ }
+ const i=/^JP261214-\d{6}$/.test(key)?Number(key.slice(-6)):0
+ if(!I.rows[i-1]){panel.innerHTML=back+'<p>このIDはありません。</p>';return}
+ const [x,s,y,t,v,w]=I.rows[i-1],a=K[x],b=K[y],r=F.notes[i],state=S[v]
+ const [edge,left,right]=await Promise.all([getPack('e'+C.laws[a].g),block(x,s,false,r?.source,r?.before,'参照元'),block(y,t,w,r?.target,r?.after,'参照先')])
+ if(ticket!==serial)return
+ const row=edge[a].find(z=>z[0]===i)
+ const court=!w&&F.cases[b+'/'+t]
+ panel.innerHTML=back+'<h1>'+key+'<br><span class=num>'+state+'</span></h1><p>基準日・機械照合日 2026-12-14 ／ '+(r?'調査台帳 v1':'個別史料未調査')+'</p><h2>'+nm(x,s)+' → '+(w?'附則 ':'')+nm(y,t)+'</h2><blockquote>'+esc(row[4])+'</blockquote><p>機械抽出　'+esc(row[7])+' ／ '+esc(row[8])+'</p><p>'+esc(r?.finding||'個別の解釈は未調査。')+'</p><p>'+esc(r?.proof||(v===0?'Lean 4 native_decide 番号表のみ':'Lean 判定対象外'))+'。抽出、法令や版の推定、解釈は証明外です。不一致は法的誤りを意味しません。</p>'+reports(i,a,s,b,t,title(x),title(y),r?.file,row[6])+left+right+(courtLinks(court)||'<p>個別の裁判例は未調査です。</p>')+'<p>原案執筆者・個別の立法理由　'+(a==='131AC0000000011'&&['90','93','95'].includes(s)?'確認した資料からは特定できません。':'未調査')+'</p>'+back
+ panel.focus();scrollTo(0,0)
+}
+function fail(){$('status').textContent='読込失敗。通信を確認し再読み込みしてください。'}
+window.addEventListener('unhandledrejection',fail)
+Promise.all(['catalog','register','findings'].map(getPack)).then(data=>{
+ [C,I,F]=data;K=I.keys;S=Object.keys(I.states)
+ S.forEach(k=>$('state').add(new Option(k,k)));$('state').value='不存在候補'
+ $('counts').textContent=S.map(k=>k+' '+fn(I.states[k])).join(' ／ ')
+ $('form').onsubmit=e=>{e.preventDefault();search()};$('reset').onclick=()=>{HTMLFormElement.prototype.reset.call($('form'));search()};$('csv').onclick=exportCSV
+ for(let k of ['prev','next'])$(k).onclick=()=>{page+=k==='prev'?-25:25;paint();$('total').scrollIntoView()}
+ search();window.addEventListener('hashchange',route);return route()
+}).catch(fail)
+
+</script></html>

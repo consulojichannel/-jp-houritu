@@ -1,0 +1,167 @@
+"""Japanese law atlas. Local read-only MCP via newline-delimited JSON-RPC."""
+import argparse,functools,gzip,io,json,os,re,sys,tempfile,unicodedata,urllib.request,zipfile
+from pathlib import Path
+REPO='consulojichannel/-jp-houritu'
+GH='https://github.com/'+REPO
+API='https://api.github.com/'
+DAY='2026-12-14'
+def fetch(url):
+ if offline:raise RuntimeError('オフライン。未取得のデータは --sync で取得してください')
+ with urllib.request.urlopen(urllib.request.Request(url,headers={'User-Agent':'LawAtlas-MCP/1'}),timeout=90) as r:return r.read()
+def atomic(p,b):
+ p.parent.mkdir(parents=True,exist_ok=True)
+ with tempfile.NamedTemporaryFile(dir=p.parent,delete=False) as f:f.write(b)
+ os.replace(f.name,p)
+def pin(v):
+ if not re.fullmatch('[0-9a-f]{40}',v):raise ValueError('コミットは40桁の小文字のSHAを指定')
+ return v
+def choose():
+ global sha
+ if sha:return sha
+ ref=cache/'current'
+ if ref.exists():sha=pin(ref.read_text().strip())
+ else:update()
+ return sha
+def update():
+ global sha
+ obj=json.loads(fetch(API+'repositories/1495865619'))
+ if obj['full_name']!=REPO:raise ValueError('リポジトリ移転を確認してください')
+ new=pin(json.loads(fetch(API+'repos/'+REPO+'/commits/main'))['sha'])
+ path=cache/new/'catalog.bin'
+ data=fetch('https://raw.githubusercontent.com/'+REPO+'/'+new+'/data/catalog.bin')
+ if 'laws' not in json.loads(gzip.decompress(data)):raise ValueError('版不一致')
+ atomic(path,data);atomic(cache/'current',new.encode());sha=new
+def sync():
+ rev=choose()
+ data=fetch('https://codeload.github.com/'+REPO+'/zip/'+rev)
+ with zipfile.ZipFile(io.BytesIO(data)) as z:
+  for f in z.namelist():
+   m=re.fullmatch(r'[^/]+/data/([a-z0-9]+\.bin)',f)
+   if m:atomic(cache/rev/m[1],z.read(f))
+ atomic(cache/rev/'complete',rev.encode())
+@functools.lru_cache(12)
+def packed(rev,key):
+ if not re.fullmatch('[a-z0-9]+',key):raise ValueError('無効なデータ名')
+ file=cache/rev/(key+'.bin')
+ raw=file.read_bytes() if file.exists() else fetch('https://raw.githubusercontent.com/'+REPO+'/'+rev+'/data/'+file.name)
+ try:data=json.loads(gzip.decompress(raw))
+ except Exception as e:raise ValueError('キャッシュ破損。--sync で再取得してください') from e
+ if not file.exists():atomic(file,raw)
+ return data
+def get(key):return packed(choose(),key)
+def fixed(file):return GH+'/blob/'+choose()+'/'+file
+def ident(i):return f'JP261214-{i:06}'
+def norm(s):return unicodedata.normalize('NFKC',s).strip()
+def number(s):return re.sub('[のノ-]','_',re.sub('[第条 ]','',norm(s)))
+def entry(k,n='',supp=False):
+ l=get('catalog')['laws'][k];g=str(l['g'])
+ u='https://laws.e-gov.go.jp/law/'+k+'/'+l['rev'][16:]
+ result=dict(法令ID=k,法令名=l['title'],版=l['rev'],出典=u,資料=fixed('data/b'+g+'.bin'))
+ if n:
+  a=None if supp else get('anchors'+g)[k].get(n)
+  body=get('b'+g)[k].get(('S' if supp else '')+n)
+  if a:result['出典']+='#'+a[0]
+  result.update(条=n,区分='附則' if supp else '本則',原文=body[:1800] if body else '本文未取得',省略=bool(body and len(body)>1800))
+ return result
+def detail(id):
+ if re.fullmatch('[0-9A-Z]{15}',id):
+  if id not in get('catalog')['laws']:raise ValueError('該当法令なし')
+  return entry(id)
+ if not re.fullmatch('JP261214-[0-9]{6}',id):raise ValueError('ID形式を確認')
+ i=int(id[-6:]);r=get('register')
+ if not 1<=i<=len(r['rows']):raise ValueError('該当記録なし')
+ x,s,y,t,v,w=r['rows'][i-1];a=r['keys'][x];b=r['keys'][y] if y>=0 else None
+ g=str(get('catalog')['laws'][a]['g'])
+ row=next(z for z in get('e'+g)[a] if z[0]==i)
+ f=get('findings');note=f['notes'].get(str(i),{})
+ return dict(ID=id,状態=row[5],抽出=row[4],規則=row[7],根拠=row[8],参照元=entry(a,s),参照先=entry(b,t,w) if b else '未特定',調査=note.get('finding','個別史料未調査'),証明=note.get('proof','Lean 4 番号表のみ' if row[5]=='存在' else '判定対象外'),元履歴=note.get('before',[])[-2:],先履歴=note.get('after',[])[-2:],提出資料=[f['sources'].get(k,'未確認') for k in (a,b)],判例=f['cases'].get(str(b)+'/'+t,'未調査') if not w else '未調査',記録=fixed(note.get('file','data/e'+g+'.bin')))
+scopes=['法令','条文','参照','候補','調査','履歴','判例']
+def search(scope='法令',query='',law='',article='',target='',target_article='',state='',offset=0,limit=10):
+ c=get('catalog')['laws'];query=norm(query);article=number(article);target_article=number(target_article)
+ m=re.fullmatch(r'(.+?)\s*第?([0-9]+)条((?:の[0-9]+)*)',query)
+ if m and not law and not article and scope not in ('法令','履歴'):
+  law=m[1].strip();article=number(m[2]+m[3]);query=''
+ if scope in ('法令','条文','履歴','判例') and (target or target_article or state):raise ValueError('先と状態は参照・候補・調査で指定')
+ if scope in ('法令','履歴') and article:raise ValueError('条は条文・参照・調査・候補・判例で指定。履歴はqueryで抜粋を検索')
+ if scope=='候補' and state and state!='不存在候補':raise ValueError('候補の対象は不存在候補のみ')
+ def match(k,q):return not q or k==q or q in c.get(k,{}).get('title','')
+ def records():
+  if scope=='判例':
+   for key,obj in get('findings')['cases'].items():
+    k,n=key.split('/')
+    if not match(k,law) or article and n!=article:continue
+    if query in c[k]['title']+key+str(obj):yield dict(法令=c[k]['title'],条=n,裁判例=obj,出典=fixed('research/cases.json'))
+  elif scope in ['法令','条文','履歴']:
+   if scope!='法令' and not law and not offline and not (cache/choose()/'complete').exists():raise ValueError('条文・履歴の全体検索は --sync 後に実行、または law で法令名・IDを指定')
+   for k,l in c.items():
+    if not match(k,law):continue
+    group=str(l['g'])
+    if scope=='法令':
+     if match(k,query):yield entry(k)
+    elif scope=='条文':
+     for n,body in get('b'+group)[k].items():
+      if (not article or article==n.lstrip('S') or article==n) and query in body+l['title']+n:yield entry(k,n.lstrip('S'),n.startswith('S'))
+    else:
+     for day,commit,body,diff,links in get('h'+group)[k]:
+      if query in day+body+diff+l['title'] and (not article or article in diff):
+       yield dict(法令ID=k,法令名=l['title'],施行日=day,版=commit,抜粋=body[:400],差分=diff[:800],出典='https://github.com/Kohei-Wada/houritsu/commit/'+commit,記録=fixed('data/h'+group+'.bin'))
+  else:
+   r=get('register');keys=r['keys'];states=list(r['states'])
+   notes=get('findings')['notes'] if scope=='調査' else {}
+   for i,(x,s,y,t,v,w) in enumerate(r['rows'],1):
+    st=states[v];a=keys[x];b=keys[y] if y>=0 else ''
+    if scope=='候補' and st!='不存在候補' or state and state!=st:continue
+    if article and s!=article or target_article and t!=target_article or not match(a,law) or not match(b,target):continue
+    f=notes.get(str(i))
+    if scope=='調査' and not f:continue
+    dest=c.get(b,{}).get('title','未特定')
+    if query and query not in ident(i)+a+b+c[a]['title']+dest+st+str(f or ''):continue
+    yield dict(ID=ident(i),元=c[a]['title'],元ID=a,元条=s,先=dest,先ID=b,先条=t,状態=st,区分='附則' if w else '本則',調査=f['finding'] if f else '詳細はIDで取得',記録=fixed(f['file'] if f else 'data/register.bin'))
+ import itertools
+ a=list(itertools.islice(records(),offset,offset+limit+1))
+ return dict(結果=a[:limit],次のoffset=offset+limit if len(a)>limit else None)
+fields={k:{'type':'string','maxLength':180} for k in ['query','law','article','target','target_article','state']}
+fields.update(scope={'type':'string','enum':scopes},offset={'type':'integer','minimum':0,'maximum':1000000},limit={'type':'integer','minimum':1,'maximum':30})
+tools=[dict(name='search',description='法令・条文・参照・候補・調査・履歴・判例を検索。lawは元法令名かID、articleは条、targetとtarget_articleは先、stateは状態。枝は12_2。履歴は抜粋検索。',inputSchema={'type':'object','properties':fields,'additionalProperties':False}),dict(name='detail',description='JP261214-000674 等の記録ID、または法令IDで取得。',inputSchema={'type':'object','properties':{'id':{'type':'string','maxLength':32}},'required':['id'],'additionalProperties':False})]
+for t in tools:t['annotations']={'readOnlyHint':True,'destructiveHint':False}
+def invoke(name,args):
+ spec=next((t['inputSchema'] for t in tools if t['name']==name),None)
+ if not spec or not isinstance(args,dict) or not all(k in args for k in spec.get('required',[])):raise ValueError('ツール名・必須項目を確認')
+ for k,v in args.items():
+  rule=spec['properties'].get(k)
+  if not rule:raise ValueError('未知の引数')
+  if rule['type']=='integer':
+   if type(v)!=int or not rule['minimum']<=v<=rule['maximum']:raise ValueError('ページ範囲外')
+  elif type(v)!=str or len(v)>rule.get('maxLength',180) or 'enum' in rule and v not in rule['enum']:raise ValueError('検索条件を確認')
+ data=(search if name=='search' else detail)(**args)
+ return dict(基準日=DAY,データ版=choose(),固定出典=fixed('research/README.md'),限界='Lean 4 は採用番号表の存在・削除・不存在候補のみ。抽出、旧法の適用、解釈は対象外。掲載のない判例・個人起草者は未確認。',**data)
+def respond(req):
+ if not isinstance(req,dict):return {'jsonrpc':'2.0','id':None,'error':{'code':-32600,'message':'Invalid Request'}}
+ if 'id' not in req:return
+ out=dict(jsonrpc='2.0',id=req['id']);method=req.get('method');p=req.get('params') or {}
+ if not isinstance(p,dict):out['error']=dict(code=-32602,message='Invalid params')
+ elif method=='initialize':
+  ver=p.get('protocolVersion')
+  out['result']=dict(protocolVersion=ver if ver in ['2024-11-05','2025-03-26','2025-06-18','2025-11-25'] else '2025-11-25',capabilities={'tools':{}},serverInfo={'name':'law-atlas-jp','version':'1.0.0'})
+ elif method=='ping':out['result']={}
+ elif method=='tools/list':out['result']=dict(tools=tools)
+ elif method=='tools/call':
+  try:value=json.dumps(invoke(p.get('name'),p.get('arguments',{})),ensure_ascii=False);err=False
+  except Exception as e:
+   value=str(e) if type(e) in [ValueError,RuntimeError] else 'データ取得失敗。ネットワークまたはキャッシュを確認してください';err=True
+  out['result']=dict(content=[dict(type='text',text=value)],isError=err)
+ else:out['error']=dict(code=-32601,message='Method not found')
+ return out
+if __name__=='__main__':
+ parser=argparse.ArgumentParser()
+ for option in ('sync','update','offline'):parser.add_argument('--'+option,action='store_true')
+ parser.add_argument('--commit',type=pin);parser.add_argument('--cache',type=Path,default=Path.home()/'.law-atlas-jp')
+ options=parser.parse_args();cache=options.cache;sha=options.commit;offline=options.offline
+ if options.update and sha or offline and (options.update or options.sync):parser.error('版固定・更新・オフラインの組合せを確認')
+ if options.update:update()
+ if options.sync:sync()
+ if options.update or options.sync:print(choose(),file=sys.stderr);sys.exit(0)
+ for line in sys.stdin.buffer:
+  try:reply=respond(json.loads(line))
+  except Exception:reply={'jsonrpc':'2.0','id':None,'error':dict(code=-32700,message='Parse error')}
+  if reply:print(json.dumps(reply,ensure_ascii=True),flush=True)
