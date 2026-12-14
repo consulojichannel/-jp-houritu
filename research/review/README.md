@@ -1,6 +1,6 @@
 # 反証レビュー 100件
 
-対象は統合版の index.html、research.html、mcp/law_mcp.py、data/register.bin、data/findings.bin、data/fields.bin を順に連結した SHA-256 9d30c17d228a1607b14596a13443aa46888cf42c42c7564c4ddd4c2c2b063c2f。台帳データ初版 3b459812eeb7c9d3a8e1861a902792ab3c2be3a0。各行は別々の仮説。最終列の再検査は件数外。
+対象は統合版の index.html、research.html、mcp/law_mcp.py、data/register.bin、data/findings.bin、data/fields.bin を順に連結した SHA-256 0e38e777fd429d7204c74f4a2a6eb82b37145cb49388dab8eed6a8f96a979ed3。台帳データ初版 3b459812eeb7c9d3a8e1861a902792ab3c2be3a0。各行は別々の仮説。最終列の再検査は件数外。
 
 再現はチェックアウトで python -m pip install playwright の後、Chromeを用意して python research/review/checks.py を実行。合成引数とローカルの公開データ、空の一時キャッシュ、ループバック限定の画面試験を使用。Issue投稿や外部へのテストリクエストは行わない。全ての法的解釈・ブラウザ・史料を保証する試験ではない。
 
@@ -50,7 +50,7 @@
 |42|経過措置を省略|674 附則25条|True|True|合格|変更不要・合格|
 |43|旧900条の判決を現在の相続分と混同|460 判例|True|True|合格|変更不要・合格|
 |44|旧724条を時効と取り違え|489 判断|True|True|合格|変更不要・合格|
-|45|裁判所の表紙だけにリンク|決定・判決|{'15', '11'}|{'15', '11'}|合格|変更不要・合格|
+|45|裁判所の表紙だけにリンク|決定・判決|{'11', '15'}|{'11', '15'}|合格|変更不要・合格|
 |46|裁判所が全引用の誤りを確認したと扱う|判例関係|True|True|合格|変更不要・合格|
 |47|一般記録の裁判例未確認を該当なしにする|792280|True|True|合格|変更不要・合格|
 |48|旧所有者へ報告先が残る|全Markdown|True|True|合格|変更不要・合格|
