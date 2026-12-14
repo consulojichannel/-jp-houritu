@@ -1,0 +1,442 @@
+{
+ "昭和三十六年法律第百八十一号": {
+  "sha256": "32225962e424358fcf0d3aa46f5efa22351acb8ab4ab530f6f25dbe4a257b6bb",
+  "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/03919611101181.htm",
+  "title": "通算年金通則法",
+  "heads": [
+   "9"
+  ],
+  "coordinates": [
+   "9/1"
+  ]
+ },
+ "平成六年法律第九十五号": {
+  "sha256": "dfa80abbf519934742611987885a45b60486c76ce47a2bb24cbd7f35ad3e1348",
+  "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/13119941109095.htm",
+  "title": "国民年金法等の一部を改正する法律",
+  "heads": [
+   "S26"
+  ],
+  "coordinates": [
+   "S26/1"
+  ]
+ },
+ "昭和五十九年法律第七十一号": {
+  "sha256": "192d4e360e89b32638689f860e7025924f3da0abf33b99a88062f11d910045af",
+  "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/10119840810071.htm",
+  "title": "たばこ事業法等の施行に伴う関係法律の整備等に関する法律",
+  "heads": [
+   "S4"
+  ],
+  "coordinates": [
+   "S4/2"
+  ]
+ },
+ "昭和五十九年法律第八十七号": {
+  "sha256": "f0d7ba2aa83f0dce7125651559b0786eaab2a031e2efa50bb1611fc457a26ce2",
+  "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/10219841225087.htm",
+  "title": "日本電信電話株式会社法及び電気通信事業法の施行に伴う関係法律の整備等に関する法律",
+  "heads": [
+   "S4"
+  ],
+  "coordinates": [
+   "S4/2"
+  ]
+ },
+ "平成十九年法律第七号": {
+  "sha256": "6d3711746109507561e86e24e1752eecbffbf7550222b802f1c5bbdd7c9ff2f6",
+  "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/16620070330007.htm",
+  "title": "独立行政法人国立博物館法の一部を改正する法律",
+  "heads": [
+   "S4"
+  ],
+  "coordinates": [
+   "S4/2"
+  ]
+ },
+ "平成十年法律第四十四号": {
+  "sha256": "7479aa5abdb838e22279aafd6f06cdd79d255df9efe0edaf4aed340611915fe9",
+  "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/h142044.htm",
+  "title": "日本貿易振興会法及び通商産業省設置法の一部を改正する法律",
+  "heads": [
+   "S3"
+  ],
+  "coordinates": [
+   "S3/1"
+  ]
+ },
+ "昭和五十年法律第四十一号": {
+  "sha256": "032ef9eb0d39c7c2e52a5b1f27dc9a416374668d5b930e2d6042534b7afa4e7b",
+  "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/07519750619041.htm",
+  "title": "下水道事業センター法の一部を改正する法律",
+  "heads": [
+   "S2"
+  ],
+  "coordinates": [
+   "S2/1"
+  ]
+ },
+ "昭和三十六年法律第七十三号": {
+  "sha256": "01e02c62b53c16911f40ac440a2f4153f760d6197f1dfc3a6c35c5feccf65ed4",
+  "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/03819610428073.htm",
+  "title": "国内旅客船公団法の一部を改正する法律",
+  "heads": [
+   "S2"
+  ],
+  "coordinates": [
+   "S2/1"
+  ]
+ },
+ "昭和五十九年法律第五十七号": {
+  "sha256": "b765714f5fcfd10f01f2e9e6671c6763512ce7a97565cfb9a2f30a725e6df1d1",
+  "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/10119840713057.htm",
+  "title": "日本原子力研究所法の一部を改正する法律",
+  "heads": [
+   "S2"
+  ],
+  "coordinates": [
+   "S2/1"
+  ]
+ },
+ "昭和三十九年法律第十五号": {
+  "sha256": "70a912e74f222054a8798435547a43bd358556af126ddaa1227220f67217ad32",
+  "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/04619640327015.htm",
+  "title": "日本観光協会法の一部を改正する法律",
+  "heads": [
+   "S2"
+  ],
+  "coordinates": [
+   "S2/1"
+  ]
+ },
+ "昭和四十三年法律第七十三号": {
+  "sha256": "58d0bba991cc2398900e96600e9dec5ab4d8a29384c41659bb2885af7a6ef5f3",
+  "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/05819680529073.htm",
+  "title": "水資源開発公団法の一部を改正する法律",
+  "heads": [
+   "S2"
+  ],
+  "coordinates": [
+   "S2/1"
+  ]
+ },
+ "昭和四十七年法律第七十四号": {
+  "sha256": "400e104e1d9f56d8b43c2912cb8acad8fb18b06ccd2058d70fafaafec51a54f0",
+  "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/06819720616074.htm",
+  "title": "産炭地域振興事業団法の一部を改正する法律",
+  "heads": [
+   "S2"
+  ],
+  "coordinates": [
+   "S2/1"
+  ]
+ },
+ "昭和四十九年法律第六十九号": {
+  "sha256": "25c96962aedae39a80147d18dd59031524eba78bae3a86a42880c4148ad50685",
+  "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/07219740601069.htm",
+  "title": "工業再配置・産炭地域振興公団法の一部を改正する法律",
+  "heads": [
+   "S2"
+  ],
+  "coordinates": [
+   "S2/1"
+  ]
+ },
+ "平成二年法律第六号": {
+  "sha256": "f3eb5313b7d2917f1804abeee145dca1e2c992ce1f4207406b13c8f3daaa294b",
+  "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/11819900330006.htm",
+  "title": "国立劇場法の一部を改正する法律",
+  "heads": [
+   "S2"
+  ],
+  "coordinates": [
+   "S2/1"
+  ]
+ },
+ "平成元年法律第三十九号": {
+  "sha256": "f1bdfb37b385d8d226721b89a180dd7498e119a46f5b179f01380a21d1ac2557",
+  "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/11419890628039.htm",
+  "title": "日本労働協会法の一部を改正する法律",
+  "heads": [
+   "S2"
+  ],
+  "coordinates": [
+   "S2/1"
+  ]
+ },
+ "昭和六十年法律第四十七号": {
+  "sha256": "c28a7ad4d4312ee73de09e99c4cb5456f29cd76424cad7391bb4f5c5c33b8224",
+  "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/10219850607047.htm",
+  "title": "公共用飛行場周辺における航空機騒音による障害の防止等に関する法律の一部を改正する法律",
+  "heads": [
+   "S4"
+  ],
+  "coordinates": [
+   "S4/1"
+  ]
+ },
+ "平成十四年法律第百八十五号": {
+  "sha256": "ba629eb35407014039185c2359a1d3dfe16643e4d4f132cb81dc546dd83d531f",
+  "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/15520021218185.htm",
+  "title": "海洋汚染及び海上災害の防止に関する法律の一部を改正する法律",
+  "heads": [
+   "S2"
+  ],
+  "coordinates": [
+   "S2/1"
+  ]
+ },
+ "平成二十年法律第四十六号": {
+  "sha256": "fdefa449527ba4e79ccd669896433d15e77b7734d5602511234eda7dd0972f44",
+  "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/16920080530046.htm",
+  "title": "電子情報処理組織による税関手続の特例等に関する法律の一部を改正する法律",
+  "heads": [
+   "S12"
+  ],
+  "coordinates": [
+   "S12/1"
+  ]
+ },
+ "平成十八年法律第百十九号": {
+  "sha256": "f49653ed802ab0f78f03b7286faa1e78135c849f5cf4f39eef07db58ec0295e1",
+  "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/16520061222119.htm",
+  "title": "独立行政法人平和祈念事業特別基金等に関する法律の廃止等に関する法律",
+  "heads": [
+   "S2"
+  ],
+  "coordinates": [
+   "S2/1"
+  ]
+ },
+ "平成十四年法律第百三十三号": {
+  "sha256": "99b7c515167345f5442b31d6b97ccd9a7470b1b5d3bf9528a9002c9acaa8bd50",
+  "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/15520021206133.htm",
+  "title": "平和祈念事業特別基金等に関する法律の一部を改正する法律",
+  "heads": [
+   "S2"
+  ],
+  "coordinates": [
+   "S2/1"
+  ]
+ },
+ "平成十九年法律第八十九号": {
+  "sha256": "15317f0e9d7a9b64bbbb4e90364f51185606cda99dcfad166eaadf27b323c82a",
+  "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/16620070620089.htm",
+  "title": "国立大学法人法の一部を改正する法律",
+  "heads": [
+   "S2"
+  ],
+  "coordinates": [
+   "S2/1"
+  ]
+ },
+ "令和元年法律第十一号": {
+  "sha256": "ff16b581fb31eafef36b6e52e17c2707b1a3ff11881663862fa728b103da9b27",
+  "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/19820190524011.htm",
+  "title": "学校教育法等の一部を改正する法律",
+  "heads": [
+   "S3"
+  ],
+  "coordinates": [
+   "S3/1"
+  ]
+ },
+ "昭和五十五年法律第九十二号": {
+  "sha256": "b613b1814e245185ebbf5d3815819ae81ac693521ef60b5c91e5310d287e01fc",
+  "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/09319801129092.htm",
+  "title": "日本原子力船開発事業団法の一部を改正する法律",
+  "heads": [
+   "S2"
+  ],
+  "coordinates": [
+   "S2/1"
+  ]
+ },
+ "平成十四年法律第百三十一号": {
+  "sha256": "001167eb067a16eaae179577b112cd7f5f3527eb99b77c47585aed6fa3d9be6a",
+  "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/15520021204131.htm",
+  "title": "独立行政法人水産総合研究センター法の一部を改正する法律",
+  "heads": [
+   "S5"
+  ],
+  "coordinates": [
+   "S5/1"
+  ]
+ },
+ "平成二十八年法律第三十九号": {
+  "sha256": "0d3ea5b844408773d4d5b6c4a660a9d24bf36659d5f4bdaedef189dae272c9ac",
+  "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/19020160518039.htm",
+  "title": "漁業経営に関する補償制度の改善のための漁船損害等補償法及び漁業災害補償法の一部を改正する等の法律",
+  "heads": [
+   "S4"
+  ],
+  "coordinates": [
+   "S4/1"
+  ]
+ },
+ "昭和二十九年法律第八十四号": {
+  "sha256": "fac93d61ef01c6553f7922c6b0d2043c32cce88769c5f7b6589ada976fec8105",
+  "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/01919540501084.htm",
+  "title": "保安林整備臨時措置法",
+  "heads": [
+   "2"
+  ],
+  "coordinates": [
+   "2/1"
+  ]
+ },
+ "平成十六年法律第三十五号": {
+  "sha256": "e18984d8163e57b761a50707bd4bf70ffacacd0aecadc7b4699be5b4d092f665",
+  "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/15920040421035.htm",
+  "title": "中小企業金融公庫法及び独立行政法人中小企業基盤整備機構法の一部を改正する法律",
+  "heads": [
+   "S3"
+  ],
+  "coordinates": [
+   "S3/1"
+  ]
+ },
+ "平成八年法律第二十三号": {
+  "sha256": "eb7993cde29ebc0d05846cca3ff1b9bf05a340857eb56334ec265b7148c51dba",
+  "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/13619960331023.htm",
+  "title": "石炭鉱害賠償等臨時措置法の一部を改正する法律",
+  "heads": [
+   "S2"
+  ],
+  "coordinates": [
+   "S2/1"
+  ]
+ },
+ "平成十四年法律第百三十四号": {
+  "sha256": "afc7afc09486f5ffc2d7fbd298bfde84c3d8cc3cffff6b4c84e6c8be535a7205",
+  "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/15520021206134.htm",
+  "title": "独立行政法人通信総合研究所法の一部を改正する法律",
+  "heads": [
+   "S3"
+  ],
+  "coordinates": [
+   "S3/1"
+  ]
+ },
+ "平成三年法律第七号": {
+  "sha256": "03f97c1cee0f9da2251c057aecd79a48ff2470d119b8c8ad57ce52b3c8a1f568",
+  "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/12019910330007.htm",
+  "title": "地方税法及び国有資産等所在市町村交付金法の一部を改正する法律",
+  "heads": [
+   "S8"
+  ],
+  "coordinates": [
+   "S8/3"
+  ]
+ },
+ "昭和四十六年法律第八十二号": {
+  "sha256": "6e6c31217be04c858a825e9acef5716d8632a02454658677daa51fe2aec1649b",
+  "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/06519710529082.htm",
+  "title": "昭和四十二年度以後における国家公務員共済組合等からの年金の額の改定に関する法律等の一部を改正する法律",
+  "heads": [
+   "S3"
+  ],
+  "coordinates": [
+   "S3/1"
+  ]
+ },
+ "昭和二十四年法律第百十一号": {
+  "sha256": "84aa91539f689c731d60808490941daf80b1eeed295fa4e20cd43cf78e6aaf62",
+  "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/00519490528111.htm",
+  "title": "たばこ専売法",
+  "heads": [
+   "1"
+  ],
+  "coordinates": [
+   "1/3"
+  ]
+ },
+ "昭和三十四年法律第四号": {
+  "sha256": "dde7ae35474931c71e85987fc53029bdbf318d5149fed8bb5f0f2ec8ce9dee40",
+  "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/03119590220004.htm",
+  "title": "科学技術会議設置法",
+  "heads": [
+   "7"
+  ],
+  "coordinates": [
+   "7/4/2"
+  ]
+ },
+ "昭和四十三年法律第四十号": {
+  "sha256": "f011843ecd2da56af5ce37bf82dd81a03c5c88295099fe367e9f48c20e13d136",
+  "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/05819680502040.htm",
+  "title": "宇宙開発委員会設置法",
+  "heads": [
+   "7"
+  ],
+  "coordinates": [
+   "7/4/2"
+  ]
+ },
+ "昭和四十七年法律第八十一号": {
+  "sha256": "c49ddac95d93f217f35b46002ccc628dfc3bd27068b0356aa867e344e42dbb9e",
+  "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/06819720622081.htm",
+  "title": "昭和四十二年度以後における国家公務員共済組合等からの年金の額の改定に関する法律等の一部を改正する法律",
+  "heads": [
+   "S3"
+  ],
+  "coordinates": [
+   "S3/1"
+  ]
+ },
+ "平成九年法律第九十八号": {
+  "sha256": "21a5cfb2788d7c2a0dd05bc3f1061009acdbe5b9b5a6e39e310ada1bb0369090",
+  "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/14019970620098.htm",
+  "title": "日本電信電話株式会社法の一部を改正する法律",
+  "heads": [
+   "S2"
+  ],
+  "coordinates": [
+   "S2/1"
+  ]
+ },
+ "平成二十六年法律第三十八号": {
+  "sha256": "91c14fbf857ae6ab656aeca47e72918febdaeaace4f1fe1cba2a102c565414ee",
+  "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/18620140521038.htm",
+  "title": "独立行政法人医薬基盤研究所法の一部を改正する法律",
+  "heads": [
+   "S2"
+  ],
+  "coordinates": [
+   "S2/1"
+  ]
+ },
+ "平成十四年法律第百二十九号": {
+  "sha256": "08553e306f081deabd5f0d7a9fd293095d984ef13ed43cbd64c1dd5c1645e627",
+  "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/15520021204129.htm",
+  "title": "独立行政法人農業技術研究機構法の一部を改正する法律",
+  "heads": [
+   "S2"
+  ],
+  "coordinates": [
+   "S2/1"
+  ]
+ },
+ "昭和六十三年法律第四十四号": {
+  "sha256": "d1bfae7d5c2b0b34b9fb1e7fa1fdec59dc3c9ee65bebc57a6d7dea0e4cb4d081",
+  "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/11219880517044.htm",
+  "title": "農用地開発公団法の一部を改正する法律",
+  "heads": [
+   "S2"
+  ],
+  "coordinates": [
+   "S2/1"
+  ]
+ },
+ "平成四年法律第三十九号": {
+  "sha256": "bb7d40e797132667052904c26f0f947b26e0807eabbcc941eec5892a6e505265",
+  "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/12319920506039.htm",
+  "title": "公害防止事業団法の一部を改正する法律",
+  "heads": [
+   "S2"
+  ],
+  "coordinates": [
+   "S2/1"
+  ]
+ }
+}
