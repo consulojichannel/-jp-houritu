@@ -1,10 +1,14 @@
 # 法譜（ほうふ、HŌFU） MCP
 
+新規取得の一次資料は[e-Gov 法令API v2](https://laws.e-gov.go.jp/api/2/swagger-ui/)です。[公共データ利用規約第1.0版（PDL1.0）](https://www.digital.go.jp/resources/open_data/public_data_license_v1.0)に基づき加工しています。基準日2026年12月14日の現行9,003法令と未施行1,311版を別に管理します。附則は各版のXMLで出現順と改正法令番号を保持し、法令数には加えません。
+
+公開台帳は旧一括XMLを加工した固定資料です。履歴51,596版はGit由来です。APIから直接取得した資料は各記録の出典で区別します。版・本文・参照位置の照合が完了するまで台帳の移行は保留します。 [出典と検証範囲](https://consulojichannel.github.io/-jp-houritu/sources.html)
+
 条文をつなぎ、法の歴史を読み解く。
 
-[追加調査の版別内訳](https://github.com/consulojichannel/-jp-houritu/blob/main/research/sweep/SIXTYFOUR.md) ／ 「制定時のみ」は制定原文の条番号を確認した記録です。項号を照合できた例もあります。現行の先は未確定です。
+[追加調査の版別内訳](https://github.com/consulojichannel/-jp-houritu/blob/main/research/sweep/SIXTYFIVE.md) ／ 「制定時のみ」は制定原文の条番号を確認した記録です。項号を照合できた例もあります。現行の先は未確定です。
 
-[調査ワークスペース](https://consulojichannel.github.io/-jp-houritu/desk.html) ／ [未解決293,419行の全件照合](https://github.com/consulojichannel/-jp-houritu/tree/main/research/sweep) ／ [Vaultの使い方とZIP](https://github.com/consulojichannel/-jp-houritu/blob/main/VAULT.md)
+[調査ワークスペース](https://consulojichannel.github.io/-jp-houritu/desk.html) ／ [未解決293,419行の全件照合](https://github.com/consulojichannel/-jp-houritu/tree/main/research/sweep)
 
 MCPでは scope に「再照合」を指定。例は state「未確定」、query「定義照合」、detail の ID「JP261214-000535」。初版「未解決」の内数です。
 
@@ -17,7 +21,7 @@ MCPでは scope に「再照合」を指定。例は state「未確定」、quer
     curl -fL https://raw.githubusercontent.com/consulojichannel/-jp-houritu/main/mcp/law_mcp.py -o law_mcp.py
     python law_mcp.py --update --sync
 
-初回にリポジトリID 1495865619 と所有者を確認して main のコミットを固定。通常起動も初回検索時に自動固定します。--sync は全データをまとめてキャッシュするため、空き容量と通信量に注意してください。全法令を対象にした本文・履歴検索は事前同期推奨。--update は最新コミットを選択、サーバーを再起動して反映。--commit に40桁のコミットを渡すとその版だけを使用。キャッシュはホームの .law-atlas-jp 以下で版別。--cache で別の保存先を指定できます。--offline では未取得分の取得を拒否します。更新と同期は端末からのみ指定できます。MCPツールは検索と詳細の2種類だけで、任意URL・任意コマンド・外部書込は受け付けません。
+初回にリポジトリID 1495865619 と所有者を確認して main のコミットを固定。通常起動も初回検索時に自動固定します。--sync は固定コミットのデータファイルを個別に取得し、Gitのハッシュを照合してキャッシュするため、空き容量と通信量に注意してください。全法令を対象にした本文・履歴検索は事前同期推奨。--update は最新コミットを選択、サーバーを再起動して反映。--commit に40桁のコミットを渡すとその版だけを使用。キャッシュはホームの .law-atlas-jp 以下で版別。--cache で別の保存先を指定できます。--offline では未取得分の取得を拒否します。更新と同期は端末からのみ指定できます。MCPツールは検索と詳細の2種類だけで、任意URL・任意コマンド・外部書込は受け付けません。
 
 ## 接続
 
@@ -54,4 +58,4 @@ law と target はIDまたは法令名部分一致。厳密な識別にはIDを�
 
 [データ辞書と限界](../research/README.md) ／ [調査台帳](../research/INDEX.md) ／ [調査室](https://consulojichannel.github.io/-jp-houritu/research.html)
 
-第64次を含む再照合。対象は初版未解決293,419行。「制定時のみ」9,260行は収録版の先IDが未確定。例は JP261214-002633。番号表の所属は適用時期の判断を含みません。
+第65次を含む再照合。対象は初版未解決293,419行。「制定時のみ」9,266行は収録版の先IDが未確定。例は JP261214-002633。番号表の所属は適用時期の判断を含みません。
