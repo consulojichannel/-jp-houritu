@@ -1,0 +1,59 @@
+{
+ "平成十三年法律第百一号": {
+  "sha256": "d9b335eee9caec7ab5db70eec45e08076eb97f139a8d159413ba25c947e3b800",
+  "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/15120010704101.htm",
+  "title": "厚生年金保険制度及び農林漁業団体職員共済組合制度の統合を図るための農林漁業団体職員共済組合法等を廃止する等の法律",
+  "heads": [
+   "S4",
+   "S2",
+   "S16"
+  ],
+  "coordinates": [
+   "S4/1",
+   "S2/1/5",
+   "S16/4",
+   "S2/1/7",
+   "S2/1/2",
+   "S16/9",
+   "S2/1/4"
+  ]
+ },
+ "平成十二年法律第二十四号": {
+  "sha256": "b8736f668d6223c96205e6755b6fcc3a0d2912311c7988e5253359e95844c581",
+  "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/h147024.htm",
+  "title": "農林漁業団体職員共済組合法等の一部を改正する法律",
+  "heads": [
+   "S4"
+  ],
+  "coordinates": [
+   "S4/1",
+   "S4/1/1",
+   "S4/1/2",
+   "S4/3"
+  ]
+ },
+ "明治二十六年大蔵省令第二十号": {
+  "sha256": "b1e4a655c9bf3c55691afb8fd898419312a74b0d90984238930d1c65a209b596",
+  "url": "https://dl.ndl.go.jp/pid/787990/1/555",
+  "title": "保管物取扱規程",
+  "heads": [
+   "12",
+   "15"
+  ],
+  "coordinates": [
+   "12/1",
+   "15/1"
+  ]
+ },
+ "大正十三年文部省令第二十二号": {
+  "sha256": "e1b45ac76368b07cff94f5d4086940603b87db1663102f762d44766adc02be51",
+  "url": "https://dl.ndl.go.jp/pid/2955790/1/2",
+  "title": "専門学校入学者検定規程",
+  "heads": [
+   "11"
+  ],
+  "coordinates": [
+   "11/2"
+  ]
+ }
+}
