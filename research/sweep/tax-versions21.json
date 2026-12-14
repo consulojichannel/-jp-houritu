@@ -1,0 +1,44 @@
+{
+  "332AC0000000026_20210101_502AC0000000008": {
+    "url": "https://laws.e-gov.go.jp/api/2/law_data/332AC0000000026_20210101_502AC0000000008?response_format=json&law_full_text_format=xml",
+    "xml": "bb5174781f91b9cea613fca4f096a95f687afe2d0888537b1b5b2d2d4b6c8349",
+    "articles": {
+      "12": "db4faac30eeab8129c2b54d23d70c90247b9efba721a38800626600a9dbc5d14",
+      "45": "b877f1c61ebe5e4e53ff577d63a6c6b677b1578475033e332adbd5973e2c7628"
+    }
+  },
+  "332AC0000000026_20210331_503AC0000000011": {
+    "url": "https://laws.e-gov.go.jp/api/2/law_data/332AC0000000026_20210331_503AC0000000011?response_format=json&law_full_text_format=xml",
+    "xml": "4caa3b9e5d0a611298f54b20e1ad06f7b6e2333c79943365d91acfcd2a8278fb",
+    "articles": {
+      "12": "db4faac30eeab8129c2b54d23d70c90247b9efba721a38800626600a9dbc5d14",
+      "45": "b877f1c61ebe5e4e53ff577d63a6c6b677b1578475033e332adbd5973e2c7628"
+    }
+  },
+  "332AC0000000026_20210401_503AC0000000011": {
+    "url": "https://laws.e-gov.go.jp/api/2/law_data/332AC0000000026_20210401_503AC0000000011?response_format=json&law_full_text_format=xml",
+    "xml": "5d300108086f2cad0e486a7c2f47b5e06a5cc548f3f27b2e99562a45749f074f",
+    "articles": {
+      "12": "1da605778e9130e2e34ba457ad106268b152cbc5c789b0d87b5f46c8faa77166",
+      "45": "c5bc8b462804402d6b55d6d619b37f6ae3e211b75070a6d79702d8585d9ce6a7"
+    }
+  },
+  "423AC0000000029_20210101_502AC0000000008": {
+    "url": "https://laws.e-gov.go.jp/api/2/law_data/423AC0000000029_20210101_502AC0000000008?response_format=json&law_full_text_format=xml",
+    "xml": "74cb8da2dc5202e459ebab9188f3953585743f45bda8d767e4fc7bd49f79ccaf",
+    "articles": {
+      "11_2": "b637d2a6e4df5b427f3b63f46208cabcce2539231d624be92f165eee46880960",
+      "18_2": "6904713faf8de17fba38ad759815970ca02f1e91ad0b730876758e420e4cacb9"
+    }
+  },
+  "423AC0000000029_20210401_503AC0000000011": {
+    "url": "https://laws.e-gov.go.jp/api/2/law_data/423AC0000000029_20210401_503AC0000000011?response_format=json&law_full_text_format=xml",
+    "xml": "fc6edb9cdf0bfda7f594d28a44ed43a055a1bcc1a47f37c55d846a6bd9161572",
+    "articles": {
+      "11_2": "6f2ff0e6e9956ce0915b9f3b7560b932d0d139bbbb121e117c7d8765ffa84829",
+      "18_2": "7957328dfad0d5c7cd71ef134277fe4457c2c2d57e555ab9930fabda01c34191"
+    }
+  },
+  "対照": "tax-chain21.jsonの10件。xmlは復号後、articlesはfast_scan.common.bodyのUTF-8 SHA256。租税特別措置法12条3項と45条2項は20210331版で見出し行を除く四が山村振興法7条1項、20210401の令3法11版では三まで。震災特例法11条の2・18条の2は20210101と20210401で本文が異なる。",
+  "限界": "同日別版332AC0000000026_20210401_502AC0000000008は取得未了。改正順と個別適用は未確定。追補のみ。"
+}
