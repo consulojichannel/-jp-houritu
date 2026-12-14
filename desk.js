@@ -19,7 +19,8 @@ function applyFurther(u,z,keys){
  const map=new Map(keys.map((k,i)=>[k,i]))
  for(const [i,v] of Object.entries(z))u[i]=[map.get(v.先)??-1,v.結果,v.附則,v.方式]
 }
-function patched(d,z){return z?{...d,...z,規則:z.方式,比較のみ:[],追加確認:'確認したのは'+z.照合版+'の番号表です。適用時点や文意は未確定です。'+(z.掲載照合?' 掲載先の追跡（追加計上なし） '+z.掲載照合.理由:'')+(z.附則追跡?' ／ 個別資料の照合　'+z.附則追跡.根拠+' 個別の適用条件は未確定。':'')}:d}
+let evidence={}
+function patched(d,z){const v=d&&evidence[Number(d.ID.slice(-6))];if(v)return {...d,追加確認:v.理由+'。適用時点は未確定。 '+d.追加確認,附則追跡:v};return z?{...d,...z,規則:z.方式,比較のみ:[],追加確認:'確認したのは'+z.照合版+'の番号表です。適用時点や文意は未確定です。'+(z.掲載照合?' 掲載先の追跡（追加計上なし） '+z.掲載照合.理由:'')+(z.附則追跡?' ／ 個別資料の照合　'+z.附則追跡.根拠+' 個別の適用条件は未確定。':'')}:d}
 let Z,C,I,F,U,N,K,S,active,prior,tag='',tabs=[],saved=[],compare=false,serial=0
 const title=k=>C[k]?.title||'未特定',short=(s,n=20)=>s.length>n?s.slice(0,n)+'…':s
 function row(i){let [x,s,y,t,v,w]=I.rows[i-1],st=S[v];if(U[i])[y,st,w]=U[i];return [K[x],s,K[y],(w?'S':'')+t,st]}
@@ -107,7 +108,7 @@ async function note(v){
   text+='<div class=doc>'+esc(d?.前後||r[4])+'</div><h2>照合の根拠</h2><p>'+esc(d?d.規則+' ／ '+d.根拠:r[7]+' ／ '+(r[8]||F.notes[i]?.finding||''))+'</p>'
   if(d)text+='<p>'+esc(d.追加確認)+'</p>'
   if(Z[i]?.先出典)text+=ext(Z[i].先出典,Z[i].照合版+' '+(Z[i].先名称||Z[i].先題名||Z[i].先法令名||'照合資料')+' '+(Z[i].先番号||''))
-  if(Z[i]?.附則追跡)for(let u of Z[i].附則追跡.資料)text+=ext(u,'追跡資料')
+  if(d?.附則追跡)for(let u of d.附則追跡.資料)text+=ext(u,'追跡資料')
   if(N[i])text+='<p>'+esc(N[i][0])+'</p>'+ext(N[i][1],'個別資料')
   text+='<p class=meta>番号の一致は、引用先の解釈や法的な正否を確定しません。</p><a href="research.html#'+v+'">根拠・年表・誤りの報告 →</a>'
  }else if(judgment){
@@ -161,7 +162,7 @@ async function openNote(){
 }
 function fail(){$('notice').textContent='読込に失敗しました。接続とIDを確認し再読み込みしてください。'}
 window.addEventListener('unhandledrejection',fail)
-Promise.all(['catalog','register','findings','sweepindex','sweepnotes','followweb'].map(load)).then(([c,i,f,u,n,z])=>{
+Promise.all(['catalog','register','findings','sweepindex','sweepnotes','waveweb','notices'].map(load)).then(([c,i,f,u,n,z,ev])=>{evidence=ev;
  C=c.laws;I=i;F=f;U=u;N=n;K=i.keys;Z=z;applyFurther(U,Z,K);S=Object.keys(i.states);tabs=[id(674),id(535)]
  try{saved=JSON.parse(localStorage.getItem('law-notes1')||'[]').filter(valid)}catch{}
  $('special').innerHTML=[id(674),id(535),id(64617),...Object.keys(F.cases).map(k=>'case-'+k)].map(k=>link(k)).join('')
