@@ -1,0 +1,43 @@
+{
+ "令和七年法律第二十九号": {
+  "sha256": "013bc1f8ce9b53bf066c0a1fa8769416bb38f6a110b2f886b4c7a507e4049886",
+  "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21720250425029.htm",
+  "title": "児童福祉法等の一部を改正する法律",
+  "heads": [
+   "S15"
+  ],
+  "coordinates": [
+   "S15/1"
+  ]
+ },
+ "昭和六十年法律第三十四号": {
+  "sha256": "b42320de8aeb8c413c40a434daabd1242f41a412c87780b1a49ed1ae09233a14",
+  "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/10219850501034.htm",
+  "title": "国民年金法等の一部を改正する法律",
+  "heads": [
+   "S87",
+   "S78",
+   "S86",
+   "S63"
+  ],
+  "coordinates": [
+   "S87/3",
+   "S78/2",
+   "S78/1",
+   "S86/1",
+   "S63/1",
+   "S87/1"
+  ]
+ },
+ "平成二十四年法律第六十三号": {
+  "sha256": "f3e13319be00baed555a15937f1a75e701e26ac058f9908d7e462fc9a7e282e8",
+  "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/18020120822063.htm",
+  "title": "被用者年金制度の一元化等を図るための厚生年金保険法等の一部を改正する法律",
+  "heads": [
+   "S106"
+  ],
+  "coordinates": [
+   "S106/1"
+  ]
+ }
+}
