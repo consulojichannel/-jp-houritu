@@ -1,4 +1,8 @@
-﻿# 法令星図 調査台帳 v1
+﻿# 法譜（ほうふ、HŌFU） 調査台帳 v1
+
+[調査ワークスペース](https://consulojichannel.github.io/-jp-houritu/desk.html) ／ [未解決293,419行の全件照合](https://github.com/consulojichannel/-jp-houritu/tree/main/research/sweep) ／ [Vaultの使い方とZIP](https://github.com/consulojichannel/-jp-houritu/blob/main/VAULT.md)
+
+MCPでは scope に「再照合」を指定。例は state「未確定」、query「定義照合」、detail の ID「JP261214-000535」。初版「未解決」の内数です。
 
 [番号別索引](INDEX.md) ／ [検索・CSV](https://consulojichannel.github.io/-jp-houritu/research.html) ／ [例・年金の読替表](records/79/JP261214-792280.md) ／ [裁判例](cases.json)
 

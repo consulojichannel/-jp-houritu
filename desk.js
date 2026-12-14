@@ -1,0 +1,157 @@
+﻿'use strict'
+const $=id=>document.getElementById(id),esc=x=>String(x??'').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;').replaceAll("'","&#39;")
+const zip='https://github.com/consulojichannel/-jp-houritu/releases/download/vault-20261214-r2/laws-',hub='https://github.com/consulojichannel/-jp-houritu/'
+const ext=(u,n)=>'<a href="'+esc(u)+'" target="_blank" rel="noopener noreferrer">'+esc(n)+' ↗</a>'
+const id=i=>'JP261214-'+String(i).padStart(6,'0'),num=n=>(n.startsWith('S')?'附則 ':'')+'第'+n.replace(/^S/,'').replaceAll('_','の')+'条'
+const cache=new Map()
+function load(n){
+ if(!cache.has(n)){
+ const job=fetch('data/'+n+'.bin').then(async r=>{
+ if(!r.ok)throw Error(n)
+ let b=await r.arrayBuffer()
+ return new Uint8Array(b)[0]===31?new Response(new Blob([b]).stream().pipeThrough(new DecompressionStream('gzip'))).json():JSON.parse(new TextDecoder().decode(b))
+ })
+ cache.set(n,job);job.catch(()=>cache.delete(n));if(cache.size>22)cache.delete(cache.keys().next().value)
+ }
+ return cache.get(n)
+}
+let C,I,F,U,N,K,S,active,tag='',tabs=[],saved=[],compare=false,serial=0
+const title=k=>C[k]?.title||'未特定',short=(s,n=20)=>s.length>n?s.slice(0,n)+'…':s
+function row(i){let [x,s,y,t,v,w]=I.rows[i-1],st=S[v];if(U[i])[y,st,w]=U[i];return [K[x],s,K[y],(w?'S':'')+t,st]}
+function key(k,n){return k+(n?'/'+n:'')}
+function label(v){
+ if(v==='vault')return 'Vault を入手'
+ if(v.startsWith('JP261214-')){let i=+v.slice(-6);if(!I.rows[i-1])return '';let [k,s]=row(i);return short(title(k),12)+' '+num(s)+' · '+i}
+ if(v.startsWith('case-'))return F.cases[v.slice(5)]?'判例・'+num(v.split('/')[1]):''
+ const [k,n]=v.split('/');return C[k]?short(title(k),18)+(n?' '+num(n):''):''
+}
+function valid(v){return typeof v==='string'&&/^(?:vault|JP261214-\d{6}|(?:case-)?[A-Z0-9]{15}(?:\/S?[\d_:]+)?)$/.test(v)&&!!label(v)}
+const link=(v,n)=>v?'<a href="#'+esc(v)+'">'+esc(n||label(v))+'</a>':''
+function pane(n){document.querySelector('main').dataset.pane=n;for(let b of document.querySelectorAll('[data-pane]:is(button)'))b.setAttribute('aria-pressed',b.dataset.pane===n+'')}
+$('switch').onclick=e=>{if(e.target.dataset.pane)pane(e.target.dataset.pane)}
+function bookmarks(){
+ $('saved').innerHTML=saved.map(v=>link(v)).join('')||'<small>☆ 保存でこの端末に追加</small>'
+ $('star').textContent=saved.includes(active)?'★ 保存済':'☆ 保存'
+}
+function tree(){
+ let q=$('q').value.trim().normalize('NFKC'),m=q.match(/^(.+?)\s*第?([0-9]+(?:[の_-]\d+)*)条?$/)
+ if(C[q.toUpperCase()]||/^JP261214-|^\d+$/.test(q))m=null
+ const t=(m?m[1]:q).trim(),n=m?.[2]?.replace(/の|-/g,'_')
+ const all=K.filter(k=>(!tag||C[k].kind===tag)&&(title(k).normalize('NFKC').includes(t)||k.includes(t.toUpperCase()))).sort((a,b)=>Number(title(b)===t)-Number(title(a)===t))
+ let i=+q.replace(/^JP261214-/i,'')
+ $('lawcount').textContent='法令ツリー　'+all.length.toLocaleString()+'件'
+ $('laws').innerHTML=(Number.isInteger(i)&&i>0&&I.rows[i-1]?link(id(i),id(i)+' を開く'):'')+all.slice(0,60).map(k=>'<details data-k="'+k+'"><summary>'+esc(title(k))+'</summary><div></div></details>'+(n?link(key(k,n),'↳ '+num(n)+' を照合'):'')).join('')+(all.length>60?'<small>先頭60件。入力で絞り込み</small>':'')
+ if(!$('laws').innerHTML)$('laws').textContent='該当なし。法令名・IDを確認してください。'
+}
+$('laws').addEventListener('toggle',async e=>{
+ let d=e.target,k=d.dataset.k;if(!d.open||!k)return
+ const box=d.querySelector('div');box.textContent='読込中…'
+ const list=Object.keys((await load('b'+C[k].g))[k]).sort((a,b)=>a.localeCompare(b,'ja',{numeric:true}))
+ box.innerHTML=link(k,'法令ノートを開く')+list.map(n=>link(key(k,n),num(n))).join('')
+},true)
+$('tags').onclick=e=>{if(e.target.dataset.tag==null)return;tag=e.target.dataset.tag;for(let a of $('tags').children)a.setAttribute('aria-pressed',a===e.target);tree()}
+$('q').oninput=tree
+$('q').onkeydown=e=>{if(e.key==='Enter'){$('laws').querySelector('a,summary')?.click()}}
+function edges(k,n){
+ const x=K.indexOf(k),back=[],out=[]
+ for(let j=0;j<I.rows.length;j++){
+ const [a,s,b,t,,w]=I.rows[j],u=U[j+1]
+ if(x===a&&(!n||s===n))out.push(id(j+1))
+ if(x===(u?u[0]:b)&&(!n||n===((u?u[2]:w)?'S':'')+t))back.push(id(j+1))
+ }
+ return [back,out]
+}
+function kind(v){return v.startsWith('JP')?1:v.startsWith('case-')?3:v.includes('/')?0:2}
+const glyph=['●','◆','■','▲'],colors=['#80d8c8','#ceb6ff','#ffc585','#ffa68c']
+function graph(v,refs){
+ const nodes=[v,...Array.from(new Set(refs.filter(k=>k&&k!==v))).slice(0,6)],pts=nodes.map((_,j)=>j?[150+98*Math.cos((j-1)*Math.PI*2/(nodes.length-1)-1.57),133+91*Math.sin((j-1)*Math.PI*2/(nodes.length-1)-1.57)]:[150,133])
+ $('graph').innerHTML='<svg viewBox="0 0 300 270" aria-label="選択周辺のノート">'+pts.slice(1).map(([x,y])=>'<path class="edge" d="M150 133L'+x+' '+y+'" fill="none" stroke="#847895" stroke-width="1.3"/>').join('')+nodes.map((k,j)=>{
+  let [x,y]=pts[j],c=kind(k),l=c===1?k.slice(-6):c===0?num(k.split('/')[1]):label(k)
+  return '<g tabindex="0" role="button" aria-label="'+esc(label(k))+'" data-v="'+esc(k)+'" transform="translate('+x+' '+y+')"><circle r="24" fill="transparent"/><circle r="'+(j?13:18)+'" stroke="'+colors[c]+'" fill="#252432"/><text y="5" text-anchor="middle" style="fill:'+colors[c]+'">'+glyph[c]+'</text><text text-anchor="middle" y="32">'+esc(short(l,6))+'</text></g>'
+ }).join('')+'</svg>'
+ function preview(k){
+ let snippet=label(k)
+ if(kind(k)===1){let [a,s,b,t,st]=row(+k.slice(-6));snippet=title(a)+' '+num(s)+' → '+title(b)+' '+num(t)+' ／ '+st}
+ if(kind(k)===3)snippet=F.cases[k.slice(5)].判断
+ $('preview').innerHTML='<p>'+esc(snippet)+'</p>'+link(k,k===active?'選択中':'このノートを開く →')
+ }
+ preview(nodes[1]||v)
+ for(let g of $('graph').querySelectorAll('g')){
+  g.onmouseenter=g.onfocus=()=>preview(g.dataset.v)
+  g.onclick=e=>{if(e.pointerType==='touch'||matchMedia('(hover:none)').matches)preview(g.dataset.v);else location.hash=g.dataset.v}
+  g.onkeydown=e=>{if(['Enter',' '].includes(e.key)){e.preventDefault();location.hash=g.dataset.v}}
+ }
+}
+async function note(v){
+ if(v==='vault')return {text:'<div class=tag>DOWNLOAD　／　2026.12.14</div><h1>手元の保管庫で読む</h1><p>ZIPを展開し、Obsidian の「フォルダを保管庫として開く」で「法譜」を選び、入口.md を開きます。プラグインは不要です。</p><h2>全件版</h2>'+ext(zip+'full.zip','全件版 ZIP　104.6 MB')+'<p>9,003法令・262,078条見出し・887,430参照と再照合、判例2件。30,425ファイルのため初回索引作成に時間がかかります。</p><h2>軽量版</h2>'+ext(zip+'lite.zip','軽量版 ZIP　7.8 MB')+'<p>法令・出典索引と判例のみ。条文や調査記録はサイトまたは全件版で確認してください。</p>'+ext(hub+'blob/main/VAULT.md','検査記録・利用方法'),refs:[id(674),id(535)],back:[]}
+ const record=kind(v)===1,judgment=kind(v)===3,i=record?+v.slice(-6):0
+ const [k,s,b,t,st]=record?row(i):v.replace(/^case-/,'').split('/')
+ const law=C[k],g=law.g,art=key(k,s),decision=F.cases[art],target=b?key(b,t):'',refs=[],[back,out]=edges(k,s)
+ const [body,anc,hist]=await Promise.all(['b','anchors','h'].map(a=>load(a+g)))
+ const u='https://laws.e-gov.go.jp/law/'+k+'/'+law.rev.slice(16)+(anc[k][s]?'#'+anc[k][s][0]:'')
+ let text='<div class=tag>'+['条文','調査ノート','法令','関連判例'][kind(v)]+'　／　'+esc(record?v:law.kind)+'</div><h1>'+esc(title(k))+' '+(s?num(s):'')+'</h1>'
+ if(record){
+  const r=(await load('e'+g))[k].find(x=>x[0]===i),d=U[i]?(await load('sweep'+Math.floor(i/10000)))[i]:null
+  refs.push(art,target,k,b)
+  text+='<span class=chip>'+st+'</span> '+(d?'初版未解決・再照合':'初版の機械判定')+'<h2>参照元 → 参照先</h2>'+link(art)+' → '+(b?link(target):'法令未確定 '+num(t))
+  text+='<div class=doc>'+esc(d?.前後||r[4])+'</div><h2>照合の根拠</h2><p>'+esc(d?d.規則+' ／ '+d.根拠:r[7]+' ／ '+(r[8]||F.notes[i]?.finding||''))+'</p>'
+  if(d)text+='<p>'+esc(d.追加確認)+'</p>'
+  if(N[i])text+='<p>'+esc(N[i][0])+'</p>'+ext(N[i][1],'個別資料')
+  text+='<p class=meta>番号の一致は、引用先の解釈や法的な正否を確定しません。</p><a href="research.html#'+v+'">根拠・年表・誤りの報告 →</a>'
+ }else if(judgment){
+  refs.push(art,k)
+  text+='<h2>'+esc(decision.事件)+'</h2><p>'+esc(decision.判断)+'</p><p>'+esc(decision.関係)+'</p>'+ext(decision.判断箇所,'裁判所・判断箇所')+link(art)
+ }else if(s){
+  refs.push(k,...out.slice(0,3));text+='<div class=doc>'+esc(body[k][s]||'単独見出しを確認できません。削除・範囲・版の違いを確認してください。')+'</div>'+link(k,'法令全体を開く')
+ }else{
+  const entries=Object.keys(body[k]).sort((a,b)=>a.localeCompare(b,'ja',{numeric:true}));refs.push(...entries.slice(0,2).map(n=>key(k,n)));text+='<p>'+entries.length+'見出し ／ '+esc(law.kind)+'</p><details><summary>条文一覧</summary>'+entries.map(n=>link(key(k,n),num(n))).join('')+'</details>'
+ }
+ if(decision&&!judgment){refs.unshift('case-'+art);text+='<h2>関連判例</h2>'+link('case-'+art,decision.事件)}
+ text+='<h2>出典</h2><small>'+esc(law.rev)+'</small><br>'+ext(u,'e-Gov 原文')+'<div class=timeline></div>'
+ if(out.length)text+='<h2>この条文・法令からの参照　'+out.length+'件</h2>'+out.slice(0,12).map(k=>link(k)).join('')+'<p class=meta>先頭12件まで。全件は調査室で検索できます。</p>'
+ return {text,refs:refs.concat(back.slice(0,3),out.slice(0,3)),back,history:hist[k],u}
+}
+function timeline(el,h){
+ if(!h?.length){el.textContent='収録差分なし';return}
+ el.innerHTML='<b>法令全体の履歴</b><input aria-label="施行版を選択" type="range" min="0" max="'+(h.length-1)+'" value="'+(h.length-1)+'"><div></div><small>主に2015年以降の抜粋。初回観測は文言の成立日ではありません。</small>'
+ const bar=el.querySelector('input')
+ bar.disabled=h.length===1
+ bar.oninput=()=>{const [day,sha,reason,diff]=h[bar.value];el.querySelector('div').innerHTML=ext('https://github.com/Kohei-Wada/houritsu/commit/'+sha,day+' 施行版')+'<p>'+esc(short(reason,200))+'</p><details><summary>収録差分を読む</summary><pre>'+esc(diff)+'</pre></details>'}
+ bar.oninput()
+}
+async function openNote(){
+ const ticket=++serial
+ active=location.hash.slice(1)||id(674)
+ if(!valid(active)){active=id(674);$('notice').textContent='IDを確認してください。民法施行法93条を表示します。'}else $('notice').textContent=''
+ if(!tabs.includes(active))tabs.push(active)
+ if(tabs.length>12)tabs.shift()
+ pane('writer');bookmarks()
+ $('tabs').innerHTML=tabs.map(k=>'<a '+(k===active?'class="active" aria-current="page"':'')+' href="#'+k+'">'+esc(label(k))+'</a>').join('')
+ $('tabs').querySelector('.active').scrollIntoView({block:'nearest',inline:'nearest'})
+ const prev=tabs.filter(k=>k!==active).at(-1)
+ $('compare').textContent=compare?'単独で読む':'並べて読む'
+ const items=await Promise.all((compare&&prev?[active,prev]:[active]).map(note))
+ if(ticket!==serial)return
+ $('pages').className=items.length>1?'twin':''
+ $('pages').innerHTML=items.map(a=>'<article>'+a.text+'</article>').join('')
+ $('pages').querySelectorAll('article').forEach((el,i)=>{if(el.querySelector('.timeline'))timeline(el.querySelector('.timeline'),items[i].history)})
+ $('writer').scrollTop=0;$('links').scrollTop=0
+ const a=items[0]
+ graph(active,a.refs);$('related').innerHTML='<h3>関連資料</h3>'+[...new Set(a.refs.filter(k=>k&&k!==active))].slice(0,7).map(k=>link(k)).join('')
+ $('inlabel').textContent='参照元へのリンク　'+a.back.length+'件'
+ $('backs').innerHTML=a.back.slice(0,24).map(k=>link(k)).join('')+(a.back.length>24?'<a href="research.html">先頭24件を表示・調査室へ</a>':'')
+}
+function fail(){$('notice').textContent='読込に失敗しました。接続とIDを確認し再読み込みしてください。'}
+window.addEventListener('unhandledrejection',fail)
+Promise.all(['catalog','register','findings','sweepindex','sweepnotes'].map(load)).then(([c,i,f,u,n])=>{
+ C=c.laws;I=i;F=f;U=u;N=n;K=i.keys;S=Object.keys(i.states);tabs=[id(674),id(535)]
+ try{saved=JSON.parse(localStorage.getItem('law-notes1')||'[]').filter(valid)}catch{}
+ $('special').innerHTML=[id(674),id(535),id(64617),...Object.keys(F.cases).map(k=>'case-'+k)].map(k=>link(k)).join('')
+ tree();window.onhashchange=openNote
+ $('star').onclick=()=>{saved=saved.includes(active)?saved.filter(v=>v!==active):[active,...saved];bookmarks();try{localStorage.setItem('law-notes1',JSON.stringify(saved))}catch{$('notice').textContent='保存はこの画面内のみです。'}}
+ $('compare').onclick=()=>{if(tabs.length<2){$('notice').textContent='別のノートを開いてください。';return}compare=!compare;openNote()}
+ $('close').onclick=()=>{if(tabs.length===1)return;tabs=tabs.filter(k=>k!==active);if(tabs.length<2)compare=false;location.hash=tabs.at(-1)}
+ $('share').onclick=async()=>{let u=location.href.split('#')[0]+'#'+active;try{await navigator.clipboard.writeText(u);$('notice').textContent='リンクをコピーしました'}catch{$('notice').textContent=u}}
+ document.addEventListener('click',e=>{if(e.target.closest('a')?.getAttribute('href')==='#'+active)pane('writer')})
+ return openNote()
+}).catch(fail)

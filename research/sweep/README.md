@@ -1,4 +1,4 @@
-﻿# 未解決293,419行の再照合
+# 未解決293,419行の再照合
 
 [事件記録を検索](https://consulojichannel.github.io/-jp-houritu/research.html?sweep=1) ／ [原文例52件](examples.md) ／ [集計・初版との対応表](counts.json) ／ [凍結した前回台帳](https://github.com/consulojichannel/-jp-houritu/tree/e7d80b885f72bf18021a925d25d29aeb5f5c53cf/research)
 
@@ -13,7 +13,7 @@
 |範囲要確認|3|範囲表記の精査が必要|
 |未確定|288,168|法令名や適用時点を補う根拠が不足|
 
-**全行は機械照合。個別の法的精査を完了した件数ではない。** 52件で対象付近の原文を抜き取り確認し、うち11件に[個別の公的資料メモ](notes.json)を追加。法令本文上の参照先を置けた5,251行は定義照合2,560、同文直前明示1,996、名称番号一致497、正式名192、明示範囲終点6。文脈により20,616行の暫定対応を保留に戻した。最終未確定と番号表保留の計288,179行にLean判定はない。
+**全行は機械照合。個別の法的精査を完了した件数ではない。** 52件で対象付近の原文を抜き取り確認し、うち19件に[個別の公的資料メモ](notes.json)を追加。法令本文上の参照先を置けた5,251行は定義照合2,560、同文直前明示1,996、名称番号一致497、正式名192、明示範囲終点6。文脈により20,616行の暫定対応を保留に戻した。最終未確定と番号表保留の計288,179行にLean判定はない。
 
 ## 何を確かめたか
 
@@ -43,3 +43,30 @@ python research/sweep/publish.py cache.db
 python research/sweep/verify.py
 lean research/sweep/Sweep.lean
 ```
+
+
+## 別枠11件の追補
+
+附則8件は採用版が抄録。過去の本文・改正指示・改正前への言及を確認した。範囲3件のうち地方税法は削除範囲内、租税特別措置法2件は対象の範囲外だった。初回機械判定は変更せず、追補はLean対象外。Vaultは追補前の台帳を使用。
+
+- [JP261214-447604](https://consulojichannel.github.io/-jp-houritu/research.html#JP261214-447604)　地方税法の採用XMLに699条〜700条の50を削除と記載。700条の4はその範囲内。単独の削除見出しではない。 [該当箇所](https://laws.e-gov.go.jp/law/325AC0000000226/20261124_508AC0000000002#Mp-Ch_4-Se_1:2-At_699:700_50)
+
+- [JP261214-505737](https://consulojichannel.github.io/-jp-houritu/research.html#JP261214-505737)　2002年法律79号3条に租税特別措置法68条の78本文。採用版の3つの枝番範囲（42条の7〜8、57条〜57条の3、67条の9〜11）のいずれにも入らず、採用版では単独番号なし。初回の範囲保留は法令単位のため過大。 [該当箇所](https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/15420020703079.htm#CA01704)
+
+- [JP261214-509068](https://consulojichannel.github.io/-jp-houritu/research.html#JP261214-509068)　2002年法律79号3条に租税特別措置法68条の74本文。採用版の3つの枝番範囲（42条の7〜8、57条〜57条の3、67条の9〜11）のいずれにも入らず、採用版では単独番号なし。初回の範囲保留は法令単位のため過大。 [該当箇所](https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/15420020703079.htm#CA01672)
+
+- [JP261214-622073](https://consulojichannel.github.io/-jp-houritu/research.html#JP261214-622073)　2001年の確定給付企業年金法制定時の附則28条で被共済者の持分に関する経過規定を確認。本則28条と区別。 [該当箇所](https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/15120010615050.htm#DA00766)
+
+- [JP261214-622077](https://consulojichannel.github.io/-jp-houritu/research.html#JP261214-622077)　2001年の確定給付企業年金法制定時の附則28条で被共済者の持分に関する経過規定を確認。本則28条と区別。 [該当箇所](https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/15120010615050.htm#DA00766)
+
+- [JP261214-622082](https://consulojichannel.github.io/-jp-houritu/research.html#JP261214-622082)　2001年の確定給付企業年金法制定時の附則28条で被共済者の持分に関する経過規定を確認。本則28条と区別。 [該当箇所](https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/15120010615050.htm#DA00766)
+
+- [JP261214-810983](https://consulojichannel.github.io/-jp-houritu/research.html#JP261214-810983)　2012年法律62号10条に国共済法附則12条の3第3号の改正指示。現行の抄録には見出し未収録。 [該当箇所](https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/18020120822062.htm#CA00174)
+
+- [JP261214-811034](https://consulojichannel.github.io/-jp-houritu/research.html#JP261214-811034)　2000年法律21号1条に国共済法附則12条の2の2の本文。現行の抄録からは確定不可。 [該当箇所](https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/h147021.htm#CA00039)
+
+- [JP261214-811044](https://consulojichannel.github.io/-jp-houritu/research.html#JP261214-811044)　2012年法律62号10条に国共済法附則12条の3第3号の改正指示。現行の抄録には見出し未収録。 [該当箇所](https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/18020120822062.htm#CA00174)
+
+- [JP261214-811047](https://consulojichannel.github.io/-jp-houritu/research.html#JP261214-811047)　2000年法律21号1条に国共済法附則12条の3の2の本文。現行の抄録からは確定不可。 [該当箇所](https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/h147021.htm#CA00048)
+
+- [JP261214-811049](https://consulojichannel.github.io/-jp-houritu/research.html#JP261214-811049)　2012年法律63号の附則に改正前国共済法附則12条の8を明示。旧版への言及で、現行の効力は未確認。 [該当箇所](https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/18020120822063.htm#DA00903)

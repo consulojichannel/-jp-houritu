@@ -1,4 +1,8 @@
-﻿# 法令星図 MCP
+﻿# 法譜（ほうふ、HŌFU） MCP
+
+[調査ワークスペース](https://consulojichannel.github.io/-jp-houritu/desk.html) ／ [未解決293,419行の全件照合](https://github.com/consulojichannel/-jp-houritu/tree/main/research/sweep) ／ [Vaultの使い方とZIP](https://github.com/consulojichannel/-jp-houritu/blob/main/VAULT.md)
+
+MCPでは scope に「再照合」を指定。例は state「未確定」、query「定義照合」、detail の ID「JP261214-000535」。初版「未解決」の内数です。
 
 公開 GitHub リポジトリ consulojichannel/-jp-houritu のデータを読むローカル stdio サーバー。Python 3.10 以上、標準ライブラリのみ。トークン、Pages、専用API、外部の実行サービスは不要。検索語はクライアントからローカルプロセスに届き、GitHubへの取得は必要な分割ファイル単位。LLMサービス側の入力の扱いは利用先設定を確認してください。
 
