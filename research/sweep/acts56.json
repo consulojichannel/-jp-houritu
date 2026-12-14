@@ -1,0 +1,75 @@
+{
+ "昭和六十年法律第三十四号": {
+  "sha256": "b42320de8aeb8c413c40a434daabd1242f41a412c87780b1a49ed1ae09233a14",
+  "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/10219850501034.htm",
+  "title": "国民年金法等の一部を改正する法律",
+  "heads": [
+   "3",
+   "5"
+  ],
+  "coordinates": [
+   "3/1",
+   "5/1"
+  ]
+ },
+ "平成六年法律第九十五号": {
+  "sha256": "dfa80abbf519934742611987885a45b60486c76ce47a2bb24cbd7f35ad3e1348",
+  "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/13119941109095.htm",
+  "title": "国民年金法等の一部を改正する法律",
+  "heads": [
+   "S24",
+   "S21",
+   "S22",
+   "S26"
+  ],
+  "coordinates": [
+   "S24/4",
+   "S21/1",
+   "S22/1",
+   "S26/1"
+  ]
+ },
+ "平成十三年法律第百一号": {
+  "sha256": "d9b335eee9caec7ab5db70eec45e08076eb97f139a8d159413ba25c947e3b800",
+  "url": "https://www.shugiin.go.jp/Internet/itdb_housei.nsf/html/housei/15120010704101.htm",
+  "title": "厚生年金保険制度及び農林漁業団体職員共済組合制度の統合を図るための農林漁業団体職員共済組合法等を廃止する等の法律",
+  "heads": [
+   "S6",
+   "S10",
+   "S2",
+   "S4",
+   "S15",
+   "S20",
+   "S25",
+   "S53",
+   "S54",
+   "S56",
+   "S59",
+   "S60",
+   "S57",
+   "S58"
+  ],
+  "coordinates": [
+   "S6/1/4",
+   "S10/1",
+   "S2/1/7",
+   "S4/1",
+   "S2/1/5",
+   "S15/1",
+   "S6/1",
+   "S20/1",
+   "S25/3",
+   "S53/2",
+   "S54/1",
+   "S56/1",
+   "S59/1",
+   "S60/2",
+   "S2/2/2",
+   "S57/1",
+   "S58/1/1",
+   "S58/1",
+   "S53/1",
+   "S57/3"
+  ]
+ }
+}
