@@ -1,0 +1,46 @@
+{
+ "昭和六十一年法律第九十四号": {
+  "sha256": "fe15e1d9960a49d6c22a7d95709f1b967cdf2deb9316dc3324c4829a5b06a534",
+  "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/10719861204094.htm",
+  "title": "地方税法及び国有資産等所在市町村交付金及び納付金に関する法律の一部を改正する法律",
+  "heads": [
+   "1"
+  ],
+  "coordinates": [
+   "1/1"
+  ]
+ },
+ "平成八年法律第二十八号": {
+  "sha256": "92726acad7dbd826b0234ef8473b4e3069a5acda039e31b103c2c12efd8620f7",
+  "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/13619960331028.htm",
+  "title": "らい予防法の廃止に関する法律",
+  "heads": [
+   "1"
+  ],
+  "coordinates": [
+   "1/1"
+  ]
+ },
+ "昭和二十八年法律第二百十四号": {
+  "sha256": "3395d7fffb5d003ec829f1fc5d99313776997792059bdec74a23927974b6635f",
+  "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/01619530815214.htm",
+  "title": "らい予防法",
+  "heads": [
+   "11"
+  ],
+  "coordinates": [
+   "11/1"
+  ]
+ },
+ "令和三年法律第六十一号": {
+  "sha256": "168f9e929f00e3dc818ae34e3445c97230d7ccfbbcda7af9d13782511bf5b6cd",
+  "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/20420210611061.htm",
+  "title": "国家公務員法等の一部を改正する法律",
+  "heads": [
+   "1"
+  ],
+  "coordinates": [
+   "1/1"
+  ]
+ }
+}
