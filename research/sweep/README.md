@@ -1,8 +1,8 @@
-[第52次までの最新集計・検証手順](FIFTYTWO.md)
+[第53次までの最新集計・検証手順](FIFTYTHREE.md)
 
 # 未解決293,419行の再照合
 
-[第52次の訂正履歴](FIFTYTWO.md)では第31次の8件の先を社債、株式等の振替に関する法律第148条第1項に訂正した。既存の結果を引用する場合は版と[差分](corrections42.json)を確認してください。
+[第53次の訂正履歴](FIFTYTHREE.md)では第31次の8件の先を社債、株式等の振替に関する法律第148条第1項に訂正した。既存の結果を引用する場合は版と[差分](corrections42.json)を確認してください。
 
 [事件記録を検索](https://consulojichannel.github.io/-jp-houritu/research.html?sweep=1) ／ [原文例52件](examples.md) ／ [集計・初版との対応表](counts.json) ／ [凍結した前回台帳](https://github.com/consulojichannel/-jp-houritu/tree/e7d80b885f72bf18021a925d25d29aeb5f5c53cf/research)
 
