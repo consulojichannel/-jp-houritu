@@ -1,0 +1,24 @@
+{
+ "prev": [
+  "847cad1599d5235af8a66a672dfaf8be4cdc3b20d2869423589eef2daf4436f6",
+  "323AC0000000129_20260605_508AC0000000031",
+  "https://laws.e-gov.go.jp/api/2/law_data/323AC0000000129_20260605_508AC0000000031?response_format=xml"
+ ],
+ "reg": [
+  "d1da6ee8177f6ada31e4f8afe1ee3a0bd3e490c511be9dc9c55c68919daee2a4",
+  "323M40000100056_20240401_506M60000100060",
+  "https://laws.e-gov.go.jp/api/2/law_data/323M40000100056_20240401_506M60000100060?response_format=xml"
+ ],
+ "bill": [
+  "f6421ad9e8f246b644fd33962fccb4ca9bf2443d7b4d803c2dd1fb07d4959fb1",
+  "https://www.shugiin.go.jp/Internet/itdb_housei.nsf/html/housei/21920251212087.htm"
+ ],
+ "recent": [
+  "0bbc3469f41035e8d6cbe311f16019b89e8daa25c8f037980ae20d0969ddd87e",
+  "323M40000100056_20261001_508M60000100144"
+ ],
+ "live": [
+  "b71e5f751aac53ab5e636ca33ca325f7e51448951b94c76ad72214c13142358f",
+  "323AC0000000129_20261001_507AC0000000087"
+ ]
+}

@@ -1,0 +1,92 @@
+{
+ "平成十九年法律第三十号": {
+  "sha256": "da051af4762aa34e5f5672a1566b637959d241c02d834128438c1057f39828bc",
+  "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/16620070423030.htm",
+  "title": "雇用保険法等の一部を改正する法律",
+  "heads": [
+   "4"
+  ],
+  "coordinates": [
+   "4/1"
+  ]
+ },
+ "平成二十五年法律第六十三号": {
+  "sha256": "4789ff3a5fd62ebaf7e48149f00961eec4315293347ed9f0a52434cfc31713fb",
+  "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/18320130626063.htm",
+  "title": "公的年金制度の健全性及び信頼性の確保のための厚生年金保険法等の一部を改正する法律",
+  "heads": [
+   "1"
+  ],
+  "coordinates": [
+   "1/1"
+  ]
+ },
+ "平成十八年法律第八十三号": {
+  "sha256": "f0e5c78619eb94d9e46236cb1112a3eca2195b0afae7dab8246f6c9dabdf21a4",
+  "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/16420060621083.htm",
+  "title": "健康保険法等の一部を改正する法律",
+  "heads": [
+   "26"
+  ],
+  "coordinates": [
+   "26/1"
+  ]
+ },
+ "平成四年法律第二十三号": {
+  "sha256": "89cf2d2f13460f9ec3dd25abc106ea1d70bf088bbe6c36b998831eb1b64ce158",
+  "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/12319920331023.htm",
+  "title": "石炭鉱業の構造調整の推進等の石炭対策の総合的な実施のための関係法律の整備等に関する法律",
+  "heads": [
+   "8"
+  ],
+  "coordinates": [
+   "8/1"
+  ]
+ },
+ "平成十八年法律第十号": {
+  "sha256": "e4aa28610c8cbb3e7c86ec866107645f8192ae54901ff322ee1318f93e1be7e8",
+  "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/16420060331010.htm",
+  "title": "所得税法等の一部を改正する等の法律",
+  "heads": [
+   "13"
+  ],
+  "coordinates": [
+   "13/1"
+  ]
+ },
+ "平成十七年法律第八十七号": {
+  "sha256": "1418e20943c72fe9b1965319cb980cdd7097466b7e50c0e1c6334ef59289382b",
+  "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/16220050726087.htm",
+  "title": "会社法の施行に伴う関係法律の整備等に関する法律",
+  "heads": [
+   "199"
+  ],
+  "coordinates": [
+   "199/1"
+  ]
+ },
+ "平成六年法律第九十五号": {
+  "sha256": "dfa80abbf519934742611987885a45b60486c76ce47a2bb24cbd7f35ad3e1348",
+  "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/13119941109095.htm",
+  "title": "国民年金法等の一部を改正する法律",
+  "heads": [
+   "11"
+  ],
+  "coordinates": [
+   "11/1"
+  ]
+ },
+ "平成二十四年法律第六十三号": {
+  "sha256": "f3e13319be00baed555a15937f1a75e701e26ac058f9908d7e462fc9a7e282e8",
+  "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/18020120822063.htm",
+  "title": "被用者年金制度の一元化等を図るための厚生年金保険法等の一部を改正する法律",
+  "heads": [
+   "1",
+   "2"
+  ],
+  "coordinates": [
+   "1/1",
+   "2/1"
+  ]
+ }
+}
