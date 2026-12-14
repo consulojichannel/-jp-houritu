@@ -10,7 +10,7 @@
 <p>番号の不一致は調査の出発点です。旧法や経過措置、機械抽出の誤りが含まれます。</p>
 <nav><a href="desk.html">ノートで比較</a><a href="?sweep=1">再照合 293,419件</a><a href="#JP261214-000674">施行法93条</a><a href="#JP261214-792280">改正前の年金法</a><a href="#JP261214-014312">枝番号の誤読</a><a href="#JP261214-000460">裁判例・相続分</a><a href="#JP261214-000489">裁判例・時効</a></nav>
 <details><summary>調査した範囲と残件</summary><div id=counts></div>
-<p>本則の「第…条」から抽出。参照先の基本附則は区別。上の数は初版。初版の不存在候補2,102件と再照合で追加した11件は別の行です。未解決293,419行を全件再照合し、収録版に115,117行、制定時のみ8,607行、その他未確定169,695行。制定時だけの一致は現行先未確定です。<a href="https://github.com/consulojichannel/-jp-houritu/tree/main/research/sweep">方法・留保・個別資料</a>。候補・削除・保留等2,952件と出題・裁判例関連45件に台帳があります。初版の立法資料は766法令中336法令で索引または制定法律一覧まで照合。初版で両側未確認の257件を再調査し、43件に直接資料、214件に関連資料を追加。履歴比較は参照元2,952件、先の本則2,769件。附則183件のうち過去の同番号を123件で確認、60件は未確認。<a href="https://github.com/consulojichannel/-jp-houritu/tree/d1c1101779eacbfb65a5d5d46527b4d66f027a13/research/followup">追跡調査433件・訂正6件</a>。個人起草者や個別の立法理由の全件調査は未実施。裁判例確認は旧民法2条文、2件のみ。</p></details>
+<p>本則の「第…条」から抽出。参照先の基本附則は区別。上の数は初版。初版の不存在候補2,102件と再照合で追加した11件は別の行です。未解決293,419行を全件再照合し、収録版に116,059行、制定時のみ8,607行、その他未確定168,753行。制定時だけの一致は現行先未確定です。<a href="https://github.com/consulojichannel/-jp-houritu/tree/main/research/sweep">方法・留保・個別資料</a>。候補・削除・保留等2,952件と出題・裁判例関連45件に台帳があります。初版の立法資料は766法令中336法令で索引または制定法律一覧まで照合。初版で両側未確認の257件を再調査し、43件に直接資料、214件に関連資料を追加。履歴比較は参照元2,952件、先の本則2,769件。附則183件のうち過去の同番号を123件で確認、60件は未確認。<a href="https://github.com/consulojichannel/-jp-houritu/tree/8c7ad50790c5805fa9ba18936656c415038f0b7c/research/followup">追跡調査433件・訂正6件</a>。個人起草者や個別の立法理由の全件調査は未実施。裁判例確認は旧民法2条文、2件のみ。</p></details>
 <form id=form><div class=grid>
 <label>参照元の法令名・ID<input id=src placeholder="民法施行法"></label><label>元の条番号<input id=sn placeholder="93 / 12の2"></label>
 <label>参照先の法令名・ID<input id=dst placeholder="民法"></label><label>先の条番号<input id=tn placeholder="1057"></label>
@@ -23,7 +23,7 @@
 <article id=panel hidden tabindex=-1></article>
 <footer><p>非公式の調査記録です。官報が正本です。法的助言ではありません。</p><a href="sources.html">出典・再利用条件</a><a href="https://github.com/consulojichannel/-jp-houritu/blob/main/research/README.md">調査手順・辞書・限界</a></footer>
 <script>
-const hub='https://github.com/consulojichannel/-jp-houritu',siteRoot='https://consulojichannel.github.io/-jp-houritu/',revision='d1c1101779eacbfb65a5d5d46527b4d66f027a13'
+const hub='https://github.com/consulojichannel/-jp-houritu',siteRoot='https://consulojichannel.github.io/-jp-houritu/',revision='8c7ad50790c5805fa9ba18936656c415038f0b7c'
 const stable=i=>'JP261214-'+String(i).padStart(6,'0')
 const numLabel=n=>{if(!n)return '不明';let [a,...rest]=String(n).split('_');return '第'+a+'条'+rest.map(x=>'の'+x).join('')}
 const ext=(u,x)=>'<a href="'+String(u).replaceAll('&','&amp;').replaceAll('"','%22')+'" target="_blank" rel="noopener noreferrer">'+esc(x)+' ↗</a>'
@@ -70,7 +70,7 @@ let evidence={}
 let openReasons={}
 function patched(d,z){
  const entry=d&&openReasons.未確定?.[Number(d.ID.slice(-6))]
- if(entry){const more=openReasons.追補?.[Number(d.ID.slice(-6))]?.追跡;if(more&&!entry[1].includes(more))d={...d,追加確認:'前次追補　'+more+'。 '+d.追加確認};const [test,need]=openReasons.方法と再開条件[entry[0]-1];d={...d,追加確認:'第38次の試行　'+test+' ／ 保留　'+entry[1]+' ／ 再開に必要な資料　'+need+'。 '+d.追加確認}}
+ if(entry){const more=openReasons.追補?.[Number(d.ID.slice(-6))]?.追跡;if(more&&!entry[1].includes(more))d={...d,追加確認:'前次追補　'+more+'。 '+d.追加確認};const [test,need]=openReasons.方法と再開条件[entry[0]-1];d={...d,追加確認:'第39次の試行　'+test+' ／ 保留　'+entry[1]+' ／ 再開に必要な資料　'+need+'。 '+d.追加確認}}
  const v=d&&evidence[Number(d.ID.slice(-6))];if(v&&!z)return {...d,追加確認:v.理由+'。適用時点は未確定。 '+d.追加確認,附則追跡:v};return z?{...d,...z,附則追跡:z.附則追跡||v,規則:z.方式,比較のみ:[],追加確認:(z.再構成?'初回は本則として抽出。'+z.再構成+' 起点の原文「'+(z.起点原文||z.根拠)+'」 ':'')+'確認したのは'+z.照合版+'の番号表です。適用時点や文意は未確定です。'+(z.掲載照合?' 掲載先の追跡（追加計上なし） '+z.掲載照合.理由:'')+(z.附則追跡?' ／ 個別資料の照合　'+z.附則追跡.根拠+' 個別の適用条件は未確定。':'')}:d}
 let Z,U={},inSweep=false
 function viewRow(i,detail=false){
@@ -220,12 +220,12 @@ async function route(){
  if(ticket!==serial)return
  const detail=patched(extra[i],Z[i])
  const court=!w&&F.cases[b+'/'+t]
- panel.innerHTML=back+'<h1>事件ファイル　'+key+'<br><span class=num>'+state+'</span></h1><p>基準日・機械照合日 2026-12-14 ／ '+(detail?'再照合台帳':r?'調査台帳 v1':'個別史料未調査')+'</p><h2>'+nm(x,s)+' → '+(w?'附則 ':'')+(v===8?esc(Z[i].先名称)+' '+numLabel(t):nm(y,t))+'</h2><blockquote>'+esc(detail?.前後||row[4])+'</blockquote><p>機械抽出　'+esc(detail?'初版 '+row[7]:row[7])+' ／ '+esc(row[8])+'</p><p>'+esc(r?.finding||'個別の解釈は未調査。')+'</p><p>'+esc(r?.proof||(v===8?'Lean 4 制定時の番号表のみ・現行未確定':v===0||detail&&[2,3].includes(v)?'Lean 4 native_decide 番号表のみ':'Lean 判定対象外'))+'。抽出、法令や版の推定、解釈は証明外です。不一致は法的誤りを意味しません。</p>'+sweepInfo(detail,notes[i])+railway(i)+renderFollow(i)+events(i,r)+reports(i,a,s,b,t,title(x),v===8?Z[i].先名称:title(y),Z[i]?'data/thirtyeight.bin':detail?'data/sweep'+Math.floor(i/10000)+'.bin':r?.file,w?'附則':'本則')+left+right+(courtLinks(court)||'<p>個別の裁判例は未調査です。</p>')+'<p>原案執筆者・個別の立法理由　'+(a==='131AC0000000011'&&['90','93','95'].includes(s)?'確認した資料からは特定できません。':'未調査')+'</p>'+back
+ panel.innerHTML=back+'<h1>事件ファイル　'+key+'<br><span class=num>'+state+'</span></h1><p>基準日・機械照合日 2026-12-14 ／ '+(detail?'再照合台帳':r?'調査台帳 v1':'個別史料未調査')+'</p><h2>'+nm(x,s)+' → '+(w?'附則 ':'')+(v===8?esc(Z[i].先名称)+' '+numLabel(t):nm(y,t))+'</h2><blockquote>'+esc(detail?.前後||row[4])+'</blockquote><p>機械抽出　'+esc(detail?'初版 '+row[7]:row[7])+' ／ '+esc(row[8])+'</p><p>'+esc(r?.finding||'個別の解釈は未調査。')+'</p><p>'+esc(r?.proof||(v===8?'Lean 4 制定時の番号表のみ・現行未確定':v===0||detail&&[2,3].includes(v)?'Lean 4 native_decide 番号表のみ':'Lean 判定対象外'))+'。抽出、法令や版の推定、解釈は証明外です。不一致は法的誤りを意味しません。</p>'+sweepInfo(detail,notes[i])+railway(i)+renderFollow(i)+events(i,r)+reports(i,a,s,b,t,title(x),v===8?Z[i].先名称:title(y),Z[i]?'data/thirtynine.bin':detail?'data/sweep'+Math.floor(i/10000)+'.bin':r?.file,w?'附則':'本則')+left+right+(courtLinks(court)||'<p>個別の裁判例は未調査です。</p>')+'<p>原案執筆者・個別の立法理由　'+(a==='131AC0000000011'&&['90','93','95'].includes(s)?'確認した資料からは特定できません。':'未調査')+'</p>'+back
  panel.focus();scrollTo(0,0)
 }
 function fail(){$('status').textContent='読込失敗。通信を確認し再読み込みしてください。'}
 window.addEventListener('unhandledrejection',fail)
-Promise.all(['catalog','register','findings','sweepindex','thirtyeightweb','notices','open38'].map(getPack)).then(data=>{
+Promise.all(['catalog','register','findings','sweepindex','thirtynineweb','notices','open39'].map(getPack)).then(data=>{
  [C,I,F,U,Z,evidence,openReasons]=data;K=I.keys;applyFurther(U,Z,K);S=Object.keys(I.states)
  S.forEach(k=>$('state').add(new Option(k,k)));$('state').value='不存在候補'
  $('counts').textContent=S.map(k=>k+' '+fn(I.states[k])).join(' ／ ')
