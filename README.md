@@ -4,7 +4,7 @@
 
 [3者の画面レビュー](UX-REVIEW.md) ／ [動きと配信](MOTION.md)
 
-[追加調査の版別内訳](https://github.com/consulojichannel/-jp-houritu/blob/main/research/sweep/THIRD.md) ／ 「制定時のみ」は当時の見出しだけを確認した記録です。現行の先は未確定です。
+[第4次追補の集計・資料](https://github.com/consulojichannel/-jp-houritu/blob/main/research/sweep/FOLLOW.md) ／ 「制定時のみ」は当時の見出しだけを確認した記録です。現行の先は未確定です。
 
 [調査ワークスペース](https://consulojichannel.github.io/-jp-houritu/desk.html) ／ [未解決293,419行の全件照合](https://github.com/consulojichannel/-jp-houritu/tree/main/research/sweep) ／ [Vaultの使い方とZIP](https://github.com/consulojichannel/-jp-houritu/blob/main/VAULT.md)
 
