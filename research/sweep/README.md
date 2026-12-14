@@ -1,4 +1,4 @@
-[第68次までの最新集計・検証手順](SIXTYEIGHT.md)
+[第69次までの最新集計・検証手順](SIXTYNINE.md)
 
 新規取得の一次資料は[e-Gov 法令API v2](https://laws.e-gov.go.jp/api/2/swagger-ui/)です。[公共データ利用規約第1.0版（PDL1.0）](https://www.digital.go.jp/resources/open_data/public_data_license_v1.0)に基づき加工しています。基準日2026年12月14日の現行9,003法令と未施行1,311版を別に管理します。附則は各版のXMLで出現順と改正法令番号を保持し、法令数には加えません。
 
@@ -6,7 +6,7 @@
 
 # 未解決293,419行の再照合
 
-[第68次の訂正履歴](SIXTYEIGHT.md)では第31次の8件の先を社債、株式等の振替に関する法律第148条第1項に訂正した。既存の結果を引用する場合は版と[差分](corrections42.json)を確認してください。
+[第69次の訂正履歴](SIXTYNINE.md)では第31次の8件の先を社債、株式等の振替に関する法律第148条第1項に訂正した。既存の結果を引用する場合は版と[差分](corrections42.json)を確認してください。
 
 [事件記録を検索](https://consulojichannel.github.io/-jp-houritu/research.html?sweep=1) ／ [原文例52件](examples.md) ／ [集計・初版との対応表](counts.json) ／ [凍結した前回台帳](https://github.com/consulojichannel/-jp-houritu/tree/e7d80b885f72bf18021a925d25d29aeb5f5c53cf/research)
 

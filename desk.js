@@ -23,7 +23,7 @@ let evidence={}
 let openReasons={}
 function patched(d,z){
  const entry=d&&openReasons.未確定?.[Number(d.ID.slice(-6))]
- if(entry){const more=openReasons.追補?.[Number(d.ID.slice(-6))]?.追跡;if(more&&!entry[1].includes(more))d={...d,追加確認:'前次追補　'+more+'。 '+d.追加確認};const [test,need]=openReasons.方法と再開条件[entry[0]-1];d={...d,追加確認:'第68次の試行　'+test+' ／ 保留　'+entry[1]+' ／ 再開に必要な資料　'+need+'。 '+d.追加確認}}
+ if(entry){const more=openReasons.追補?.[Number(d.ID.slice(-6))]?.追跡;if(more&&!entry[1].includes(more))d={...d,追加確認:'前次追補　'+more+'。 '+d.追加確認};const [test,need]=openReasons.方法と再開条件[entry[0]-1];d={...d,追加確認:'第69次の試行　'+test+' ／ 保留　'+entry[1]+' ／ 再開に必要な資料　'+need+'。 '+d.追加確認}}
  const v=d&&evidence[Number(d.ID.slice(-6))];if(v&&!z)return {...d,追加確認:v.理由+'。適用時点は未確定。 '+d.追加確認,附則追跡:v};return z?{...d,...z,附則追跡:z.附則追跡||v,規則:z.方式,比較のみ:[],追加確認:(z.再構成?'初回は本則として抽出。'+z.再構成+' 起点の原文「'+(z.起点原文||z.根拠)+'」 ':'')+'確認したのは'+z.照合版+'の番号表です。適用時点や文意は未確定です。'+(z.掲載照合?' 掲載先の追跡（追加計上なし） '+z.掲載照合.理由:'')+(z.附則追跡?' ／ 個別資料の照合　'+z.附則追跡.根拠+' 個別の適用条件は未確定。':'')}:d}
 let Z,C,I,F,U,N,K,S,active,prior,tag='',tabs=[],saved=[],compare=false,serial=0
 const title=k=>C[k]?.title||'未特定',short=(s,n=20)=>s.length>n?s.slice(0,n)+'…':s
@@ -115,6 +115,7 @@ async function note(v){
   if(Z[i]?.指定箇所出典)text+=ext(Z[i].指定箇所出典,'制定時の指定箇所')
   if(Z[i]?.先出典)text+=ext(Z[i].先出典,Z[i].照合版+' '+(Z[i].先名称||Z[i].先題名||Z[i].先法令名||'照合資料')+' '+(Z[i].先番号||''))
   if(Z[i]?.API?.startsWith('https://laws.e-gov.go.jp/api/2/law_data/'))text+=' '+ext(Z[i].API,'e-Gov API v2 ／ '+Z[i].取得+' ／ SHA-256 '+Z[i].元XML_SHA256.slice(0,12))+'\n'
+  if(Z[i]?.先API!==Z[i]?.API && Z[i]?.先API?.startsWith('https://laws.e-gov.go.jp/api/2/law_data/'))text+=' '+ext(Z[i].先API,'参照先 e-Gov API v2 ／ '+Z[i].先取得+' ／ SHA-256 '+Z[i].先XML_SHA256.slice(0,12))+'\n'
   if(d?.附則追跡)for(let u of d.附則追跡.資料)text+=ext(u,'追跡資料')
   if(N[i])text+='<p>'+esc(N[i][0])+'</p>'+ext(N[i][1],'個別資料')
   text+='<p class=meta>番号の一致は、引用先の解釈や法的な正否を確定しません。</p><a href="research.html#'+v+'">根拠・年表・誤りの報告 →</a>'
@@ -169,7 +170,7 @@ async function openNote(){
 }
 function fail(){$('notice').textContent='読込に失敗しました。接続とIDを確認し再読み込みしてください。'}
 window.addEventListener('unhandledrejection',fail)
-Promise.all(['catalog','register','findings','sweepindex','sweepnotes','sixtyeightweb','notices','open68'].map(load)).then(([c,i,f,u,n,z,ev,why])=>{evidence=ev;openReasons=why;
+Promise.all(['catalog','register','findings','sweepindex','sweepnotes','sixtynineweb','notices','open69'].map(load)).then(([c,i,f,u,n,z,ev,why])=>{evidence=ev;openReasons=why;
  C=c.laws;I=i;F=f;U=u;N=n;K=i.keys;Z=z;applyFurther(U,Z,K);S=Object.keys(i.states);tabs=[id(674),id(535)]
  try{saved=JSON.parse(localStorage.getItem('law-notes1')||'[]').filter(valid)}catch{}
  $('special').innerHTML=[id(674),id(535),id(64617),...Object.keys(F.cases).map(k=>'case-'+k)].map(k=>link(k)).join('')
