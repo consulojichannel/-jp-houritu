@@ -1,0 +1,80 @@
+"""Check the combined evidence and regenerate the separate version-bound statements."""
+from verify import *
+def run():
+ c=load('catalog')['laws'];reg=load('register');init=load('sweepindex');delta=load('six')
+ statutes=json.loads((p/'statutes.json').read_bytes());docs=list(statutes);heads=load('sixheads')
+ pending=sorted(int(i) for i,x in init.items() if x[1]=='未確定')
+ assert len(pending)==288168 and len(reg['rows'])==887430
+ prior=load('recheck')
+ assert set(prior)<=set(delta) and len(prior)==17835
+ for k,v in prior.items():
+  assert all(delta[k][f]==val for f,val in v.items())
+ assert sum('掲載照合' in v for v in delta.values())==3891
+ assignments={}
+ for g in range(6):
+  for count,key in enumerate(i for i in pending[g::6] if str(i) not in prior):
+   assignments[key]='T%02d'%(1+g+6*(count%2))
+ assert len(assignments)==270333
+ before=load('third')
+ step=load('wavefive')
+ assert len(delta)-len(step)==9786 and all(delta[i]==v for i,v in step.items())
+ assert collections.Counter(r['区分'] for k,r in delta.items() if k not in step)=={'S06': 1093, 'S03': 2095, 'S04': 1368, 'S01': 3352, 'S07': 159, 'S02': 717, 'S05': 1002}
+ assert not delta.keys()&load('notices').keys()
+ stage=load('fourth')
+ for k,r in stage.items():assert all(delta[k][n]==v for n,v in r.items())
+ assert sum('附則追跡' in v for v in delta.values())==147
+ assert len(before)==28123 and len(stage)-len(before)==2628
+ for i in assignments:
+  if str(i) not in before:assignments[i]='Q'+assignments[i][1:]
+ for k in delta.keys()-stage.keys():
+  assert int(k) in assignments
+  assignments[int(k)]=delta[k]['区分']
+ counters=collections.Counter();needs=collections.defaultdict(set);have=collections.defaultdict(set);part=-1;extra=0
+ for i in sorted(map(int,delta)):
+  r=delta[str(i)];o=r['ordinal'];j=r['区分']
+  assert i==pending[o] and j==(assignments[i] if i in assignments else 'ABC'[o%3] if str(i) in load_first else 'DEFGHI'[o%6])
+  if i//10000!=part:part=i//10000;shard=load('sweep'+str(part))
+  base=shard[str(i)]
+  assert all(base[k]==r[k] for k in ['ID','元','元条','位置','先条','前後']),i
+  n='S'*r['附則']+r['先条'];k=r['先'];st=r['結果']
+  counters[st]+=1
+  if st=='未確定':
+   assert i==11476 and k is None;continue
+  if k:
+   rev=c[k]['rev'];assert st=='存在' and r['先出典'].startswith('https://laws.e-gov.go.jp/law/'+k+'/'+rev[16:])
+   prefix=rev+'/'+n
+   pp=heads[prefix]
+   have['xml'].add(prefix);needs['xml'].add(prefix)
+   for para,items in pp.items():
+    have['structure'].add(prefix+'/'+para)
+    for t in items:
+     if t:have['structure'].add(prefix+'/'+para+'/'+t)
+   if r['直結項'] or r['直結号']:
+    t=prefix+'/'+(r['直結項'] or '1')
+    if r['直結号']:t+='/'+r['直結号']
+    needs['structure'].add(t)
+  else:
+   d=statutes[r['先番号']]
+   assert r['先出典'].split('#')[0]==d['url'] and r['先名称']==d['title'] and st=='制定時のみ'
+   prefix=d['sha256']+'/'
+   needs['house'].add(prefix+n)
+   if '改正附則照合' in r:
+    extra+=1
+    assert r['附則'] and all(v['番号']==r['先番号'] and v['条']==r['先条'] for v in r['改正附則照合'])
+ for d in statutes.values():have['house'].update(d['sha256']+'/'+h for h in d['heads'])
+ assert extra==1009 and counters=={'存在': 47405, '制定時のみ': 4602, '未確定': 1}
+ assert len(pending)-len(delta)+1==236161
+ out=[(p/'Base.lean').read_text(encoding='utf-8-sig')]
+ for group in sorted(needs):
+  assert needs[group]<=have[group]
+  keys=sorted(have[group])
+  for j in range(0,len(keys),6000):
+   a=keys[j:j+6000];b=['+'+k for k in a if k in needs[group]]
+   if b:out.append('theorem '+group+str(j)+' : check "'+' '.join(a)+'" "" "'+' '.join(b)+'" = true := by native_decide\n')
+ expected=''.join(out).encode()
+ if '--write' in sys.argv:(p/'Six.lean').write_bytes(expected)
+ assert (p/'Six.lean').read_bytes()==expected
+ print({k:len(v) for k,v in needs.items()},hashlib.sha256(expected).hexdigest(),len(expected))
+if __name__=='__main__':
+ load_first=load('further')
+ run()
