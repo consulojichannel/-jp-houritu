@@ -1,19 +1,19 @@
 # 法譜（ほうふ、HŌFU）をObsidianで開く
 
-[全件版 ZIP 112.1 MB](https://github.com/consulojichannel/-jp-houritu/releases/download/vault-20261214-r37/laws-full.zip) ／ [軽量版 ZIP 7.8 MB](https://github.com/consulojichannel/-jp-houritu/releases/download/vault-20261214-r37/laws-lite.zip) ／ [ブラウザで調査](https://consulojichannel.github.io/-jp-houritu/desk.html)
+[全件版 ZIP 112.2 MB](https://github.com/consulojichannel/-jp-houritu/releases/download/vault-20261214-r38/laws-full.zip) ／ [軽量版 ZIP 7.8 MB](https://github.com/consulojichannel/-jp-houritu/releases/download/vault-20261214-r38/laws-lite.zip) ／ [ブラウザで調査](https://consulojichannel.github.io/-jp-houritu/desk.html)
 
 1. どちらかを新しいフォルダに展開する。両方使う場合は別々のフォルダを指定する。
 2. Obsidianの「フォルダを保管庫として開く」で中の「法譜」を選び、入口.md を開く。プラグインやスクリプトは不要。初回索引に時間がかかるため、スマートフォンでは軽量版からの利用を推奨する。
 3. 法令名で検索するか、索引の法令名を開く。全件版では条文の見出しから、参照を含む記録の束へ移動できる。ID検索例は JP261214-000535。外部の一次資料や更新版を見るには通信が必要。
 
-2026-12-14基準。[台帳の版](https://github.com/consulojichannel/-jp-houritu/tree/5bc985dabdae403519b02012be5a33a681589a8d/research/sweep)に対応。追加114,188行と1件の訂正、別枠11件の資料を含む。制定時のみ8,275行を現在の番号表と分離した。全件版は30,425 Markdownファイル、9,003法令と出典、262,078条見出し（本則・基本附則の収録分）、887,430参照、判例要約2件を収録。参照のうち初版未解決293,419行には再照合時の根拠と限界を記載。行の前後全て、全判決、原本画像、議事録全文、履歴全文を収録するものではない。条文は100見出し単位、参照は最大250行単位。軽量版は18,040ファイル、全法令・出典の索引と判例要約のみ。外部資料はリンク先の利用条件に従う。
+2026-12-14基準。[台帳の版](https://github.com/consulojichannel/-jp-houritu/tree/bad566a1f946b541c2b8ff0ba5015e12d684671d/research/sweep)に対応。追加115,090行と1件の訂正、別枠11件の資料を含む。制定時のみ8,283行を現在の番号表と分離した。全件版は30,425 Markdownファイル、9,003法令と出典、262,078条見出し（本則・基本附則の収録分）、887,430参照、判例要約2件を収録。参照のうち初版未解決293,419行には再照合時の根拠と限界を記載。行の前後全て、全判決、原本画像、議事録全文、履歴全文を収録するものではない。条文は100見出し単位、参照は最大250行単位。軽量版は18,040ファイル、全法令・出典の索引と判例要約のみ。外部資料はリンク先の利用条件に従う。
 
-全件版3,687,190リンク、軽量版36,082リンク。ZIP内のUTF-8、ファイル名衝突、内部リンク先と見出しの機械検査で不一致0。Obsidian実機の索引動作は未確認。
+全件版3,689,272リンク、軽量版36,082リンク。ZIP内のUTF-8、ファイル名衝突、内部リンク先と見出しの機械検査で不一致0。Obsidian実機の索引動作は未確認。
 
 |種類|バイト数|SHA-256|
 |---|---:|---|
-|全件|112149989|ad4e7df3aacc8ec9dad6a71ed8f6ab500e9ae5b5ccb2f2c807a16bbccb9def02|
-|軽量|7812004|eb331452feb100210747b6dea4bd5e526630cce875a957e4066ee39be96d91bd|
+|全件|112198116|25b70fc89cbd26441ee5f11bde704e3471ba7e4a83444be99645544fb8f46028|
+|軽量|7812005|9591a93fc3e365fa208d23e205e004867a5a9267c61d34f6f743a2f44d85c0e0|
 
 [出典・加工と利用条件](https://consulojichannel.github.io/-jp-houritu/sources.html) ／ 官報が正本。機械照合は法的な誤りや個人の責任を示すものではない。
 
