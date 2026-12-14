@@ -1,6 +1,6 @@
 'use strict'
 const $=id=>document.getElementById(id),esc=x=>String(x??'').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;').replaceAll("'","&#39;")
-const zip='https://github.com/consulojichannel/-jp-houritu/releases/download/vault-20261214-r41/laws-',hub='https://github.com/consulojichannel/-jp-houritu/'
+const zip='https://github.com/consulojichannel/-jp-houritu/releases/download/vault-20261214-r42/laws-',hub='https://github.com/consulojichannel/-jp-houritu/'
 const ext=(u,n)=>'<a href="'+esc(u)+'" target="_blank" rel="noopener noreferrer">'+esc(n)+' ↗</a>'
 const id=i=>'JP261214-'+String(i).padStart(6,'0'),num=n=>(n.startsWith('S')?'附則 ':'')+'第'+n.replace(/^S/,'').replaceAll('_','の')+'条'
 const cache=new Map()
