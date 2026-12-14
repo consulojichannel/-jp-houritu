@@ -1,8 +1,8 @@
 <!doctype html><html lang=ja><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>調査室｜法令星図</title>
 <style>
 *{box-sizing:border-box}body{margin:auto;max-width:1060px;padding:18px;font:16px/1.8 system-ui,sans-serif;background:#081924;color:#edf5f5;overflow-wrap:anywhere}h1,h2,h3{line-height:1.45;margin:.65em 0}h1{font-size:clamp(27px,5vw,44px)}h3,.num{color:#ffcd98}a{color:#7cead8;text-underline-offset:4px;padding:10px 6px;display:inline-block}small,label{color:#b8ced7}header,nav,.buttons{display:flex;gap:8px;flex-wrap:wrap;align-items:center}header{border-bottom:1px solid #315265}header strong{margin-right:auto;font-size:20px}section,details,form{border:1px solid #345166;background:#102736;border-radius:14px;padding:16px;margin:14px 0}summary{cursor:pointer;font-weight:bold;padding:6px}button,input,select{color:inherit;background:#183a4a;border:1px solid #486575;border-radius:9px;min-height:46px;padding:9px;font:inherit;max-width:100%}button{cursor:pointer}button:disabled{opacity:.48}button:hover,.tag{background:#225063}.primary{color:#09262a;background:#86efd8;font-weight:bold}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(212px,100%),1fr));gap:12px}input,select{display:block;width:100%}.buttons{margin-top:14px}.row{display:block;text-decoration:none;padding:14px 4px;border-bottom:1px solid #315265;color:#f4faff}.row:hover{background:#132e42}.row b{color:#89efd8}blockquote,pre{margin:12px 0;white-space:pre-wrap;padding:15px;border-radius:10px;background:#faf3df;color:#203445;font:17px/1.95 serif;max-height:50vh;overflow:auto}code{word-break:break-all}p{margin:8px 0}.recordlinks{border-top:1px solid #386175;margin-top:20px;padding:10px 0}#status{color:#9ad9e7}#cards{margin-bottom:8px}#panel:focus{outline:none}a:focus-visible,button:focus-visible{outline:3px solid orange}@media(max-width:480px){body{padding:12px}section,details,form{padding:11px}h2{font-size:21px}.grid{gap:6px}a{padding:10px 4px}}
-</style>
-<header><strong>法令星図 ・ 調査室</strong><a href="./">パズル</a><a href="./#explore">4D探索</a><a href="https://github.com/consulojichannel/-jp-houritu/tree/main/research">GitHub 台帳</a><a href="https://github.com/consulojichannel/-jp-houritu/tree/main/mcp">MCP</a></header>
+.events{border-left:2px solid #4cb9ac;padding:0 0 0 23px;margin-left:7px;list-style:none}.events li{position:relative;padding:8px 0 15px}.events li:before{content:'';position:absolute;left:-31px;top:15px;background:#142e3e;border:3px solid #84e8da;border-radius:50%;width:14px;height:14px}.events time{color:#8bf1d8;font-family:monospace}.compare,.heatrow{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.compare div,.heatrow div{background:#183846;border-radius:10px;padding:10px;white-space:pre-line}.heatrow{grid-template-columns:repeat(6,minmax(0,1fr));text-align:center;font-size:14px}.heatrow strong{font-size:18px}.filecard{padding:16px;background:#153747;border-radius:14px;border:1px solid #38667a;text-decoration:none}.filecard:hover{border-color:#99ffde}.railmap{--line:#ffbd78}.railmap.v0{--line:#54dbc6}.railmap.v2{--line:#ff8c76}.station,.branch{display:block;padding:7px;position:relative;min-height:44px}.station:before,.branch:before{content:'';border-radius:50%;display:inline-block;border:4px solid var(--line);width:18px;height:18px;vertical-align:middle;margin-right:12px}.track,.branch{border-left:5px dashed var(--line);padding:6px 0 6px 20px;margin-left:14px;color:var(--line)}.v0 .track,.branch{border-left-style:solid}.branch{margin-left:32px}.branch:before{width:14px;height:14px;border-width:3px}#panel .grid{grid-template-columns:repeat(auto-fit,minmax(min(270px,100%),1fr))}@media(max-width:660px){.heatrow{grid-template-columns:repeat(3,minmax(0,1fr));gap:5px}.heatrow div{padding:5px}.compare{grid-template-columns:1fr}}</style>
+<header><strong>法令星図 ・ 調査室</strong><a href="./">表紙</a><a href="./#explore">4D探索</a><a href="https://github.com/consulojichannel/-jp-houritu/tree/main/research">GitHub 台帳</a><a href="https://github.com/consulojichannel/-jp-houritu/tree/main/mcp">MCP</a></header><nav><a href="#files">事件簿</a><a href="#">検索</a><a href="#map">参照図</a><a href="#history">歴史</a><a href="#cases">判例</a><a href="#analysis">分析</a><a href="#ai">AI</a></nav>
 <div id=status role=status>データを照合しています…</div>
 <main id=list>
 <h1>条文のつながりを調べる</h1>
@@ -105,12 +105,63 @@ async function block(i,n,isSupp,official,changes,label){
  let h=changes?.map(([day,sha,rev,am,st,raw])=>'<hr>'+ext('https://github.com/Kohei-Wada/houritsu/commit/'+sha,day+' 施行版')+'　'+esc(st)+'<p>'+esc(am)+'</p><code>'+esc(rev)+'</code>'+(raw?'<blockquote>'+esc(raw)+'</blockquote>':'')).join('')
  return '<section><small>'+label+' ／ '+esc(law.rev)+'</small><h2>'+esc(law.title)+' '+(isSupp?'附則':'')+numLabel(n)+'</h2>'+ext(official?.[0]||base+(anchor?'#'+anchor:''),'e-Gov '+(official?.[1]||(anchor?'該当条':'版冒頭・条番号で検索')))+'<blockquote>'+esc(body||'該当本文を取得できません。判定は状態欄を参照。')+'</blockquote><details><summary>改正前後と制定資料</summary>'+refs(k)+(h||'<p>個別見出しの履歴未調査または対象外</p>')+'<p>初回観測と見出し・本文の変化を表示。主に2015年頃以降。収録時期は成立日を意味しません。見出し未検出は抄録や表記差でも生じます。</p></details></section>'
 }
+const chapters=[[674,'消えた二つの公告'],[1042,'まとめて削除された商法'],[14312,'一部事務組合の「一」'],[1770,'禁錮を探す時点'],[792280,'年金法の読替表'],[48904,'附則だけにある手がかり'],[460,'変わる相続分'],[489,'20年の意味'],[9792,'定款認証の枝番号']]
+function card(i,label){
+ const [x,s,y,t,v]=I.rows[i-1]
+ return '<a class="filecard" href="'+go(i)+'"><small>'+stable(i)+'　'+S[v]+'</small><h3>'+esc(label)+'</h3>'+nm(x,s)+' → '+nm(y,t)+'<br><small>'+(F.cases[K[y]+'/'+t]?'裁判例確認':i===674?'原本・議会資料確認':F.notes[i]?'機械照合・個別台帳':'機械抽出')+'</small></a>'
+}
+function railway(i){
+ const [x,s,y,t,v]=I.rows[i-1],label=['● 接続','? 未解決','× 番号なし候補','− 削除','? 附則不足','? 範囲保留','? 対象外'][v]
+ const next=[]
+ if(y>=0)for(let j=0;j<I.rows.length&&next.length<4;j++){const row=I.rows[j];if(row[0]===y&&row[1]===t&&j+1!==i&&row[2]>=0)next.push(j+1)}
+ const lines=next.map(j=>{let [, ,z,n,d]=I.rows[j-1];return '<a href="'+go(j)+'" class="branch">'+(d===0?'● ':'◇ ')+nm(z,n)+'　'+S[d]+'</a>'}).join('')
+ return '<section class="railmap v'+v+'"><h3>つながりを探る</h3><a class=station href="#'+K[x]+'">'+nm(x,s)+'</a><div class=track>'+label+'</div>'+(y<0?'<span class=station>引用先法令は未特定</span>':'<a class=station href="#'+K[y]+'">'+nm(y,t)+'</a>')+(lines?'<p>この番号からの参照（先頭4件まで）</p>'+lines:'')+'<p><small>線は採用版の番号照合。点線は削除・未確定・不一致を区別して表示します。</small></p><a href="./#explore-'+K[x]+'-'+s+'">4D星図へ</a></section>'
+}
+function events(i,r){
+ if(!r)return '<p>収録履歴の個別比較は未調査です。</p>'
+ let list=[]
+ const put=(date,title,body,u)=>list.push([date,title,body,u])
+ if([674,675,672,676,677,678,679].includes(i)){
+ put('1898-05-19','政府が施行法案を提出','法案の提出と個人の起草は区別する。','https://hourei.ndl.go.jp/simple/detail?lawId=0000004759#infomation')
+ if(i!==672)put('1898-06-04','速記録の附録正誤','発言368の後に、5月25日付附録の脱落や番号の訂正。審議発言そのものではない。','https://teikokugikai-i.ndl.go.jp/simple/detail?minId=001213242X01318980604&spkNum=368#s368:~:text=第九十三條相續財產ノ管理人')
+ put('1898-06-07','帝国議会・発言58','梅謙次郎政府委員が新旧どちらの法を適用するかを扱う法案趣旨を説明。','https://teikokugikai-i.ndl.go.jp/simple/detail?minId=001203242X01518980607&spkNum=58#s58:~:text=此民法施行法ハ')
+ put('1898-06-21','民法施行法の公布','6月10日成立、15日裁可。原本の該当コマを確認。','https://www.digital.archives.go.jp/img/154244#'+(i===672?32:33))
+ if([674,675,672,676].includes(i))put('1898-06-21','当時の民法第四編・第五編の公布','当時の番号と本文を御署名原本で確認。','https://www.digital.archives.go.jp/img/155157#'+({674:117,675:118,672:100,676:142}[i]))
+ put('1947-10-30','国会・発言14','松永義雄司法委員長が家督相続廃止などを報告。施行法の個別の存置理由は不明。','https://kokkai.ndl.go.jp/simple/detail?minId=100105254X05219471030&spkNum=14#s14:~:text=家督相続を廃止し')
+ put('1947-12-22','民法改正法の公布','内閣提出。附則25条は応急措置法施行前に開始した相続で、2項の例外を除き旧法適用を定める。','https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/00119471222222.htm#DA00682')
+ }
+ let court=F.cases[r.dst+'/'+r.t]
+ if(court&&r.layer==='本則')put(r.t==='900'?'2013-09-04':'2024-07-03',court.事件,court.判断,court.判断箇所)
+ for(let [h,k] of [[r.before,'元'],[r.after,'先']])h.forEach(([date,sha,rev,am,st,body],j)=>put(date,k+' ／ '+(j?'収録内容の変化':'初回観測')+'・施行版',st+'　'+am+'　'+body.slice(0,96),'https://github.com/Kohei-Wada/houritsu/commit/'+sha))
+ const historic=({674:'管理人による公告',675:'裁判所による相続人への公告',676:'遺留分の計算と贈与',672:'共同相続人の受けた贈与等'})[i]
+ const oldCompare=historic?'<h3>民法 '+numLabel(r.t)+' の比較</h3><div class=compare><div>1898年の御署名原本（要旨）<p>'+historic+'</p></div><div>2026年12月14日基準<p>'+(i===672?'遺言執行者の任務':'民法本則で同番号を検出せず')+'</p></div></div><p>二時点の対照で、途中の改正すべてを示すものではありません。</p>':''
+ const compare=(arr,label)=>'<h3>'+label+'</h3>'+(arr.length<2?'<p>比較できる異なる収録本文が2版ありません。</p>':'<div class=compare>'+arr.slice(-2).map(([day,sha,rev,am,st,body],n)=>'<div><b>'+(n?'新':'旧')+'　'+day+'</b><p>'+st+'</p>'+esc(body||'見出し未検出')+'</div>').join('')+'</div>')
+ return '<section id=chron><h2>歴史をたどる</h2><small>公布・審議・施行の日を区別。主に2015年頃以降の収録です。初回観測や blame は文言の成立日を示しません。</small><ol class=events>'+list.sort((a,b)=>a[0].localeCompare(b[0])).map(([date,h,desc,u])=>'<li><time>'+date+'</time><h3>'+esc(h)+'</h3><p>'+esc(desc)+'</p>'+ext(u,'証拠を開く')+'</li>').join('')+'</ol><h2>新旧対照表</h2>'+oldCompare+'<p>最後に変化した2版の冒頭を比較。抄録や形式の差を含みます。未検出だけでは廃止と断定できません。</p>'+compare(r.before,'参照元')+compare(r.after,'参照先')+'</section>'
+}
+async function special(key,panel,back,ticket){
+ if(key==='files')panel.innerHTML=back+'<h1>事件簿</h1><p>調査台帳2,997件から選んだ9件。残りは検索の対象で「調査台帳」を選択。</p><div class=grid>'+chapters.map(x=>card(...x)).join('')+'</div>'
+ if(key==='map')panel.innerHTML=back+'<h1>つながりを探る</h1><p>駅を選ぶと法令へ、事件番号を選ぶと証拠へ進みます。</p>'+[674,1770,460].map(i=>'<a href="'+go(i)+'">'+stable(i)+' の証拠</a>'+railway(i)).join('')
+ if(key==='history')panel.innerHTML=back+'<h1>消えた二つの公告</h1>'+card(674,'民法施行法の事件ファイル')+events(674,F.notes[674])+'<div class=grid>'+chapters.slice(1).map(x=>card(...x)).join('')+'</div>'
+ if(key==='cases')panel.innerHTML=back+'<h1>判例を調べる</h1><p>旧民法に関する最高裁の2件。未調査の判決や未公開資料を含む全件検索ではありません。</p>'+[460,489].map(i=>'<section>'+card(i,i===460?'法定相続分':'不法行為と20年')+courtLinks(F.cases[F.notes[i].dst+'/'+F.notes[i].t])+'</section>').join('')
+ if(key==='ai')panel.innerHTML=back+'<h1>AIで調べる</h1><section><h2>法令星図 MCP</h2><p>Claude・Codexから公開データをローカルで検索。データはGitHubの同じコミットに固定します。認証トークンは不要です。</p><blockquote>民法施行法93条を検索して、2026年版の照合結果と旧法に関する資料を分けてください。記録IDと出典も示してください。</blockquote>'+ext(hub+'/tree/main/mcp','導入と検索例')+ext(hub+'/blob/main/research/README.md','データ範囲')+'</section>'
+ if(key==='analysis'){
+ let fields=await getPack('fields');if(ticket!==serial)return
+ let groups=new Map()
+ fields.forEach((k,i)=>{if(!groups.has(k))groups.set(k,[0,0,0,0,0,0]);groups.get(k)[0]++})
+ for(let [x,s,y,t,v] of I.rows){let row=groups.get(fields[x]);row[1]++;row[v===0?2:v===2?3:v===3?4:5]++}
+ let dims=Array.from(groups).sort((a,b)=>b[1][1]-a[1][1]),max=dims[0][1][1]
+ panel.innerHTML=back+'<h1>分野別ヒートマップ</h1><p>参照元の分野別。houritsu の category で9,003法令・887,430参照を集計。未判定は未解決・附則資料不足・範囲要確認・対象外の合計。色の濃さは各セルの件数の対数に比例し、誤りの率を示しません。</p><div id=heat>'+dims.map(([name,arr])=>'<section><b>'+esc(name)+'</b><div class=heatrow>'+arr.map((n,j)=>'<div style="background:rgba('+(j===3?'176,74,47':'28,112,120')+','+(.05+.9*Math.log(1+n)/Math.log(max+1))+')">'+['法令','参照','存在','不在候補','削除','未判定'][j]+'<br><strong>'+fn(n)+'</strong></div>').join('')+'</div></section>').join('')+'</div>'
+ }
+ panel.focus();scrollTo(0,0)
+}
+
 async function route(){
  const ticket=++serial,key=location.hash.slice(1),panel=$('panel')
  $('list').hidden=!!key;panel.hidden=!key;$('status').textContent=''
- if(!key)return
+ if(!key){if(location.hash==='')$('status').textContent='';return}
  panel.innerHTML='<a href="#">← 検索結果へ</a><p>資料を開いています…</p>'
  const back='<a href="#">← 検索結果へ</a>'
+ if(['history','cases','files','analysis','map','ai'].includes(key))return special(key,panel,back,ticket)
  if(C.laws[key]){
  const l=C.laws[key],body=(await getPack('b'+l.g))[key]
  if(ticket!==serial)return
@@ -124,7 +175,7 @@ async function route(){
  if(ticket!==serial)return
  const row=edge[a].find(z=>z[0]===i)
  const court=!w&&F.cases[b+'/'+t]
- panel.innerHTML=back+'<h1>'+key+'<br><span class=num>'+state+'</span></h1><p>基準日・機械照合日 2026-12-14 ／ '+(r?'調査台帳 v1':'個別史料未調査')+'</p><h2>'+nm(x,s)+' → '+(w?'附則 ':'')+nm(y,t)+'</h2><blockquote>'+esc(row[4])+'</blockquote><p>機械抽出　'+esc(row[7])+' ／ '+esc(row[8])+'</p><p>'+esc(r?.finding||'個別の解釈は未調査。')+'</p><p>'+esc(r?.proof||(v===0?'Lean 4 native_decide 番号表のみ':'Lean 判定対象外'))+'。抽出、法令や版の推定、解釈は証明外です。不一致は法的誤りを意味しません。</p>'+reports(i,a,s,b,t,title(x),title(y),r?.file,row[6])+left+right+(courtLinks(court)||'<p>個別の裁判例は未調査です。</p>')+'<p>原案執筆者・個別の立法理由　'+(a==='131AC0000000011'&&['90','93','95'].includes(s)?'確認した資料からは特定できません。':'未調査')+'</p>'+back
+ panel.innerHTML=back+'<h1>事件ファイル　'+key+'<br><span class=num>'+state+'</span></h1><p>基準日・機械照合日 2026-12-14 ／ '+(r?'調査台帳 v1':'個別史料未調査')+'</p><h2>'+nm(x,s)+' → '+(w?'附則 ':'')+nm(y,t)+'</h2><blockquote>'+esc(row[4])+'</blockquote><p>機械抽出　'+esc(row[7])+' ／ '+esc(row[8])+'</p><p>'+esc(r?.finding||'個別の解釈は未調査。')+'</p><p>'+esc(r?.proof||(v===0?'Lean 4 native_decide 番号表のみ':'Lean 判定対象外'))+'。抽出、法令や版の推定、解釈は証明外です。不一致は法的誤りを意味しません。</p>'+railway(i)+events(i,r)+reports(i,a,s,b,t,title(x),title(y),r?.file,row[6])+left+right+(courtLinks(court)||'<p>個別の裁判例は未調査です。</p>')+'<p>原案執筆者・個別の立法理由　'+(a==='131AC0000000011'&&['90','93','95'].includes(s)?'確認した資料からは特定できません。':'未調査')+'</p>'+back
  panel.focus();scrollTo(0,0)
 }
 function fail(){$('status').textContent='読込失敗。通信を確認し再読み込みしてください。'}
