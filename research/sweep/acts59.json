@@ -1,0 +1,70 @@
+{
+ "昭和六十年法律第三十四号": {
+  "sha256": "b42320de8aeb8c413c40a434daabd1242f41a412c87780b1a49ed1ae09233a14",
+  "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/10219850501034.htm",
+  "title": "国民年金法等の一部を改正する法律",
+  "heads": [
+   "S56"
+  ],
+  "coordinates": [
+   "S56/3"
+  ]
+ },
+ "平成六年法律第九十五号": {
+  "sha256": "dfa80abbf519934742611987885a45b60486c76ce47a2bb24cbd7f35ad3e1348",
+  "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/13119941109095.htm",
+  "title": "国民年金法等の一部を改正する法律",
+  "heads": [
+   "S22"
+  ],
+  "coordinates": [
+   "S22/1"
+  ]
+ },
+ "明治六年太政官布告第十八号": {
+  "sha256": "2a9d47a50a3fd033e814a2c768a369de350a7b7acd5a268a7bc158f97794fd50",
+  "url": "https://dl.ndl.go.jp/pid/787953/1/82",
+  "title": "地所質入書入規則",
+  "heads": [
+   "11"
+  ],
+  "coordinates": [
+   "11/1"
+  ]
+ },
+ "明治二十六年大蔵省令第二十号": {
+  "sha256": "b1e4a655c9bf3c55691afb8fd898419312a74b0d90984238930d1c65a209b596",
+  "url": "https://dl.ndl.go.jp/pid/787990/1/555",
+  "title": "保管物取扱規程",
+  "heads": [
+   "10",
+   "12"
+  ],
+  "coordinates": [
+   "10/1",
+   "12/1"
+  ]
+ },
+ "明治三十二年大蔵省令第六号": {
+  "sha256": "b27ef1305a5da7c30b7dd0c21553298ca640ec3bd62d6ecf1ce50203522a94dd",
+  "url": "https://dl.ndl.go.jp/pid/788012/1/236",
+  "title": "供託物取扱規程",
+  "heads": [
+   "13"
+  ],
+  "coordinates": [
+   "13/1"
+  ]
+ },
+ "昭和五十一年法律第五十一号": {
+  "sha256": "811042702f826cf284313bfc0edd20de4d2181a4ffda9aae4dd49c56d7208dad",
+  "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/07719760603051.htm",
+  "title": "恩給法等の一部を改正する法律",
+  "heads": [
+   "S14"
+  ],
+  "coordinates": [
+   "S14/1"
+  ]
+ }
+}
