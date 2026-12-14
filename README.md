@@ -24,6 +24,6 @@ MCPでは scope に「再照合」を指定。例は state「未確定」、quer
 
 ## 法譜の保管庫
 
-[全件版 ZIP](https://github.com/consulojichannel/-jp-houritu/releases/download/vault-20261214-r9/laws-full.zip) ／ [軽量版 ZIP](https://github.com/consulojichannel/-jp-houritu/releases/download/vault-20261214-r9/laws-lite.zip) ／ [導入と検査結果](VAULT.md)
+[全件版 ZIP](https://github.com/consulojichannel/-jp-houritu/releases/download/vault-20261214-r10/laws-full.zip) ／ [軽量版 ZIP](https://github.com/consulojichannel/-jp-houritu/releases/download/vault-20261214-r10/laws-lite.zip) ／ [導入と検査結果](VAULT.md)
 
 [Three.js 0.160.1](https://www.npmjs.com/package/three/v/0.160.1) の座標変換とSVGで参照を描画。[MIT](THREE-LICENSE.md)。[IBM Plex Sans ラテン文字版](https://www.npmjs.com/package/@fontsource-variable/ibm-plex-sans/v/5.2.7) は [SIL OFL 1.1](PLEX-LICENSE.md)。両方をサイト内配信し、外部CDNへの接続は不要です。
