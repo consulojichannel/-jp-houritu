@@ -4,7 +4,7 @@
 
 [3者の画面レビュー](UX-REVIEW.md) ／ [動きと配信](MOTION.md)
 
-[第22次の集計・資料](https://github.com/consulojichannel/-jp-houritu/blob/main/research/sweep/TWENTYTWO.md) ／ 「制定時のみ」は制定原文の条番号を確認した記録です。項号を照合できた例もあります。現行の先は未確定です。
+[第23次の集計・資料](https://github.com/consulojichannel/-jp-houritu/blob/main/research/sweep/TWENTYTHREE.md) ／ 「制定時のみ」は制定原文の条番号を確認した記録です。項号を照合できた例もあります。現行の先は未確定です。
 
 [調査ワークスペース](https://consulojichannel.github.io/-jp-houritu/desk.html) ／ [未解決293,419行の全件照合](https://github.com/consulojichannel/-jp-houritu/tree/main/research/sweep) ／ [Vaultの使い方とZIP](https://github.com/consulojichannel/-jp-houritu/blob/main/VAULT.md)
 
