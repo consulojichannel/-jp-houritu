@@ -2,7 +2,7 @@
 
 条文をつなぎ、法の歴史を読み解く。
 
-[追加調査の版別内訳](https://github.com/consulojichannel/-jp-houritu/blob/main/research/sweep/RECHECK.md) ／ 「制定時のみ」は当時の見出しだけを確認した記録です。現行の先は未確定です。
+[追加調査の版別内訳](https://github.com/consulojichannel/-jp-houritu/blob/main/research/sweep/THIRD.md) ／ 「制定時のみ」は当時の見出しだけを確認した記録です。現行の先は未確定です。
 
 [調査ワークスペース](https://consulojichannel.github.io/-jp-houritu/desk.html) ／ [未解決293,419行の全件照合](https://github.com/consulojichannel/-jp-houritu/tree/main/research/sweep) ／ [Vaultの使い方とZIP](https://github.com/consulojichannel/-jp-houritu/blob/main/VAULT.md)
 
@@ -53,3 +53,5 @@ MCPでは scope に「再照合」を指定。例は state「未確定」、quer
 law と target はIDまたは法令名部分一致。厳密な識別にはIDを使います。article と target_article は数字または 12_2 形式。query は各対象での部分一致で、参照は名称・ID・状態、調査は抜粋や判定も含みます。履歴は配布済みの抜粋が対象。既定10件、最大30件。次のoffset が null で終了。条文は冒頭1,800文字、詳細履歴は直近の変化2回まで。全文と各時点は各出典へ。未確認は不存在を意味しません。参照先推定と判例の評価は Lean の証明外です。
 
 [データ辞書と限界](../research/README.md) ／ [調査台帳](../research/INDEX.md) ／ [調査室](https://consulojichannel.github.io/-jp-houritu/research.html)
+
+第3次を含む再照合。対象は初版未解決293,419行。「制定時のみ」4,419行は収録版の先IDが未確定。例は JP261214-002633。番号表の所属は適用時期の判断を含みません。

@@ -1,16 +1,16 @@
-<!doctype html><html lang=ja><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>調査室｜法譜</title>
+﻿<!doctype html><html lang=ja><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>調査室｜法譜</title>
 <meta property="og:title" content="調査室｜法譜"><style>
 *{box-sizing:border-box}body{margin:auto;max-width:1060px;padding:18px;font:16px/1.8 system-ui,sans-serif;background:#081924;color:#edf5f5;overflow-wrap:anywhere}h1,h2,h3{line-height:1.45;margin:.65em 0}h1{font-size:clamp(27px,5vw,44px)}h3,.num{color:#ffcd98}a{color:#7cead8;text-underline-offset:4px;padding:10px 6px;display:inline-block}small,label{color:#b8ced7}header,nav,.buttons{display:flex;gap:8px;flex-wrap:wrap;align-items:center}header{border-bottom:1px solid #315265}header strong{margin-right:auto;font-size:20px}section,details,form{border:1px solid #345166;background:#102736;border-radius:14px;padding:16px;margin:14px 0}summary{cursor:pointer;font-weight:bold;padding:6px}button,input,select{color:inherit;background:#183a4a;border:1px solid #486575;border-radius:9px;min-height:46px;padding:9px;font:inherit;max-width:100%}button{cursor:pointer}button:disabled{opacity:.48}button:hover,.tag{background:#225063}.primary{color:#09262a;background:#86efd8;font-weight:bold}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(212px,100%),1fr));gap:12px}input,select{display:block;width:100%}.buttons{margin-top:14px}.row{display:block;text-decoration:none;padding:14px 4px;border-bottom:1px solid #315265;color:#f4faff}.row:hover{background:#132e42}.row b{color:#89efd8}blockquote,pre{margin:12px 0;white-space:pre-wrap;padding:15px;border-radius:10px;background:#faf3df;color:#203445;font:17px/1.95 serif;max-height:50vh;overflow:auto}code{word-break:break-all}p{margin:8px 0}.recordlinks{border-top:1px solid #386175;margin-top:20px;padding:10px 0}#status{color:#9ad9e7}#cards{margin-bottom:8px}#panel:focus{outline:none}a:focus-visible,button:focus-visible{outline:3px solid orange}@media(max-width:480px){body{padding:12px}section,details,form{padding:11px}h2{font-size:21px}.grid{gap:6px}a{padding:10px 4px}}
 .events{border-left:2px solid #4cb9ac;padding:0 0 0 23px;margin-left:7px;list-style:none}.events li{position:relative;padding:8px 0 15px}.events li:before{content:'';position:absolute;left:-31px;top:15px;background:#142e3e;border:3px solid #84e8da;border-radius:50%;width:14px;height:14px}.events time{color:#8bf1d8;font-family:monospace}.compare,.heatrow{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.compare div,.heatrow div{background:#183846;border-radius:10px;padding:10px;white-space:pre-line}.heatrow{grid-template-columns:repeat(6,minmax(0,1fr));text-align:center;font-size:14px}.heatrow strong{font-size:18px}.filecard{padding:16px;background:#153747;border-radius:14px;border:1px solid #38667a;text-decoration:none}.filecard:hover{border-color:#99ffde}.railmap{--line:#ffbd78}.railmap.v0{--line:#54dbc6}.railmap.v2{--line:#ff8c76}.station,.branch{display:block;padding:7px;position:relative;min-height:44px}.station:before,.branch:before{content:'';border-radius:50%;display:inline-block;border:4px solid var(--line);width:18px;height:18px;vertical-align:middle;margin-right:12px}.track,.branch{border-left:5px dashed var(--line);padding:6px 0 6px 20px;margin-left:14px;color:var(--line)}.v0 .track,.branch{border-left-style:solid}.branch{margin-left:32px}.branch:before{width:14px;height:14px;border-width:3px}#panel .grid{grid-template-columns:repeat(auto-fit,minmax(min(270px,100%),1fr))}@media(max-width:660px){.heatrow{grid-template-columns:repeat(3,minmax(0,1fr));gap:5px}.heatrow div{padding:5px}.compare{grid-template-columns:1fr}}</style><link rel="stylesheet" href="folio.css">
-<header><strong>法譜 ・ 調査室</strong><a href="./">表紙</a><a href="./#explore">参照グラフ</a><a href="https://github.com/consulojichannel/-jp-houritu/tree/main/research">GitHub 台帳</a><a href="https://github.com/consulojichannel/-jp-houritu/tree/main/mcp">MCP</a></header><nav><a href="#files">事件簿</a><a href="#">検索</a><a href="#map">参照図</a><a href="#history">歴史</a><a href="#cases">判例</a><a href="#analysis">分析</a><a href="#ai">AI</a></nav>
+<header><strong>法譜 ・ 調査室</strong><a href="./">表紙</a><a href="./#explore">参照グラフ</a><a href="https://github.com/consulojichannel/-jp-houritu/tree/main/research">GitHub 台帳</a><a href="https://github.com/consulojichannel/-jp-houritu/tree/main/mcp">MCP（PC用）</a></header><nav><a href="#files">事件簿</a><a href="#">検索</a><a href="#map">参照図</a><a href="#history">歴史</a><a href="#cases">判例</a><a href="#analysis">分析</a><a href="#ai">AI</a></nav>
 <div id=status role=status>データを照合しています…</div>
 <main id=list>
 <h1>条文のつながりを調べる</h1>
-<p>2026年12月14日基準　9,003法令 ／ 887,430参照</p>
+<p>2026年12月14日基準　9,003法令 ／ <span style="white-space:nowrap">887,430参照</span></p>
 <p>番号の不一致は調査の出発点です。旧法や経過措置、機械抽出の誤りが含まれます。</p>
 <nav><a href="desk.html">ノートで比較</a><a href="?sweep=1">再照合 293,419件</a><a href="#JP261214-000674">施行法93条</a><a href="#JP261214-792280">改正前の年金法</a><a href="#JP261214-014312">枝番号の誤読</a><a href="#JP261214-000460">裁判例・相続分</a><a href="#JP261214-000489">裁判例・時効</a></nav>
 <details><summary>調査した範囲と残件</summary><div id=counts></div>
-<p>本則の「第…条」から抽出。参照先の基本附則は区別。上の数は初版。未解決293,419行を全件再照合し、収録版に19,206行、制定時のみ3,879行、その他未確定270,334行。制定時だけの一致は現行先未確定です。<a href="https://github.com/consulojichannel/-jp-houritu/tree/main/research/sweep">方法・留保・個別資料</a>。候補・削除・保留等2,952件と出題・裁判例関連45件に台帳があります。初版の立法資料は766法令中336法令で索引または制定法律一覧まで照合。初版で両側未確認の257件を再調査し、43件に直接資料、214件に関連資料を追加。履歴比較は参照元2,952件、先の本則2,769件。附則183件のうち過去の同番号を123件で確認、60件は未確認。<a href="https://github.com/consulojichannel/-jp-houritu/tree/c4c2210ede8e896e90285dbf49d9108b4a0f99ef/research/followup">追跡調査433件・訂正6件</a>。個人起草者や個別の立法理由の全件調査は未実施。裁判例確認は旧民法2条文、2件のみ。</p></details>
+<p>本則の「第…条」から抽出。参照先の基本附則は区別。上の数は初版。初版の不存在候補2,102件と再照合で追加した11件は別の行です。未解決293,419行を全件再照合し、収録版に28,954行、制定時のみ4,419行、その他未確定260,046行。制定時だけの一致は現行先未確定です。<a href="https://github.com/consulojichannel/-jp-houritu/tree/main/research/sweep">方法・留保・個別資料</a>。候補・削除・保留等2,952件と出題・裁判例関連45件に台帳があります。初版の立法資料は766法令中336法令で索引または制定法律一覧まで照合。初版で両側未確認の257件を再調査し、43件に直接資料、214件に関連資料を追加。履歴比較は参照元2,952件、先の本則2,769件。附則183件のうち過去の同番号を123件で確認、60件は未確認。<a href="https://github.com/consulojichannel/-jp-houritu/tree/cde86224f9366a38255afa29c4a51cbf8a54819e/research/followup">追跡調査433件・訂正6件</a>。個人起草者や個別の立法理由の全件調査は未実施。裁判例確認は旧民法2条文、2件のみ。</p></details>
 <form id=form><div class=grid>
 <label>参照元の法令名・ID<input id=src placeholder="民法施行法"></label><label>元の条番号<input id=sn placeholder="93 / 12の2"></label>
 <label>参照先の法令名・ID<input id=dst placeholder="民法"></label><label>先の条番号<input id=tn placeholder="1057"></label>
@@ -23,7 +23,7 @@
 <article id=panel hidden tabindex=-1></article>
 <footer><p>非公式の調査記録です。官報が正本です。法的助言ではありません。</p><a href="sources.html">出典・再利用条件</a><a href="https://github.com/consulojichannel/-jp-houritu/blob/main/research/README.md">調査手順・辞書・限界</a></footer>
 <script>
-const hub='https://github.com/consulojichannel/-jp-houritu',siteRoot='https://consulojichannel.github.io/-jp-houritu/',revision='c4c2210ede8e896e90285dbf49d9108b4a0f99ef'
+const hub='https://github.com/consulojichannel/-jp-houritu',siteRoot='https://consulojichannel.github.io/-jp-houritu/',revision='cde86224f9366a38255afa29c4a51cbf8a54819e'
 const stable=i=>'JP261214-'+String(i).padStart(6,'0')
 const numLabel=n=>{if(!n)return '不明';let [a,...rest]=String(n).split('_');return '第'+a+'条'+rest.map(x=>'の'+x).join('')}
 const ext=(u,x)=>'<a href="'+String(u).replaceAll('&','&amp;').replaceAll('"','%22')+'" target="_blank" rel="noopener noreferrer">'+esc(x)+' ↗</a>'
@@ -66,7 +66,7 @@ function applyFurther(u,z,keys){
  const map=new Map(keys.map((k,i)=>[k,i]))
  for(const [i,v] of Object.entries(z))u[i]=[map.get(v.先)??-1,v.結果,v.附則,v.方式]
 }
-function patched(d,z){return z?{...d,...z,規則:z.方式,比較のみ:[],追加確認:'確認したのは'+z.照合版+'の番号表です。適用時点や文意は未確定です。'}:d}
+function patched(d,z){return z?{...d,...z,規則:z.方式,比較のみ:[],追加確認:'確認したのは'+z.照合版+'の番号表です。適用時点や文意は未確定です。'+(z.掲載照合?' 掲載先の追跡（追加計上なし） '+z.掲載照合.理由:'')}:d}
 let Z,U={},inSweep=false
 function viewRow(i,detail=false){
  const original=I.rows[i-1],v=U[i]
@@ -210,12 +210,12 @@ async function route(){
  if(ticket!==serial)return
  const detail=patched(extra[i],Z[i])
  const court=!w&&F.cases[b+'/'+t]
- panel.innerHTML=back+'<h1>事件ファイル　'+key+'<br><span class=num>'+state+'</span></h1><p>基準日・機械照合日 2026-12-14 ／ '+(detail?'再照合台帳':r?'調査台帳 v1':'個別史料未調査')+'</p><h2>'+nm(x,s)+' → '+(w?'附則 ':'')+(v===8?esc(Z[i].先名称)+' '+numLabel(t):nm(y,t))+'</h2><blockquote>'+esc(detail?.前後||row[4])+'</blockquote><p>機械抽出　'+esc(detail?'初版 '+row[7]:row[7])+' ／ '+esc(row[8])+'</p><p>'+esc(r?.finding||'個別の解釈は未調査。')+'</p><p>'+esc(r?.proof||(v===8?'Lean 4 制定時の番号表のみ・現行未確定':v===0||detail&&[2,3].includes(v)?'Lean 4 native_decide 番号表のみ':'Lean 判定対象外'))+'。抽出、法令や版の推定、解釈は証明外です。不一致は法的誤りを意味しません。</p>'+sweepInfo(detail,notes[i])+railway(i)+renderFollow(i)+events(i,r)+reports(i,a,s,b,t,title(x),v===8?Z[i].先名称:title(y),Z[i]?'data/recheck.bin':detail?'data/sweep'+Math.floor(i/10000)+'.bin':r?.file,w?'附則':'本則')+left+right+(courtLinks(court)||'<p>個別の裁判例は未調査です。</p>')+'<p>原案執筆者・個別の立法理由　'+(a==='131AC0000000011'&&['90','93','95'].includes(s)?'確認した資料からは特定できません。':'未調査')+'</p>'+back
+ panel.innerHTML=back+'<h1>事件ファイル　'+key+'<br><span class=num>'+state+'</span></h1><p>基準日・機械照合日 2026-12-14 ／ '+(detail?'再照合台帳':r?'調査台帳 v1':'個別史料未調査')+'</p><h2>'+nm(x,s)+' → '+(w?'附則 ':'')+(v===8?esc(Z[i].先名称)+' '+numLabel(t):nm(y,t))+'</h2><blockquote>'+esc(detail?.前後||row[4])+'</blockquote><p>機械抽出　'+esc(detail?'初版 '+row[7]:row[7])+' ／ '+esc(row[8])+'</p><p>'+esc(r?.finding||'個別の解釈は未調査。')+'</p><p>'+esc(r?.proof||(v===8?'Lean 4 制定時の番号表のみ・現行未確定':v===0||detail&&[2,3].includes(v)?'Lean 4 native_decide 番号表のみ':'Lean 判定対象外'))+'。抽出、法令や版の推定、解釈は証明外です。不一致は法的誤りを意味しません。</p>'+sweepInfo(detail,notes[i])+railway(i)+renderFollow(i)+events(i,r)+reports(i,a,s,b,t,title(x),v===8?Z[i].先名称:title(y),Z[i]?'data/third.bin':detail?'data/sweep'+Math.floor(i/10000)+'.bin':r?.file,w?'附則':'本則')+left+right+(courtLinks(court)||'<p>個別の裁判例は未調査です。</p>')+'<p>原案執筆者・個別の立法理由　'+(a==='131AC0000000011'&&['90','93','95'].includes(s)?'確認した資料からは特定できません。':'未調査')+'</p>'+back
  panel.focus();scrollTo(0,0)
 }
 function fail(){$('status').textContent='読込失敗。通信を確認し再読み込みしてください。'}
 window.addEventListener('unhandledrejection',fail)
-Promise.all(['catalog','register','findings','sweepindex','recheck'].map(getPack)).then(data=>{
+Promise.all(['catalog','register','findings','sweepindex','thirdweb'].map(getPack)).then(data=>{
  [C,I,F,U,Z]=data;K=I.keys;applyFurther(U,Z,K);S=Object.keys(I.states)
  S.forEach(k=>$('state').add(new Option(k,k)));$('state').value='不存在候補'
  $('counts').textContent=S.map(k=>k+' '+fn(I.states[k])).join(' ／ ')
@@ -233,3 +233,4 @@ Promise.all(['catalog','register','findings','sweepindex','recheck'].map(getPack
 }).catch(fail)
 
 </script></html>
+

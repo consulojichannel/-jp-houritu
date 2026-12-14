@@ -83,12 +83,12 @@ def detail(id):
   key='sweep'+str(i//10000)
   data=get(key)[j]
   if data['ID']!=id:raise ValueError('再照合IDの不一致')
-  later=get('recheck').get(j)
+  later=get('third').get(j)
   if later:
    data={**data,**later,'規則':later['方式'],'比較のみ':[],'追加確認':'制定時は現在の法令IDと分離。適用時期、文意、項号は未証明。'}
-   key='recheck'
+   key='third'
   target=data['先']
-  return dict(ID=id,初版='未解決',状態=data['結果'],参照元=entry(a,s),参照先=entry(target,t,data['附則']) if target else (dict(時点='制定時のみ',番号=later['先番号'],名称=later['先名称'],出典=later['先出典']) if later and later['結果']=='制定時のみ' else '未確定'),再照合=data,公文書=get('sweepnotes').get(j,'個別精査未確認'),証明='制定時番号表のみ・現行未確定' if data['結果']=='制定時のみ' else '番号表のみ' if data['結果'] in ('存在','削除','不存在候補') else '判定外',記録=fixed('data/'+key+'.bin'),手順=fixed('research/sweep/RECHECK.md'))
+  return dict(ID=id,初版='未解決',状態=data['結果'],参照元=entry(a,s),参照先=entry(target,t,data['附則']) if target else (dict(時点='制定時のみ',番号=later['先番号'],名称=later['先名称'],出典=later['先出典']) if later and later['結果']=='制定時のみ' else '未確定'),再照合=data,公文書=get('sweepnotes').get(j,'個別精査未確認'),証明='制定時番号表のみ・現行未確定' if data['結果']=='制定時のみ' else '番号表のみ' if data['結果'] in ('存在','削除','不存在候補') else '判定外',記録=fixed('data/'+key+'.bin'),手順=fixed('research/sweep/THIRD.md'))
  return dict(ID=id,追跡調査=extra,状態=row[5],抽出=row[4],規則=row[7],根拠=row[8],参照元=entry(a,s),参照先=entry(b,t,w) if b else '未特定',調査=note.get('finding','個別史料未調査'),証明=note.get('proof','Lean 4 番号表のみ' if row[5]=='存在' else '判定対象外'),元履歴=note.get('before',[])[-2:],先履歴=note.get('after',[])[-2:],提出資料=[f['sources'].get(k,'未確認') for k in (a,b)],判例=f['cases'].get(str(b)+'/'+t,'未調査') if not w else '未調査',記録=fixed(note.get('file','data/e'+g+'.bin')))
 scopes=['再照合','法令','条文','参照','候補','調査','履歴','判例']
 def search(scope='法令',query='',law='',article='',target='',target_article='',state='',offset=0,limit=10):
@@ -124,7 +124,7 @@ def search(scope='法令',query='',law='',article='',target='',target_article=''
    r=get('register');keys=r['keys'];states=list(r['states'])
    notes=get('findings')['notes'] if scope=='調査' else {}
    sweep=get('sweepindex') if scope=='再照合' else None
-   later=get('recheck') if sweep is not None else {}
+   later=get('third') if sweep is not None else {}
    for i,(x,s,y,t,v,w) in enumerate(r['rows'],1):
     st=states[v];a=keys[x];b=keys[y] if y>=0 else ''
     if sweep is not None:
@@ -139,7 +139,7 @@ def search(scope='法令',query='',law='',article='',target='',target_article=''
     f=notes.get(str(i))
     if sweep is not None:
      if query and query not in ident(i)+a+b+c[a]['title']+c.get(b,{}).get('title','')+method+st+historical:continue
-     yield dict(ID=ident(i),元=c[a]['title'],元ID=a,元条=s,先=historical or c.get(b,{}).get('title','未確定'),先ID=b,先条=t,状態=st,区分='附則' if w else '本則',規則=method,記録=fixed('data/recheck.bin' if z else 'data/sweep'+str(i//10000)+'.bin'))
+     yield dict(ID=ident(i),元=c[a]['title'],元ID=a,元条=s,先=historical or c.get(b,{}).get('title','未確定'),先ID=b,先条=t,状態=st,区分='附則' if w else '本則',規則=method,記録=fixed('data/third.bin' if z else 'data/sweep'+str(i//10000)+'.bin'))
      continue
     if scope=='調査' and not f:continue
     dest=c.get(b,{}).get('title','未特定')

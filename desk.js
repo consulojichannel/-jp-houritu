@@ -1,6 +1,6 @@
-'use strict'
+﻿'use strict'
 const $=id=>document.getElementById(id),esc=x=>String(x??'').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;').replaceAll("'","&#39;")
-const zip='https://github.com/consulojichannel/-jp-houritu/releases/download/vault-20261214-r4/laws-',hub='https://github.com/consulojichannel/-jp-houritu/'
+const zip='https://github.com/consulojichannel/-jp-houritu/releases/download/vault-20261214-r5/laws-',hub='https://github.com/consulojichannel/-jp-houritu/'
 const ext=(u,n)=>'<a href="'+esc(u)+'" target="_blank" rel="noopener noreferrer">'+esc(n)+' ↗</a>'
 const id=i=>'JP261214-'+String(i).padStart(6,'0'),num=n=>(n.startsWith('S')?'附則 ':'')+'第'+n.replace(/^S/,'').replaceAll('_','の')+'条'
 const cache=new Map()
@@ -19,8 +19,8 @@ function applyFurther(u,z,keys){
  const map=new Map(keys.map((k,i)=>[k,i]))
  for(const [i,v] of Object.entries(z))u[i]=[map.get(v.先)??-1,v.結果,v.附則,v.方式]
 }
-function patched(d,z){return z?{...d,...z,規則:z.方式,比較のみ:[],追加確認:'確認したのは'+z.照合版+'の番号表です。適用時点や文意は未確定です。'}:d}
-let Z,C,I,F,U,N,K,S,active,tag='',tabs=[],saved=[],compare=false,serial=0
+function patched(d,z){return z?{...d,...z,規則:z.方式,比較のみ:[],追加確認:'確認したのは'+z.照合版+'の番号表です。適用時点や文意は未確定です。'+(z.掲載照合?' 掲載先の追跡（追加計上なし） '+z.掲載照合.理由:'')}:d}
+let Z,C,I,F,U,N,K,S,active,prior,tag='',tabs=[],saved=[],compare=false,serial=0
 const title=k=>C[k]?.title||'未特定',short=(s,n=20)=>s.length>n?s.slice(0,n)+'…':s
 function row(i){let [x,s,y,t,v,w]=I.rows[i-1],st=S[v];if(U[i])[y,st,w]=U[i];return [K[x],s,K[y],(w?'S':'')+t,st]}
 function key(k,n){return k+(n?'/'+n:'')}
@@ -39,12 +39,14 @@ function bookmarks(){
  $('star').textContent=saved.includes(active)?'★ 保存済':'☆ 保存'
 }
 function tree(){
+ if(!C)return
  let q=$('q').value.trim().normalize('NFKC'),m=q.match(/^(.+?)\s*第?([0-9]+(?:[の_-]\d+)*)条?$/)
- if(C[q.toUpperCase()]||/^JP261214-|^\d+$/.test(q))m=null
+ if(C[q.toUpperCase()]||/^JP261214-|^\d+$/i.test(q))m=null
+ $('tree').classList.toggle('filtering',!!q||!!tag)
  const t=(m?m[1]:q).trim(),n=m?.[2]?.replace(/の|-/g,'_')
  const all=K.filter(k=>(!tag||C[k].kind===tag)&&(title(k).normalize('NFKC').includes(t)||k.includes(t.toUpperCase()))).sort((a,b)=>Number(title(b)===t)-Number(title(a)===t))
  let i=+q.replace(/^JP261214-/i,'')
- $('lawcount').textContent='法令ツリー　'+all.length.toLocaleString()+'件'
+ $('lawcount').textContent='法令ツリー　'+all.length.toLocaleString()+'件'+(all.length>60?' ／ 先頭60件':'')
  $('laws').innerHTML=(Number.isInteger(i)&&i>0&&I.rows[i-1]?link(id(i),id(i)+' を開く'):'')+all.slice(0,60).map(k=>'<details data-k="'+k+'"><summary>'+esc(title(k))+'</summary><div></div></details>'+(n?link(key(k,n),'↳ '+num(n)+' を照合'):'')).join('')+(all.length>60?'<small>先頭60件。入力で絞り込み</small>':'')
  if(!$('laws').innerHTML)$('laws').textContent='該当なし。法令名・IDを確認してください。'
 }
@@ -56,7 +58,7 @@ $('laws').addEventListener('toggle',async e=>{
 },true)
 $('tags').onclick=e=>{if(e.target.dataset.tag==null)return;tag=e.target.dataset.tag;for(let a of $('tags').children)a.setAttribute('aria-pressed',a===e.target);tree()}
 $('q').oninput=tree
-$('q').onkeydown=e=>{if(e.key==='Enter'){$('laws').querySelector('a,summary')?.click()}}
+$('q').onkeydown=e=>{if(e.key==='Enter'&&!e.isComposing){($('laws').querySelector(':scope>a')||$('laws').querySelector('summary'))?.click()}}
 function edges(k,n){
  const x=K.indexOf(k),back=[],out=[]
  for(let j=0;j<I.rows.length;j++){
@@ -69,18 +71,20 @@ function edges(k,n){
 function kind(v){return v.startsWith('JP')?1:v.startsWith('case-')?3:v.includes('/')?0:2}
 const glyph=['●','◆','■','▲'],colors=['#80d8c8','#ceb6ff','#ffc585','#ffa68c']
 function graph(v,refs){
+ const rec=kind(v)===1?row(+v.slice(-6)):null,flag=k=>rec&&rec[2]&&k===key(rec[2],rec[3])&&rec[4]!=='存在'?'参照番号・'+rec[4]+' ／ ':''
  const nodes=[v,...Array.from(new Set(refs.filter(k=>k&&k!==v))).slice(0,6)],pts=nodes.map((_,j)=>j?[150+98*Math.cos((j-1)*Math.PI*2/(nodes.length-1)-1.57),133+91*Math.sin((j-1)*Math.PI*2/(nodes.length-1)-1.57)]:[150,133])
  $('graph').innerHTML='<svg viewBox="0 0 300 270" aria-label="選択周辺のノート">'+pts.slice(1).map(([x,y])=>'<path class="edge" d="M150 133L'+x+' '+y+'" fill="none" stroke="#847895" stroke-width="1.3"/>').join('')+nodes.map((k,j)=>{
   let [x,y]=pts[j],c=kind(k),l=c===1?k.slice(-6):c===0?num(k.split('/')[1]):label(k)
-  return '<g tabindex="0" role="button" aria-label="'+esc(label(k))+'" data-v="'+esc(k)+'" transform="translate('+x+' '+y+')"><circle r="24" fill="transparent"/><circle r="'+(j?13:18)+'" stroke="'+colors[c]+'" fill="#252432"/><text y="5" text-anchor="middle" style="fill:'+colors[c]+'">'+glyph[c]+'</text><text text-anchor="middle" y="32">'+esc(short(l,6))+'</text></g>'
+  if(flag(k))l='！'+l
+  return '<g tabindex="0" role="button" aria-label="'+esc(flag(k)+label(k))+'" data-v="'+esc(k)+'" transform="translate('+x+' '+y+')"><circle r="24" fill="transparent"/><circle r="'+(j?13:18)+'" stroke="'+colors[c]+'" fill="#252432"/><text y="5" text-anchor="middle" style="fill:'+colors[c]+'">'+glyph[c]+'</text><text text-anchor="middle" y="32">'+esc(short(l,6))+'</text></g>'
  }).join('')+'</svg>'
  function preview(k){
- let snippet=label(k)
+ let snippet=flag(k)+label(k)
  if(kind(k)===1){let [a,s,b,t,st]=row(+k.slice(-6));snippet=title(a)+' '+num(s)+' → '+title(b)+' '+num(t)+' ／ '+st}
  if(kind(k)===3)snippet=F.cases[k.slice(5)].判断
  $('preview').innerHTML='<p>'+esc(snippet)+'</p>'+link(k,k===active?'選択中':'このノートを開く →')
  }
- preview(nodes[1]||v)
+ preview(nodes.find(flag)||nodes[1]||v)
  for(let g of $('graph').querySelectorAll('g')){
   g.onmouseenter=g.onfocus=()=>preview(g.dataset.v)
   g.onclick=e=>{if(e.pointerType==='touch'||matchMedia('(hover:none)').matches)preview(g.dataset.v);else location.hash=g.dataset.v}
@@ -88,7 +92,7 @@ function graph(v,refs){
  }
 }
 async function note(v){
- if(v==='vault')return {text:'<div class=tag>DOWNLOAD　／　2026.12.14</div><h1>手元の保管庫で読む</h1><p>ZIPを展開し、Obsidian の「フォルダを保管庫として開く」で「法譜」を選び、入口.md を開きます。プラグインは不要です。</p><h2>全件版</h2>'+ext(zip+'full.zip','全件版 ZIP')+'<p>9,003法令・262,078条見出し・887,430参照と再照合、判例2件。30,425ファイルのため初回索引作成に時間がかかります。</p><h2>軽量版</h2>'+ext(zip+'lite.zip','軽量版 ZIP')+'<p>法令・出典索引と判例のみ。条文や調査記録はサイトまたは全件版で確認してください。</p>'+ext(hub+'blob/main/VAULT.md','検査記録・利用方法'),refs:[id(674),id(535)],back:[]}
+ if(v==='vault')return {text:'<div class=tag>DOWNLOAD　／　2026.12.14</div><h1>手元の保管庫で読む</h1><p>ZIPを展開し、Obsidian の「フォルダを保管庫として開く」で「法譜」を選び、入口.md を開きます。プラグインは不要です。</p><h2>全件版</h2>'+ext(zip+'full.zip','全件版 ZIP（105.5 MB）')+'<p>9,003法令・262,078条見出し・887,430参照と再照合、判例2件。30,425ファイルのため初回索引作成に時間がかかります。</p><h2>軽量版</h2>'+ext(zip+'lite.zip','軽量版 ZIP（7.8 MB）')+'<p>法令・出典索引と判例のみ。条文や調査記録はサイトまたは全件版で確認してください。</p>'+ext(hub+'blob/main/VAULT.md','検査記録・利用方法'),refs:[id(674),id(535)],back:[]}
  const record=kind(v)===1,judgment=kind(v)===3,i=record?+v.slice(-6):0
  const [k,s,b,t,st]=record?row(i):v.replace(/^case-/,'').split('/')
  const law=C[k],g=law.g,art=key(k,s),decision=F.cases[art],target=b?key(b,t):'',refs=[],[back,out]=edges(k,s)
@@ -98,10 +102,11 @@ async function note(v){
  if(record){
   const r=(await load('e'+g))[k].find(x=>x[0]===i),d=U[i]?patched((await load('sweep'+Math.floor(i/10000)))[i],Z[i]):null
   refs.push(art,target,k,b)
-  text+='<span class=chip>'+st+'</span> '+(d?'初版未解決・再照合':'初版の機械判定')+'<h2>参照元 → 参照先</h2>'+link(art)+' → '+(b?link(target):'法令未確定 '+num(t))
+  
+  text+='<span class=chip>'+st+'</span> '+(d?'初版未解決・再照合':'初版の機械判定')+(st==='不存在候補'?'<p class=warning>収録版の番号表に一致なし。旧法の参照などがあり、法的な誤りとは限りません。</p>':'')+'<h2>参照元 → 参照先</h2>'+link(art)+' → '+(b?link(target):'法令未確定 '+num(t))
   text+='<div class=doc>'+esc(d?.前後||r[4])+'</div><h2>照合の根拠</h2><p>'+esc(d?d.規則+' ／ '+d.根拠:r[7]+' ／ '+(r[8]||F.notes[i]?.finding||''))+'</p>'
   if(d)text+='<p>'+esc(d.追加確認)+'</p>'
-  if(Z[i])text+=ext(Z[i].先出典,Z[i].照合版+' '+(Z[i].先名称||Z[i].先題名||Z[i].先法令名)+' '+(Z[i].先番号||''))
+  if(Z[i]?.先出典)text+=ext(Z[i].先出典,Z[i].照合版+' '+(Z[i].先名称||Z[i].先題名||Z[i].先法令名||'照合資料')+' '+(Z[i].先番号||''))
   if(N[i])text+='<p>'+esc(N[i][0])+'</p>'+ext(N[i][1],'個別資料')
   text+='<p class=meta>番号の一致は、引用先の解釈や法的な正否を確定しません。</p><a href="research.html#'+v+'">根拠・年表・誤りの報告 →</a>'
  }else if(judgment){
@@ -113,7 +118,7 @@ async function note(v){
   const entries=Object.keys(body[k]).sort((a,b)=>a.localeCompare(b,'ja',{numeric:true}));refs.push(...entries.slice(0,2).map(n=>key(k,n)));text+='<p>'+entries.length+'見出し ／ '+esc(law.kind)+'</p><details><summary>条文一覧</summary>'+entries.map(n=>link(key(k,n),num(n))).join('')+'</details>'
  }
  if(decision&&!judgment){refs.unshift('case-'+art);text+='<h2>関連判例</h2>'+link('case-'+art,decision.事件)}
- text+='<h2>出典</h2><small>'+esc(law.rev)+'</small><br>'+ext(u,'e-Gov 原文')+'<div class=timeline></div>'
+ text+='<h2>出典</h2><small>参照元の収録版　'+esc(law.rev)+'</small><br>'+ext(u,'e-Gov 原文')+'<div class=timeline></div>'
  if(out.length)text+='<h2>この条文・法令からの参照　'+out.length+'件</h2>'+out.slice(0,12).map(k=>link(k)).join('')+'<p class=meta>先頭12件まで。全件は調査室で検索できます。</p>'
  return {text,refs:refs.concat(back.slice(0,3),out.slice(0,3)),back,history:hist[k],u}
 }
@@ -126,32 +131,36 @@ function timeline(el,h){
  bar.oninput()
 }
 async function openNote(){
- const ticket=++serial
+ const ticket=++serial,old=active
  active=location.hash.slice(1)||id(674)
- if(!valid(active)){active=id(674);$('notice').textContent='IDを確認してください。民法施行法93条を表示します。'}else $('notice').textContent='ノートを読込中…'
+ const invalid=!valid(active)
+ if(invalid){active=id(674);$('notice').textContent='IDを確認してください。民法施行法93条を表示します。'}else $('notice').textContent='ノートを読込中…'
  if(!tabs.includes(active))tabs.push(active)
  if(tabs.length>12)tabs.shift()
  pane('writer');bookmarks()
  $('tabs').innerHTML=tabs.map(k=>'<a '+(k===active?'class="active" aria-current="page"':'')+' href="#'+k+'">'+esc(label(k))+'</a>').join('')
+ $('tablist').innerHTML=tabs.map((k,i)=>'<option '+(k===active?'selected':'')+' value="'+k+'">'+(i+1)+' / '+tabs.length+'　'+esc(label(k))+'</option>').join('')
+ $('tablist').onchange=()=>location.hash=$('tablist').value
  $('tabs').querySelector('.active').scrollIntoView({block:'nearest',inline:'nearest'})
- const prev=tabs.filter(k=>k!==active).at(-1)
- $('compare').textContent=compare?'単独で読む':'並べて読む'
+ if(old&&old!==active&&tabs.includes(old))prior=old
+ const prev=prior!==active&&tabs.includes(prior)?prior:tabs.filter(k=>k!==active).at(-1)
+ $('compare').textContent=compare?'単独で読む':matchMedia('(max-width:960px)').matches?'縦に比較':'並べて読む'
  $('pages').setAttribute('aria-busy','true')
  const items=await Promise.all((compare&&prev?[active,prev]:[active]).map(note))
  if(ticket!==serial)return
- $('pages').removeAttribute('aria-busy');$('notice').textContent=''
+ $('pages').removeAttribute('aria-busy');if(!invalid)$('notice').textContent=''
  $('pages').className=items.length>1?'twin':''
  $('pages').innerHTML=items.map(a=>'<article>'+a.text+'</article>').join('')
  $('pages').querySelectorAll('article').forEach((el,i)=>{if(el.querySelector('.timeline'))timeline(el.querySelector('.timeline'),items[i].history)})
  $('writer').scrollTop=0;$('links').scrollTop=0
  const a=items[0]
  graph(active,a.refs);$('related').innerHTML='<h3>関連資料</h3>'+[...new Set(a.refs.filter(k=>k&&k!==active))].slice(0,7).map(k=>link(k)).join('')
- $('inlabel').textContent='参照元へのリンク　'+a.back.length+'件'
+ $('inlabel').textContent='参照元へのリンク　'+a.back.length+'件（収録範囲）'
  $('backs').innerHTML=a.back.slice(0,24).map(k=>link(k)).join('')+(a.back.length>24?'<a href="research.html">先頭24件を表示・調査室へ</a>':'')
 }
 function fail(){$('notice').textContent='読込に失敗しました。接続とIDを確認し再読み込みしてください。'}
 window.addEventListener('unhandledrejection',fail)
-Promise.all(['catalog','register','findings','sweepindex','sweepnotes','recheck'].map(load)).then(([c,i,f,u,n,z])=>{
+Promise.all(['catalog','register','findings','sweepindex','sweepnotes','thirdweb'].map(load)).then(([c,i,f,u,n,z])=>{
  C=c.laws;I=i;F=f;U=u;N=n;K=i.keys;Z=z;applyFurther(U,Z,K);S=Object.keys(i.states);tabs=[id(674),id(535)]
  try{saved=JSON.parse(localStorage.getItem('law-notes1')||'[]').filter(valid)}catch{}
  $('special').innerHTML=[id(674),id(535),id(64617),...Object.keys(F.cases).map(k=>'case-'+k)].map(k=>link(k)).join('')
@@ -163,3 +172,5 @@ Promise.all(['catalog','register','findings','sweepindex','sweepnotes','recheck'
  document.addEventListener('click',e=>{if(e.target.closest('a')?.getAttribute('href')==='#'+active)pane('writer')})
  return openNote()
 }).catch(fail)
+
+

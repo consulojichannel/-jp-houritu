@@ -2,7 +2,9 @@
 
 条文をつなぎ、法の歴史を読み解く。
 
-[追加調査の版別内訳](https://github.com/consulojichannel/-jp-houritu/blob/main/research/sweep/RECHECK.md) ／ 「制定時のみ」は当時の見出しだけを確認した記録です。現行の先は未確定です。
+[3者の画面レビュー](UX-REVIEW.md) ／ [動きと配信](MOTION.md)
+
+[追加調査の版別内訳](https://github.com/consulojichannel/-jp-houritu/blob/main/research/sweep/THIRD.md) ／ 「制定時のみ」は当時の見出しだけを確認した記録です。現行の先は未確定です。
 
 [調査ワークスペース](https://consulojichannel.github.io/-jp-houritu/desk.html) ／ [未解決293,419行の全件照合](https://github.com/consulojichannel/-jp-houritu/tree/main/research/sweep) ／ [Vaultの使い方とZIP](https://github.com/consulojichannel/-jp-houritu/blob/main/VAULT.md)
 
@@ -22,6 +24,6 @@ MCPでは scope に「再照合」を指定。例は state「未確定」、quer
 
 ## 法譜の保管庫
 
-[全件版 ZIP](https://github.com/consulojichannel/-jp-houritu/releases/download/vault-20261214-r4/laws-full.zip) ／ [軽量版 ZIP](https://github.com/consulojichannel/-jp-houritu/releases/download/vault-20261214-r4/laws-lite.zip) ／ [導入と検査結果](VAULT.md)
+[全件版 ZIP](https://github.com/consulojichannel/-jp-houritu/releases/download/vault-20261214-r5/laws-full.zip) ／ [軽量版 ZIP](https://github.com/consulojichannel/-jp-houritu/releases/download/vault-20261214-r5/laws-lite.zip) ／ [導入と検査結果](VAULT.md)
 
 [Three.js 0.160.1](https://www.npmjs.com/package/three/v/0.160.1) の座標変換とSVGで参照を描画。[MIT](THREE-LICENSE.md)。[IBM Plex Sans ラテン文字版](https://www.npmjs.com/package/@fontsource-variable/ibm-plex-sans/v/5.2.7) は [SIL OFL 1.1](PLEX-LICENSE.md)。両方をサイト内配信し、外部CDNへの接続は不要です。

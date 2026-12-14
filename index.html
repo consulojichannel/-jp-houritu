@@ -139,14 +139,14 @@ header{padding:12px max(4%,calc((100% - 1100px)/2));gap:10px}
 #levels,.gate{display:flex;gap:8px;margin:8px auto}#levels button,.gate a{flex:1;font-size:16px;min-height:48px;padding:8px 4px;color:#a9dfdb;text-align:center;border:1px solid #3e6971;border-radius:10px}#levels button[aria-pressed=true]{background:#80e9d7;color:#0a2330;font-weight:bold}.gate a:first-child{flex:4;background:#173548}.gate{margin-bottom:20px}#levelNote{color:#bdd8df}#play details{overflow-wrap:anywhere}#play a{display:inline-block;padding:11px 6px;overflow-wrap:anywhere}#play #sources,#play #feedback{display:block}#play #sources p,#feedback p{font-size:15px;line-height:1.8}#play progress{width:85px;accent-color:#8ae1d0}#play .startline{flex-wrap:wrap}#play .answers button{white-space:normal;overflow-wrap:anywhere;min-width:0;padding:8px}#play #from{min-width:0;overflow-wrap:anywhere}#play .stamp{flex-shrink:0}#play .desk{scroll-margin-top:80px}#play summary{min-height:46px;cursor:pointer}#play [hidden]{display:none!important}@media(max-width:500px){#levels button,.gate a,#play .answers button{font-size:15px}#play progress{width:48px}.gate{margin-bottom:8px}#levels{gap:4px}#play .startline{font-size:13px}#play .score{font-size:12px}}
 #cover{max-width:1100px;margin:auto;padding:20px 4vw 40px;line-height:1.75}#cover .intro{padding:clamp(20px,3vw,38px) 0 28px;background:radial-gradient(ellipse at 90% 20%,#18425788,transparent 60%)}#cover .eyeline{color:#8edacc;font:13px monospace;letter-spacing:.08em}#cover h1{font-size:clamp(24px,6.3vw,67px);margin:14px 0;line-height:1.25;letter-spacing:-.035em}#cover h1 span{color:#ffbd7e}#cover p{font-size:clamp(15px,1.45vw,19px);color:#c4d9e0;margin:12px 0 19px}#cover .path,.files,#cover .modes{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(250px,100%),1fr));gap:12px}#cover a{display:block;color:#e6f6f4;text-decoration:none;border-radius:12px;background:#102c3d;border:1px solid #385665;padding:13px 16px;transition:background .15s}#cover a:hover,#cover a:focus-visible{background:#194153;outline:2px solid #f6be88}#cover .path{max-width:610px}#cover .path a{font-size:18px;font-weight:bold;text-align:center}#cover #challengeGo{background:#87efd9;color:#072835}#cover #challengeGo small{font-size:14px;color:#114b49}#cover .files{margin:9px 0 22px}#cover .files a{padding:20px;font-size:14px;background:linear-gradient(120deg,#173747,#102734)}#cover .files h2{margin:10px 0;font-size:20px}#cover .files small{color:#a8ccda;font-size:13px}.rail{display:flex;align-items:center;color:#ff986e;margin:12px 0;width:95%}.rail i,.rail b{display:grid;place-items:center;height:22px;width:22px;border-radius:50%;background:#102637;border:3px solid currentColor;line-height:15px;font-style:normal;font-size:16px}.rail em{flex:1;border-top:4px dashed currentColor}.rail.green{color:#75ead3}.rail.green em{border-top-style:solid}.rail.amber{color:#f3c572}#cover .modes{position:static;padding:0;background:none;border:none;grid-template-columns:repeat(auto-fit,minmax(min(180px,100%),1fr))}#cover .legal{font-size:14px}#cover[hidden]{display:none!important}@media(max-width:550px){#cover{padding:10px 16px 30px}#cover .intro{padding:14px 0 22px}#cover .path{gap:8px}#cover .path a{padding:10px}#cover .modes{grid-template-columns:1fr 1fr;gap:8px}#cover .modes a{font-size:14px;padding:11px 6px;text-align:center}}
 </style><link rel="stylesheet" href="folio.css">
-<header><svg width="40" height="40" viewBox="0 0 40 40"><g stroke="#72e9d2" fill="none"><ellipse cx="20" cy="20" rx="18" ry="9" transform="rotate(-38 20 20)"/><ellipse cx="20" cy="20" rx="18" ry="9" transform="rotate(38 20 20)"/></g><circle cx="20" cy="20" r="4" fill="#72e9d2"/><circle cx="34" cy="10" r="3" fill="#ffac91"/></svg><h1>法譜 — HŌFU</h1><button id=mode class="push hero">参照グラフ ↗</button></header>
+<header><svg width="40" height="40" viewBox="0 0 40 40"><g stroke="#72e9d2" fill="none"><ellipse cx="20" cy="20" rx="18" ry="9" transform="rotate(-38 20 20)"/><ellipse cx="20" cy="20" rx="18" ry="9" transform="rotate(38 20 20)"/></g><circle cx="20" cy="20" r="4" fill="#72e9d2"/><circle cx="34" cy="10" r="3" fill="#ffac91"/></svg><h1>法譜 — HŌFU</h1><button id=mode class="push hero">参照グラフ →</button></header>
 
 <main id="cover">
 <div class="intro">
 <div class="eyeline">条文をつなぎ、法の歴史を読み解く。</div>
 <h1>法律の<span>バグ</span>を探せ！</h1>
-<p>民法施行法93条の「第千五十七条」。<br>いまの民法は、第1050条で終わる。<br>消えた番号を、明治の原本まで追いかけよう。</p>
-<div class="path"><a href="desk.html" id="openDesk">自由探索へ　↗</a><a id="challengeGo" href="#play">挑戦する <small>全30問 →</small></a><a id="filesGo" href="research.html#files">事件簿を読む →</a><a id="deskGo" href="research.html">条文調査室 →</a></div>
+<p>民法施行法93条の「第千五十七条」。<br>いまの民法は、第1050条で終わる。<br>消えた番号を、明治の原本まで追いかけよう。<br>番号のずれは手がかり。誤りとは限りません。</p>
+<div class="path"><a href="desk.html" id="openDesk">自由探索へ　→</a><a id="challengeGo" href="#play">挑戦する <small>全30問 →</small></a><a id="filesGo" href="research.html#files">事件簿を読む →</a><a id="deskGo" href="research.html">条文調査室 →</a></div>
 </div>
 <figure id="net" aria-label="民法施行法から民法への条文参照網"><div id="heroSky"></div><figcaption><a href="desk.html#JP261214-000674">民法施行法第93条　→　民法第1057条</a><button id="pauseNet" hidden>一時停止</button></figcaption></figure><div class="shelf"><div class="kicker">CASE FILES　／　注目の事件</div>
 <div class="files">
@@ -154,8 +154,8 @@ header{padding:12px max(4%,calc((100% - 1100px)/2));gap:10px}
 <a href="research.html#JP261214-001770"><small>02　　刑罰の新旧対照</small><h2>禁錮を探す時点</h2><div class="rail"><i></i><em></em><b>02</b></div>刑法施行法1条 → 刑法13条</a>
 <a href="research.html#JP261214-000460"><small>03　　家族と裁判例</small><h2>同じ番号、変わる相続分</h2><div class="rail"><i></i><em></em><b>03</b></div>民法898条 → 民法900条</a>
 </div></div>
-<nav class="modes"><a href="research.html?sweep=1">全件再照合</a><a href="desk.html#vault">Vault を入手</a><a id="library" href="research.html">条文調査室</a><a href="research.html#map">つながりを探る</a><a href="research.html#history">歴史をたどる</a><a href="research.html#cases">判例を調べる</a><a href="research.html#analysis">分析する</a><a href="research.html#ai">AIで調べる</a><a href="#explore">参照グラフへ</a></nav>
-<p class="legal">判定の読み方　× 番号なし候補　／　− 削除表記　／　○ 番号あり<br>番号の不一致は調査の手がかりです。法律の誤りとは限りません。非公式の資料で、官報が正本です。</p>
+<nav class="modes"><a href="research.html?sweep=1">全件再照合</a><a href="desk.html#vault">Vault を入手</a><a id="library" href="research.html">条文調査室</a><a href="research.html#map">つながりを探る</a><a href="research.html#history">歴史をたどる</a><a href="research.html#cases">判例を調べる（2件）</a><a href="research.html#analysis">分析する</a><a href="research.html#ai">AIで調べる</a><a href="#explore">参照グラフへ</a></nav>
+<p class="legal">判定の読み方　× 不存在候補　／　− 削除表記　／　○ 番号あり<br>番号の不一致は調査の手がかりです。法律の誤りとは限りません。非公式の資料で、官報が正本です。</p>
 </main>
 <div id="play" hidden>
 <div class="shell">
@@ -168,7 +168,7 @@ header{padding:12px max(4%,calc((100% - 1100px)/2));gap:10px}
 <blockquote id="excerpt"></blockquote><p class="footnote">引用周辺の抜粋。色の付いた部分が手がかり。</p></div>
 <div class="desk" id="desk">
 <div class="kicker">法令照合 ・ 2026年12月14日基準</div>
-<h3 class="question" id="question"></h3>
+<h3 class="question" id="question"></h3><p class="quizNote">設問の版と範囲で判定します。番号がなくても、法律の誤りとは限りません。</p>
 <details id=brief></details><div class="tools" id="tools"><button id="clue" aria-expanded="false" aria-controls="hinttext">ヒントを見る</button><button id="skip">保留して解説へ</button></div>
 <p class="hinttext" id="hinttext" hidden></p>
 <div class="answers" id="answers"><button id="yes">ある</button><button id="no">ない</button></div>
@@ -1694,7 +1694,7 @@ document.querySelectorAll('#levels button').forEach((b,i)=>b.onclick=()=>{if(i!=
 
 function route(){
  let m=location.hash.match(/^#explore(?:-(?:([A-Z0-9]{15})-)?([0-9_]+))?$/)
- $('cover').hidden=!!m||location.hash==='#play';$('play').hidden=!!m||!$('cover').hidden;$('explore').hidden=!m;$('mode').textContent=m?'パズルに戻る':'参照グラフ ↗'
+ $('cover').hidden=!!m||location.hash==='#play';$('play').hidden=!!m||!$('cover').hidden;$('explore').hidden=!m;$('mode').textContent=m?'パズルに戻る':'参照グラフ →'
  if(m){
    if(!opened){opened=true;stats();api({op:'laws'}).then(a=>{laws=a;for(let k of new Set(a.map(r=>r.kind)))$('kind').add(new Option(k,k));search();$('results').value=A})}
    load(m[1]||A,m[2]||'93')

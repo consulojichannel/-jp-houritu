@@ -8,3 +8,11 @@ body,body *:not(svg){font-family:"IBM Plex Sans","Source Sans 3","Noto Sans JP",
 @media(max-width:960px) and (prefers-reduced-motion:no-preference){main[data-pane=links] #links,main[data-pane=tree] #tree,main[data-pane=writer] #writer{animation:enter .16s ease-out}}
 @font-face{font-family:"IBM Plex Sans";font-weight:100 700;font-style:normal;font-display:swap;src:url("plex.woff2") format("woff2");unicode-range:U+0000-00FF,U+0100-024F,U+2000-206F}
 #cover .files .rail b{display:grid;place-items:center;line-height:1.6}
+
+#tree.filtering :is(h3:not(#lawcount),#saved,#special){display:none}
+#q::placeholder{color:#babaca}#links .meta,#writer .meta,#tree small{font-size:14px;line-height:1.65;color:#cecede}
+#graph g:focus-visible circle{stroke:#fff;stroke-width:3px}
+@media(max-width:960px){#tree a,#tree summary,#tree button,#writer button,#links a,header a{min-height:44px;align-content:center}#q{font-size:16px}#writer button{font-size:14px}header a{font-size:14px}header small{display:none}#writer article{padding-bottom:64px}}
+
+#tablist{display:none}#writer .warning{font-size:16px;line-height:1.7;border-left:3px solid #f2ce74;padding-left:12px;color:#f2deb0}#pages .chip{color:#f7dda0;border-color:#b59864}
+@media(max-width:960px){#writer #tabs{display:none}#tablist{display:block;width:100%;height:46px;background:#262633;padding:0 8px;color:#f6f3ff;font-size:16px;border:1px solid #66627a}}
