@@ -1,0 +1,59 @@
+{
+ "平成二十六年法律第七十二号": {
+  "sha256": "f20f88c951cb4bcd84218db589dc75eb78d762d2b424d6068a98afa04d5384e7",
+  "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/18620140618072.htm",
+  "title": "電気事業法等の一部を改正する法律",
+  "heads": [
+   "1"
+  ],
+  "coordinates": [
+   "1/1"
+  ]
+ },
+ "昭和三十九年法律第百七十号": {
+  "sha256": "17c3d47dc4abb3fdda3fc94c37d9f1dc7ac07ad133fa2d8d39f0aa0f58888362",
+  "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/04619640711170.htm",
+  "title": "電気事業法",
+  "heads": [
+   "3",
+   "8"
+  ],
+  "coordinates": [
+   "3/1",
+   "8/1"
+  ]
+ },
+ "平成十二年法律第二十二号": {
+  "sha256": "d74d1abbb08dcb5584bb52c1f70c41de15f3e20b385d842724fc6f27499dd4b8",
+  "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/h147022.htm",
+  "title": "地方公務員等共済組合法等の一部を改正する法律",
+  "heads": [
+   "2"
+  ],
+  "coordinates": [
+   "2/1"
+  ]
+ },
+ "平成二十四年法律第六十三号": {
+  "sha256": "f3e13319be00baed555a15937f1a75e701e26ac058f9908d7e462fc9a7e282e8",
+  "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/18020120822063.htm",
+  "title": "被用者年金制度の一元化等を図るための厚生年金保険法等の一部を改正する法律",
+  "heads": [
+   "1"
+  ],
+  "coordinates": [
+   "1/1"
+  ]
+ },
+ "平成二十四年法律第九十六号": {
+  "sha256": "0adf61c89a0741cddd6e62c1dd6e9aa0a0893d7813c3f10faf2040d4147a3bb2",
+  "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/18120121126096.htm",
+  "title": "国家公務員の退職給付の給付水準の見直し等のための国家公務員退職手当法等の一部を改正する法律",
+  "heads": [
+   "5"
+  ],
+  "coordinates": [
+   "5/1"
+  ]
+ }
+}
