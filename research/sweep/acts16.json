@@ -1,0 +1,43 @@
+{
+ "平成十三年法律第百一号": {
+  "sha256": "d9b335eee9caec7ab5db70eec45e08076eb97f139a8d159413ba25c947e3b800",
+  "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/15120010704101.htm",
+  "title": "厚生年金保険制度及び農林漁業団体職員共済組合制度の統合を図るための農林漁業団体職員共済組合法等を廃止する等の法律",
+  "heads": [
+   "S16"
+  ],
+  "coordinates": [
+   "S16/1",
+   "S16/2"
+  ]
+ },
+ "平成二十五年法律第六十三号": {
+  "sha256": "4789ff3a5fd62ebaf7e48149f00961eec4315293347ed9f0a52434cfc31713fb",
+  "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/18320130626063.htm",
+  "title": "公的年金制度の健全性及び信頼性の確保のための厚生年金保険法等の一部を改正する法律",
+  "heads": [
+   "S5",
+   "2",
+   "1",
+   "S61",
+   "S19",
+   "S86",
+   "S8",
+   "S64",
+   "S63"
+  ],
+  "coordinates": [
+   "S5/1",
+   "2/1",
+   "1/1",
+   "S61/1",
+   "S19/9",
+   "S86/1",
+   "S8/1",
+   "S64/2",
+   "S63/1",
+   "S63/2",
+   "S64/1"
+  ]
+ }
+}
