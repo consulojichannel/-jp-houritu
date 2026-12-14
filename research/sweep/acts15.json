@@ -1,0 +1,827 @@
+{
+ "平成十三年法律第百一号": {
+  "sha256": "d9b335eee9caec7ab5db70eec45e08076eb97f139a8d159413ba25c947e3b800",
+  "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/15120010704101.htm",
+  "title": "厚生年金保険制度及び農林漁業団体職員共済組合制度の統合を図るための農林漁業団体職員共済組合法等を廃止する等の法律",
+  "heads": [
+   "S2",
+   "S16",
+   "S15"
+  ],
+  "coordinates": [
+   "S2/1/2",
+   "S2/1/4",
+   "S2/1/7",
+   "S16/1",
+   "S15/1",
+   "S2/1/1"
+  ]
+ },
+ "平成十九年法律第百二十七号": {
+  "sha256": "939d50b7893501eaf22afdac53df8518f941ade6efbfb7fdb98cedb79e1353ff",
+  "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/16820071205127.htm",
+  "title": "中国残留邦人等の円滑な帰国の促進及び永住帰国後の自立の支援に関する法律の一部を改正する法律",
+  "heads": [
+   "S4"
+  ],
+  "coordinates": [
+   "S4/2",
+   "S4/1"
+  ]
+ },
+ "平成十六年法律第百四号": {
+  "sha256": "3175d28ac8e3b3f41fb74bd7a27a7e5a13936175952f205ab1cba308ee51dcb1",
+  "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/15920040611104.htm",
+  "title": "国民年金法等の一部を改正する法律",
+  "heads": [
+   "S19"
+  ],
+  "coordinates": [
+   "S19/1"
+  ]
+ },
+ "平成十八年法律第五十五号": {
+  "sha256": "5bb267d85afd945e4d8a23fe9540ceb52ebcca5e84a87e62ea2432b026dcb033",
+  "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/16420060607055.htm",
+  "title": "意匠法等の一部を改正する法律",
+  "heads": [
+   "S8"
+  ],
+  "coordinates": [
+   "S8/5"
+  ]
+ },
+ "平成二十七年法律第四十八号": {
+  "sha256": "62e196c1bd2f441e273c26eb44971c7d660009a8f073cb9594497bde93065e22",
+  "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/18920150626048.htm",
+  "title": "独立行政法人に係る改革を推進するための国土交通省関係法律の整備に関する法律",
+  "heads": [
+   "S2"
+  ],
+  "coordinates": [
+   "S2/1"
+  ]
+ },
+ "平成二十七年法律第七十号": {
+  "sha256": "da9bb84cd764c8afec5284bdf3a27776f41a3cabb3fd420b23a8fdc2c7a4d6ca",
+  "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/18920150918070.htm",
+  "title": "独立行政法人に係る改革を推進するための農林水産省関係法律の整備に関する法律",
+  "heads": [
+   "S2",
+   "S9"
+  ],
+  "coordinates": [
+   "S2/1",
+   "S9/1"
+  ]
+ },
+ "平成十四年法律第百二十九号": {
+  "sha256": "08553e306f081deabd5f0d7a9fd293095d984ef13ed43cbd64c1dd5c1645e627",
+  "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/15520021204129.htm",
+  "title": "独立行政法人農業技術研究機構法の一部を改正する法律",
+  "heads": [
+   "S4"
+  ],
+  "coordinates": [
+   "S4/1"
+  ]
+ },
+ "平成十八年法律第二十四号": {
+  "sha256": "950cb833108b7ff70dba44afa6fb9a45e7755431568bc5ea5709354595d903fd",
+  "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/16420060331024.htm",
+  "title": "独立行政法人に係る改革を推進するための文部科学省関係法律の整備に関する法律",
+  "heads": [
+   "S4"
+  ],
+  "coordinates": [
+   "S4/3"
+  ]
+ },
+ "平成二十一年法律第十八号": {
+  "sha256": "d3f4e049cb28af5a4b68a8d9860122c9585c6af67b6f3494411367863df752da",
+  "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/17120090331018.htm",
+  "title": "独立行政法人に係る改革を推進するための文部科学省関係法律の整備等に関する法律",
+  "heads": [
+   "S6"
+  ],
+  "coordinates": [
+   "S6/3"
+  ]
+ },
+ "平成十四年法律第百四十六号": {
+  "sha256": "b2486471d909b2088fc174cb333a1dd8aa9f3fc2125ebdb0c0b7e15e4549e347",
+  "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/15520021211146.htm",
+  "title": "中小企業総合事業団法及び機械類信用保険法の廃止等に関する法律",
+  "heads": [
+   "S2"
+  ],
+  "coordinates": [
+   "S2/1"
+  ]
+ },
+ "昭和三十九年法律第百五十一号": {
+  "sha256": "2e0a9e897bf5d49daf999f4167c005d7f543bf4fdefc977c031cd04d24ba43e3",
+  "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/04619640706151.htm",
+  "title": "恩給法の一部を改正する法律等の一部を改正する法律",
+  "heads": [
+   "S7"
+  ],
+  "coordinates": [
+   "S7/2"
+  ]
+ },
+ "平成二十三年法律第百十四号": {
+  "sha256": "1021c093f1780780324e1124a353d7bcdeb6fa8c03e6d427233d4d9fc1f91e92",
+  "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/17920111202114.htm",
+  "title": "経済社会の構造の変化に対応した税制の構築を図るための所得税法等の一部を改正する法律",
+  "heads": [
+   "S65",
+   "S72",
+   "S55"
+  ],
+  "coordinates": [
+   "S65/1",
+   "S72/1",
+   "S55/1"
+  ]
+ },
+ "平成二十八年法律第十五号": {
+  "sha256": "5b14101f2645e6305af4fd2f7f9a3e87cc5bbf092137a0ec05a3527235f71035",
+  "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/19020160331015.htm",
+  "title": "所得税法等の一部を改正する法律",
+  "heads": [
+   "S93"
+  ],
+  "coordinates": [
+   "S93/2"
+  ]
+ },
+ "平成二十九年法律第四号": {
+  "sha256": "7f48ca553345ecd24196c704b817063fb9c28f16f58f5e49cb28844591d92daf",
+  "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/19320170331004.htm",
+  "title": "所得税法等の一部を改正する等の法律",
+  "heads": [
+   "S69"
+  ],
+  "coordinates": [
+   "S69/9"
+  ]
+ },
+ "平成三十一年法律第六号": {
+  "sha256": "97b563d6afdf2482215aefd7a382a77d7e8575009cf3484a014d7d4e3790921b",
+  "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/19820190329006.htm",
+  "title": "所得税法等の一部を改正する法律",
+  "heads": [
+   "S53",
+   "S56"
+  ],
+  "coordinates": [
+   "S53/1",
+   "S56/1"
+  ]
+ },
+ "令和四年法律第四号": {
+  "sha256": "365463a85495b427dacab37c0f5fe2fff2b407cb2a69af2b0889e51be937fc10",
+  "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/20820220331004.htm",
+  "title": "所得税法等の一部を改正する法律",
+  "heads": [
+   "S44"
+  ],
+  "coordinates": [
+   "S44/1"
+  ]
+ },
+ "令和三年法律第十一号": {
+  "sha256": "6ea167e3c1d243ed880bf2fc4b0fac2bf337a105fed26a968a264709ab262b31",
+  "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/20420210331011.htm",
+  "title": "所得税法等の一部を改正する法律",
+  "heads": [
+   "S50"
+  ],
+  "coordinates": [
+   "S50/8"
+  ]
+ },
+ "平成十一年法律第八十七号": {
+  "sha256": "5485541376c3c41f244b7b93fda62773b7c8556e0ddc0d86db34ec895a17abee",
+  "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/h145087.htm",
+  "title": "地方分権の推進を図るための関係法律の整備等に関する法律",
+  "heads": [
+   "S158"
+  ],
+  "coordinates": [
+   "S158/1"
+  ]
+ },
+ "昭和六十年法律第百七号": {
+  "sha256": "bc268dfd732bc177cd227a8328eacab9b2d4d47adcffc84dc6dbf1415a1863bd",
+  "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/10319851227107.htm",
+  "title": "農林漁業団体職員共済組合法の一部を改正する法律",
+  "heads": [
+   "S15"
+  ],
+  "coordinates": [
+   "S15/1"
+  ]
+ },
+ "平成五年法律第二十六号": {
+  "sha256": "cd263486de4faff1ecd92f5e7810a08b7216df74196d4cdb5ab1963d2d1af490",
+  "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/12619930423026.htm",
+  "title": "特許法等の一部を改正する法律",
+  "heads": [
+   "S4"
+  ],
+  "coordinates": [
+   "S4/1"
+  ]
+ },
+ "昭和三十四年法律第百二十三号": {
+  "sha256": "0a9367f8e007ce04ff5a004aa8ed758120e1dad6a7c7ecf0f1437915509a649e",
+  "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/03119590413123.htm",
+  "title": "実用新案法",
+  "heads": [
+   "9",
+   "45"
+  ],
+  "coordinates": [
+   "9/3",
+   "45/1"
+  ]
+ },
+ "昭和三十九年法律第百五十二号": {
+  "sha256": "a3740d06ccc9c459645f9545bda790ad451c7d2b4cfc3392b3372bfd3dc273a6",
+  "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/04619640706152.htm",
+  "title": "地方公務員共済組合法等の一部を改正する法律",
+  "heads": [
+   "S1"
+  ],
+  "coordinates": [
+   "S1/1"
+  ]
+ },
+ "令和八年法律第七号": {
+  "sha256": "30ae470e967276b6c3b474c73d0fa60205beee444dc45008147bea43a8ad3ea6",
+  "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/22120260331007.htm",
+  "title": "公立義務教育諸学校の学級編制及び教職員定数の標準に関する法律の一部を改正する法律",
+  "heads": [
+   "S2"
+  ],
+  "coordinates": [
+   "S2/1"
+  ]
+ },
+ "昭和四十三年法律第八十一号": {
+  "sha256": "48ffdafaa6dac1505f894e41a4683d7740159e64f3316d5c90c942b9ab6e5d93",
+  "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/05819680531081.htm",
+  "title": "昭和四十二年度における旧令による共済組合等からの年金受給者のための特別措置法等の規定による年金の額の改定に関する法律等の一部を改正する法律",
+  "heads": [
+   "S2"
+  ],
+  "coordinates": [
+   "S2/3"
+  ]
+ },
+ "昭和四十五年法律第百三十六号": {
+  "sha256": "a370a727147628ed19289926256d6926379cdcd6acb28317ad78514de04b4036",
+  "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/06419701225136.htm",
+  "title": "海洋汚染防止法",
+  "heads": [
+   "S3"
+  ],
+  "coordinates": [
+   "S3/1"
+  ]
+ },
+ "昭和五十四年法律第七十三号": {
+  "sha256": "cc4db079e193a1f5c0a1afe34e16dcc2612d37d8e93f23d51e261744f3135b2a",
+  "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/09119791228073.htm",
+  "title": "昭和四十二年度以後における地方公務員等共済組合法の年金の額の改定等に関する法律等の一部を改正する法律",
+  "heads": [
+   "S10"
+  ],
+  "coordinates": [
+   "S10/1"
+  ]
+ },
+ "昭和四十九年法律第三号": {
+  "sha256": "6d59affc92c759abae0f10eca768bea1367b13146051d9dc80ecf987678735b8",
+  "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/07219740226003.htm",
+  "title": "船舶職員法の一部を改正する法律",
+  "heads": [
+   "S2"
+  ],
+  "coordinates": [
+   "S2/1"
+  ]
+ },
+ "昭和六十年法律第三十四号": {
+  "sha256": "b42320de8aeb8c413c40a434daabd1242f41a412c87780b1a49ed1ae09233a14",
+  "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/10219850501034.htm",
+  "title": "国民年金法等の一部を改正する法律",
+  "heads": [
+   "S2"
+  ],
+  "coordinates": [
+   "S2/1"
+  ]
+ },
+ "平成二十七年法律第二十七号": {
+  "sha256": "55f6c15a1c35919c2340c6e74dc11ea332c871a67ab8d2f8adbad77fc26a46d3",
+  "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/18920150527027.htm",
+  "title": "独立行政法人大学評価・学位授与機構法の一部を改正する法律",
+  "heads": [
+   "S10"
+  ],
+  "coordinates": [
+   "S10/1"
+  ]
+ },
+ "平成十五年法律第三十七号": {
+  "sha256": "551b03ea691feb1cde43cbb504c30e23465725ec225f250824008353348e5171",
+  "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/15620030509037.htm",
+  "title": "エネルギー等の使用の合理化及び再生資源の利用に関する事業活動の促進に関する臨時措置法及び石油及びエネルギー需給構造高度化対策特別会計法の一部を改正する法律",
+  "heads": [
+   "S2"
+  ],
+  "coordinates": [
+   "S2/1"
+  ]
+ },
+ "平成十二年法律第二十四号": {
+  "sha256": "b8736f668d6223c96205e6755b6fcc3a0d2912311c7988e5253359e95844c581",
+  "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/h147024.htm",
+  "title": "農林漁業団体職員共済組合法等の一部を改正する法律",
+  "heads": [
+   "S4"
+  ],
+  "coordinates": [
+   "S4/1/2"
+  ]
+ },
+ "平成十六年法律第九号": {
+  "sha256": "054630bfc5fb966089b4b4a4b69e6d1e89958ba0f3ffbf57524001ea3017966d",
+  "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/15920040331009.htm",
+  "title": "弁護士法の一部を改正する法律",
+  "heads": [
+   "S3"
+  ],
+  "coordinates": [
+   "S3/2"
+  ]
+ },
+ "平成十八年法律第二十八号": {
+  "sha256": "3b74a4540af8b85553466ff6dcde5163631aee0edad506c1ccf036959c5b1268",
+  "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/16420060331028.htm",
+  "title": "独立行政法人に係る改革を推進するための国土交通省関係法律の整備に関する法律",
+  "heads": [
+   "S8"
+  ],
+  "coordinates": [
+   "S8/1"
+  ]
+ },
+ "令和元年法律第三十九号": {
+  "sha256": "75210c773667a157d36778141456ae9e9ce2bc0d2e4fc1b6b9b27eefea21da4f",
+  "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/19820190619039.htm",
+  "title": "動物の愛護及び管理に関する法律等の一部を改正する法律",
+  "heads": [
+   "S4"
+  ],
+  "coordinates": [
+   "S4/1"
+  ]
+ },
+ "平成二十年法律第八号": {
+  "sha256": "eedc29d656ca97b481eca121653f161a5f9c9f6b6c77f11258903b24f5559460",
+  "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/16920080331008.htm",
+  "title": "独立行政法人緑資源機構法を廃止する法律",
+  "heads": [
+   "S2"
+  ],
+  "coordinates": [
+   "S2/10"
+  ]
+ },
+ "平成二十年法律第四十六号": {
+  "sha256": "fdefa449527ba4e79ccd669896433d15e77b7734d5602511234eda7dd0972f44",
+  "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/16920080530046.htm",
+  "title": "電子情報処理組織による税関手続の特例等に関する法律の一部を改正する法律",
+  "heads": [
+   "S2"
+  ],
+  "coordinates": [
+   "S2/1"
+  ]
+ },
+ "令和五年法律第三十一号": {
+  "sha256": "9638eb82407760f0a108a1afa0932db75d0061a570f308f8c48263e5d97d884c",
+  "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21120230519031.htm",
+  "title": "全世代対応型の持続可能な社会保障制度を構築するための健康保険法等の一部を改正する法律",
+  "heads": [
+   "S5"
+  ],
+  "coordinates": [
+   "S5/5"
+  ]
+ },
+ "平成二十二年法律第六号": {
+  "sha256": "46b2247e453d9634a3ef8a36fe300e5ecd31266ec51f7f62322fca7219446bfa",
+  "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/17420100331006.htm",
+  "title": "所得税法等の一部を改正する法律",
+  "heads": [
+   "S77"
+  ],
+  "coordinates": [
+   "S77/1"
+  ]
+ },
+ "平成二十五年法律第十九号": {
+  "sha256": "b0ce9ce75ed9dd84796aaed43c50660db1bf4b5326ad622e9e7b317188f0d79d",
+  "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/18320130524019.htm",
+  "title": "独立行政法人日本万国博覧会記念機構法を廃止する法律",
+  "heads": [
+   "S2"
+  ],
+  "coordinates": [
+   "S2/16"
+  ]
+ },
+ "平成二十五年法律第六十三号": {
+  "sha256": "4789ff3a5fd62ebaf7e48149f00961eec4315293347ed9f0a52434cfc31713fb",
+  "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/18320130626063.htm",
+  "title": "公的年金制度の健全性及び信頼性の確保のための厚生年金保険法等の一部を改正する法律",
+  "heads": [
+   "S5",
+   "S61"
+  ],
+  "coordinates": [
+   "S5/1",
+   "S61/1"
+  ]
+ },
+ "令和七年法律第二十九号": {
+  "sha256": "013bc1f8ce9b53bf066c0a1fa8769416bb38f6a110b2f886b4c7a507e4049886",
+  "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21720250425029.htm",
+  "title": "児童福祉法等の一部を改正する法律",
+  "heads": [
+   "S12"
+  ],
+  "coordinates": [
+   "S12/1"
+  ]
+ },
+ "平成二十六年法律第六十六号": {
+  "sha256": "32a46f86d88eff56f0ecd13ca4211012e341e112555329fc88db678da6f12afe",
+  "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/18620140613066.htm",
+  "title": "独立行政法人通則法の一部を改正する法律",
+  "heads": [
+   "S2"
+  ],
+  "coordinates": [
+   "S2/1"
+  ]
+ },
+ "平成二十七年法律第十七号": {
+  "sha256": "a62cd7915ba2eeeec81099bfa867fd787f97c778d43e9f7dcf110e1607f515b1",
+  "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/18920150507017.htm",
+  "title": "独立行政法人に係る改革を推進するための厚生労働省関係法律の整備等に関する法律",
+  "heads": [
+   "S7"
+  ],
+  "coordinates": [
+   "S7/2"
+  ]
+ },
+ "平成二十四年法律第六十三号": {
+  "sha256": "f3e13319be00baed555a15937f1a75e701e26ac058f9908d7e462fc9a7e282e8",
+  "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/18020120822063.htm",
+  "title": "被用者年金制度の一元化等を図るための厚生年金保険法等の一部を改正する法律",
+  "heads": [
+   "S68"
+  ],
+  "coordinates": [
+   "S68/2"
+  ]
+ },
+ "平成六年法律第九十八号": {
+  "sha256": "d61f5db08425cfd80506feb8dba5c931fbfa309cf984050fb6cb900cdc1f9542",
+  "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/13119941116098.htm",
+  "title": "国家公務員等共済組合法等の一部を改正する法律",
+  "heads": [
+   "S8"
+  ],
+  "coordinates": [
+   "S8/1"
+  ]
+ },
+ "平成二十三年法律第五十六号": {
+  "sha256": "37ebf9f14b2cc39eb254533ab66b53a97193e89bfe15283465301de96cc38058",
+  "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/17720110527056.htm",
+  "title": "地方公務員等共済組合法の一部を改正する法律",
+  "heads": [
+   "S23"
+  ],
+  "coordinates": [
+   "S23/1/1"
+  ]
+ },
+ "平成十六年法律第百三十二号": {
+  "sha256": "5e23750a1c853759adcc87e11b874c89644cf25a72b3ec038246f8524146e5d3",
+  "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/15920040623132.htm",
+  "title": "地方公務員等共済組合法等の一部を改正する法律",
+  "heads": [
+   "S17"
+  ],
+  "coordinates": [
+   "S17/1"
+  ]
+ },
+ "平成二十八年法律第十三号": {
+  "sha256": "fadc8c601fa1524aac58e59d0db8e30d4e8a591026471e724f7a6a664eb53c33",
+  "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/19020160331013.htm",
+  "title": "地方税法等の一部を改正する等の法律",
+  "heads": [
+   "S20"
+  ],
+  "coordinates": [
+   "S20/3"
+  ]
+ },
+ "昭和五十五年法律第三十九号": {
+  "sha256": "4cd6799a906348acc5503ed0524a32139dda25993f21b17d0682a5b488029ff4",
+  "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/09119800506039.htm",
+  "title": "恩給法等の一部を改正する法律",
+  "heads": [
+   "S15"
+  ],
+  "coordinates": [
+   "S15/1"
+  ]
+ },
+ "昭和五十一年法律第五十一号": {
+  "sha256": "811042702f826cf284313bfc0edd20de4d2181a4ffda9aae4dd49c56d7208dad",
+  "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/07719760603051.htm",
+  "title": "恩給法等の一部を改正する法律",
+  "heads": [
+   "S14",
+   "S15"
+  ],
+  "coordinates": [
+   "S14/1",
+   "S15/1",
+   "S14/1/2"
+  ]
+ },
+ "昭和四十六年法律第八十一号": {
+  "sha256": "2dbe0f887dcc0577c7ebf73a48ab0185a3ab50c4ca765ec970512459ecb22c88",
+  "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/06519710529081.htm",
+  "title": "恩給法等の一部を改正する法律",
+  "heads": [
+   "S13"
+  ],
+  "coordinates": [
+   "S13/3",
+   "S13/1"
+  ]
+ },
+ "平成二十七年法律第四十七号": {
+  "sha256": "3cf2e87c298e27a60a29a1393477d35da72f41abc49a486d7bdaa57e4b172714",
+  "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/18920150624047.htm",
+  "title": "電気事業法等の一部を改正する等の法律",
+  "heads": [
+   "S12",
+   "S18"
+  ],
+  "coordinates": [
+   "S12/2",
+   "S18/1"
+  ]
+ },
+ "平成十八年法律第二十五号": {
+  "sha256": "512d1f0ca6a178de6ee0b22770d945ece5bd788169ab1937ad312f4d18b31ef6",
+  "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/16420060331025.htm",
+  "title": "独立行政法人に係る改革を推進するための厚生労働省関係法律の整備に関する法律",
+  "heads": [
+   "S4"
+  ],
+  "coordinates": [
+   "S4/3"
+  ]
+ },
+ "平成十八年法律第二十六号": {
+  "sha256": "660dcdbfb56d190493676902a4949059cc52de39dbc6fc5c5f79e30150801d36",
+  "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/16420060331026.htm",
+  "title": "独立行政法人に係る改革を推進するための農林水産省関係法律の整備に関する法律",
+  "heads": [
+   "S4"
+  ],
+  "coordinates": [
+   "S4/3"
+  ]
+ },
+ "昭和三十九年法律第百五十九号": {
+  "sha256": "69f4f5b66a98d1e26d384ff703aa7537f6b39f55f528bd395d1f483c8315c9e6",
+  "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/04619640709159.htm",
+  "title": "戦傷病者戦没者遺族等援護法等の一部を改正する法律",
+  "heads": [
+   "S6"
+  ],
+  "coordinates": [
+   "S6/1"
+  ]
+ },
+ "昭和四十一年法律第百二十一号": {
+  "sha256": "d0e169530cdfbf7bc6c292bcbb8348d7e4a84b25ea7d855a2382315dee5a7727",
+  "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/05119660708121.htm",
+  "title": "恩給法等の一部を改正する法律",
+  "heads": [
+   "S4"
+  ],
+  "coordinates": [
+   "S4/1"
+  ]
+ },
+ "昭和四十二年法律第八十三号": {
+  "sha256": "bfa962807bbe9ab491c6cbb40224f50e4eb206a23a93cb56b7a28fbe1fe3537a",
+  "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/05519670727083.htm",
+  "title": "恩給法等の一部を改正する法律",
+  "heads": [
+   "S11"
+  ],
+  "coordinates": [
+   "S11/1"
+  ]
+ },
+ "昭和四十四年法律第九十一号": {
+  "sha256": "8a68443e0d10eaf2aefd6fa7a25252e5061e3bfdfda01a5e76381cc12526e9d9",
+  "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/06219691216091.htm",
+  "title": "恩給法等の一部を改正する法律",
+  "heads": [
+   "S16",
+   "S13"
+  ],
+  "coordinates": [
+   "S16/1",
+   "S13/2"
+  ]
+ },
+ "令和七年法律第七十四号": {
+  "sha256": "d6990433f10f9b49bb9eb597a8b48ae437eb22ac0fb5272b13a18802cf367b2f",
+  "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21720250620074.htm",
+  "title": "社会経済の変化を踏まえた年金制度の機能強化のための国民年金法等の一部を改正する等の法律",
+  "heads": [
+   "S40",
+   "S34"
+  ],
+  "coordinates": [
+   "S40/1",
+   "S40/1/1",
+   "S34/6"
+  ]
+ },
+ "平成三十年法律第三号": {
+  "sha256": "1f25e693709d75859f2f629f6e459d45da82cb305c34ce40eeb4ddce282eca26",
+  "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/19620180331003.htm",
+  "title": "地方税法等の一部を改正する法律",
+  "heads": [
+   "S20"
+  ],
+  "coordinates": [
+   "S20/2"
+  ]
+ },
+ "令和六年法律第四号": {
+  "sha256": "c554ded99992f6cfe8822c73f687174c0efdf7c1c1b8b8531b338f0517f9fdd3",
+  "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21320240330004.htm",
+  "title": "地方税法等の一部を改正する法律",
+  "heads": [
+   "S20"
+  ],
+  "coordinates": [
+   "S20/5"
+  ]
+ },
+ "令和三年法律第六十一号": {
+  "sha256": "168f9e929f00e3dc818ae34e3445c97230d7ccfbbcda7af9d13782511bf5b6cd",
+  "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/20420210611061.htm",
+  "title": "国家公務員法等の一部を改正する法律",
+  "heads": [
+   "S4"
+  ],
+  "coordinates": [
+   "S4/1"
+  ]
+ },
+ "昭和五十八年法律第八十二号": {
+  "sha256": "16d8eb7db0abe0e480da0a3f8a98500bda1eda3e05ee8f0ce989bf06cb439822",
+  "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/10019831203082.htm",
+  "title": "国家公務員及び公共企業体職員に係る共済組合制度の統合等を図るための国家公務員共済組合法等の一部を改正する法律",
+  "heads": [
+   "S18"
+  ],
+  "coordinates": [
+   "S18/2"
+  ]
+ },
+ "昭和四十六年法律第八十三号": {
+  "sha256": "8024577d978476dadf1278983888babb19db0c0f505b75701232b97465657c59",
+  "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/06519710529083.htm",
+  "title": "昭和四十二年度以後における地方公務員等共済組合法の年金の額の改定等に関する法律等の一部を改正する法律",
+  "heads": [
+   "S7"
+  ],
+  "coordinates": [
+   "S7/1"
+  ]
+ },
+ "昭和四十八年法律第七十五号": {
+  "sha256": "a2a18f346c1ceb98a9b94cdce5d5c81c3887cee649b60eb5c328090ca42fbab4",
+  "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/07119730901075.htm",
+  "title": "昭和四十二年度以後における地方公務員等共済組合法の年金の額の改定等に関する法律等の一部を改正する法律",
+  "heads": [
+   "S8"
+  ],
+  "coordinates": [
+   "S8/1"
+  ]
+ },
+ "昭和四十九年法律第九十五号": {
+  "sha256": "a6899c495f9da37011e6f224ce15934198cde8c86f3ffca381a124c30ba4f254",
+  "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/07219740625095.htm",
+  "title": "昭和四十二年度以後における地方公務員等共済組合法の年金の額の改定等に関する法律等の一部を改正する法律",
+  "heads": [
+   "S10"
+  ],
+  "coordinates": [
+   "S10/1"
+  ]
+ },
+ "平成十四年法律第百四十四号": {
+  "sha256": "561a981d7b76a3e1044c02dc9837562538cf21923cb3351f77a1c6bec3b541e5",
+  "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/15520021211144.htm",
+  "title": "情報処理の促進に関する法律の一部を改正する法律",
+  "heads": [
+   "S2"
+  ],
+  "coordinates": [
+   "S2/6"
+  ]
+ },
+ "昭和四十年法律第百三十号": {
+  "sha256": "36209a72c4789a18317aec7fc212c183e60bbc24d61e923c3dba85ad2f02f52f",
+  "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/04819650611130.htm",
+  "title": "労働者災害補償保険法の一部を改正する法律",
+  "heads": [
+   "S41"
+  ],
+  "coordinates": [
+   "S41/1"
+  ]
+ },
+ "昭和五十四年法律第七十二号": {
+  "sha256": "0f81aa52484f6d0f0cdaee42dbbfcffd57271b6c4d59f11abcc5c834eca57668",
+  "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/09119791228072.htm",
+  "title": "昭和四十二年度以後における国家公務員共済組合等からの年金の額の改定に関する法律等の一部を改正する法律",
+  "heads": [
+   "S21"
+  ],
+  "coordinates": [
+   "S21/1"
+  ]
+ },
+ "平成十四年法律第九十三号": {
+  "sha256": "b42bdb40478bf890072cb17d249c3940ecc791e7af54d0bf8b9b28d64e9ea118",
+  "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/15420020726093.htm",
+  "title": "石油公団法及び金属鉱業事業団法の廃止等に関する法律",
+  "heads": [
+   "S4"
+  ],
+  "coordinates": [
+   "S4/3"
+  ]
+ },
+ "平成十九年法律第三十号": {
+  "sha256": "da051af4762aa34e5f5672a1566b637959d241c02d834128438c1057f39828bc",
+  "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/16620070423030.htm",
+  "title": "雇用保険法等の一部を改正する法律",
+  "heads": [
+   "S26",
+   "S29"
+  ],
+  "coordinates": [
+   "S26/1",
+   "S29/1"
+  ]
+ },
+ "平成二十一年法律第七十九号": {
+  "sha256": "424a3ddb2a701df1a4ef5b36402a859420634af804dfd2e50fe1ede9e86f4b80",
+  "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/17120090715079.htm",
+  "title": "出入国管理及び難民認定法及び日本国との平和条約に基づき日本の国籍を離脱した者等の出入国管理に関する特例法の一部を改正する等の法律",
+  "heads": [
+   "S17"
+  ],
+  "coordinates": [
+   "S17/1"
+  ]
+ }
+}
