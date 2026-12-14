@@ -340,7 +340,7 @@ function timeline(){
  const guide=['提出者：政府','是ハ法典調査會','此民法施行法ハ','明治三十一年六月十五日','家督相続を廃止し','提出者：内閣','応急措置法施行前に開始した相続','民事基本法令の制定']
  $('trail').innerHTML=years.map(([date,title,desc,url,label,extra])=>'<li><time>'+date+'</time><h4>'+title+'</h4><p>'+desc+'</p><small>目印　'+(guide[refs.findIndex(x=>x[0]===date)]||(date==='1898.06.04'?'第九十三條相續財產ノ管理人':['第千五十七條','第千七條','第千百三十二條'][stage]))+'</small><br>'+link(url,label)+(extra||'')+'</li>').join('')
 }
-const hub='https://github.com/consulojichannel/-jp-houritu',siteRoot='https://consulojichannel.github.io/-jp-houritu/',revision='3b459812eeb7c9d3a8e1861a902792ab3c2be3a0'
+const hub='https://github.com/consulojichannel/-jp-houritu',siteRoot='https://consulojichannel.github.io/-jp-houritu/',revision='ce90db6da246986af4c9017dd464931421093467'
 const stable=i=>'JP261214-'+String(i).padStart(6,'0')
 const numLabel=n=>{if(!n)return '不明';let [a,...rest]=String(n).split('_');return '第'+a+'条'+rest.map(x=>'の'+x).join('')}
 const ext=(u,x)=>'<a href="'+String(u).replaceAll('&','&amp;').replaceAll('"','%22')+'" target="_blank" rel="noopener noreferrer">'+esc(x)+' ↗</a>'

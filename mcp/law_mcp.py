@@ -74,7 +74,12 @@ def detail(id):
  g=str(get('catalog')['laws'][a]['g'])
  row=next(z for z in get('e'+g)[a] if z[0]==i)
  f=get('findings');note=f['notes'].get(str(i),{})
- return dict(ID=id,状態=row[5],抽出=row[4],規則=row[7],根拠=row[8],参照元=entry(a,s),参照先=entry(b,t,w) if b else '未特定',調査=note.get('finding','個別史料未調査'),証明=note.get('proof','Lean 4 番号表のみ' if row[5]=='存在' else '判定対象外'),元履歴=note.get('before',[])[-2:],先履歴=note.get('after',[])[-2:],提出資料=[f['sources'].get(k,'未確認') for k in (a,b)],判例=f['cases'].get(str(b)+'/'+t,'未調査') if not w else '未調査',記録=fixed(note.get('file','data/e'+g+'.bin')))
+ more=f.get('followup',{})
+ j=str(i)
+ extra={}
+ if any(j in more.get(key,()) for key in ('initial','links','series')):
+  extra={'附則':more['series'].get(j),'画面再確認':more['links'].get(j),'資料':{k:more['docs'][k] for k in (a,b) if k in more['docs']},'方法':fixed('research/followup/README.md'),'限界':'関連法令・過去の同番号だけでは引用の正否や起草者は確定できません。'}
+ return dict(ID=id,追跡調査=extra,状態=row[5],抽出=row[4],規則=row[7],根拠=row[8],参照元=entry(a,s),参照先=entry(b,t,w) if b else '未特定',調査=note.get('finding','個別史料未調査'),証明=note.get('proof','Lean 4 番号表のみ' if row[5]=='存在' else '判定対象外'),元履歴=note.get('before',[])[-2:],先履歴=note.get('after',[])[-2:],提出資料=[f['sources'].get(k,'未確認') for k in (a,b)],判例=f['cases'].get(str(b)+'/'+t,'未調査') if not w else '未調査',記録=fixed(note.get('file','data/e'+g+'.bin')))
 scopes=['法令','条文','参照','候補','調査','履歴','判例']
 def search(scope='法令',query='',law='',article='',target='',target_article='',state='',offset=0,limit=10):
  c=get('catalog')['laws'];query=norm(query);article=number(article);target_article=number(target_article)
