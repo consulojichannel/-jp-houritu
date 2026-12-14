@@ -1,0 +1,28 @@
+{
+ "平成十八年法律第百十五号": {
+  "sha256": "5722b05daf2364708e3f9d9920801811334887fc5f19f0a7e55107961c9b2c96",
+  "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/16520061220115.htm",
+  "title": "貸金業の規制等に関する法律等の一部を改正する法律",
+  "heads": [
+   "5",
+   "4",
+   "8"
+  ],
+  "coordinates": [
+   "5/1",
+   "4/1",
+   "8/1"
+  ]
+ },
+ "昭和二十九年法律第百号": {
+  "sha256": "48b1f745ad691989a98b553d25c2120401960c3ed24c9bb23d0c0e3057d63252",
+  "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/01919540515100.htm",
+  "title": "利息制限法",
+  "heads": [
+   "1"
+  ],
+  "coordinates": [
+   "1/1"
+  ]
+ }
+}
