@@ -1,6 +1,6 @@
 # 反証レビュー 100件
 
-対象は統合版の index.html、research.html、mcp/law_mcp.py、data/register.bin、data/findings.bin、data/fields.bin を順に連結した SHA-256 fa0f801605bfe1ded6cc9c461c28149a206f464b9d81842aa1cf8aa75340b07d。台帳データ初版 3b459812eeb7c9d3a8e1861a902792ab3c2be3a0。各行は別々の仮説。最終列の再検査は件数外。
+対象は統合版の index.html、research.html、mcp/law_mcp.py、data/register.bin、data/findings.bin、data/fields.bin を順に連結した SHA-256 44a820c2a44d986e51d4e443d09015412c0206346421c0dc1a561c5a2cdf5b1b。台帳データ初版 3b459812eeb7c9d3a8e1861a902792ab3c2be3a0。各行は別々の仮説。最終列の再検査は件数外。
 
 再現はチェックアウトで python -m pip install playwright の後、Chromeを用意して python research/review/checks.py を実行。合成引数とローカルの公開データ、空の一時キャッシュ、ループバック限定の画面試験を使用。Issue投稿や外部へのテストリクエストは行わない。全ての法的解釈・ブラウザ・史料を保証する試験ではない。
 
