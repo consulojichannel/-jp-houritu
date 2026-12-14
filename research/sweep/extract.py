@@ -1,4 +1,4 @@
-﻿"""Build a restartable private SQLite cache from the original bulk XML and ledger."""
+"""Build a restartable private SQLite cache from the original bulk XML and ledger."""
 import collections,gzip,hashlib,json,re,sqlite3,sys,zipfile
 from pathlib import Path
 from lxml import etree as et
@@ -20,7 +20,10 @@ def num(s):
   else:d='〇一二三四五六七八九'.index(c)
  return str(v+d)
 def number(m):return '_'.join([num(m[1])]+[num(v) for v in re.findall(kan,m[2])])
-def plain(s):return ''.join(s.itertext()).strip()
+def plain(s):
+ # Only leaf Sentence nodes use the short path. Mixed markup retains the original itertext semantics.
+ if s.tag=='Sentence' and len(s)==0:return (s.text or '').strip()
+ return ''.join(s.itertext()).strip()
 def run(archive,db):
  assert digest(archive)=='ce1307f4784bedbf25f5ebda2598202e5d5de5b0ebc555339e9ac31d9d2726ee'
  assert digest(data/'register.bin')=='8ad41e7150e5ca2fd8252b4c101771dc4ecb3db3b1358858f65c6ce3454825d1'

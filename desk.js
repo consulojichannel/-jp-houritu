@@ -1,6 +1,6 @@
 'use strict'
 const $=id=>document.getElementById(id),esc=x=>String(x??'').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;').replaceAll("'","&#39;")
-const zip='https://github.com/consulojichannel/-jp-houritu/releases/download/vault-20261214-r5/laws-',hub='https://github.com/consulojichannel/-jp-houritu/'
+const zip='https://github.com/consulojichannel/-jp-houritu/releases/download/vault-20261214-r7/laws-',hub='https://github.com/consulojichannel/-jp-houritu/'
 const ext=(u,n)=>'<a href="'+esc(u)+'" target="_blank" rel="noopener noreferrer">'+esc(n)+' ↗</a>'
 const id=i=>'JP261214-'+String(i).padStart(6,'0'),num=n=>(n.startsWith('S')?'附則 ':'')+'第'+n.replace(/^S/,'').replaceAll('_','の')+'条'
 const cache=new Map()
@@ -93,7 +93,7 @@ function graph(v,refs){
  }
 }
 async function note(v){
- if(v==='vault')return {text:'<div class=tag>DOWNLOAD　／　2026.12.14</div><h1>手元の保管庫で読む</h1><p>ZIPを展開し、Obsidian の「フォルダを保管庫として開く」で「法譜」を選び、入口.md を開きます。プラグインは不要です。</p><h2>全件版</h2>'+ext(zip+'full.zip','全件版 ZIP（105.5 MB）')+'<p>9,003法令・262,078条見出し・887,430参照と再照合、判例2件。30,425ファイルのため初回索引作成に時間がかかります。</p><h2>軽量版</h2>'+ext(zip+'lite.zip','軽量版 ZIP（7.8 MB）')+'<p>法令・出典索引と判例のみ。条文や調査記録はサイトまたは全件版で確認してください。</p>'+ext(hub+'blob/main/VAULT.md','検査記録・利用方法'),refs:[id(674),id(535)],back:[]}
+ if(v==='vault')return {text:'<div class=tag>DOWNLOAD　／　2026.12.14</div><h1>手元の保管庫で読む</h1><p>ZIPを展開し、Obsidian の「フォルダを保管庫として開く」で「法譜」を選び、入口.md を開きます。プラグインは不要です。</p><h2>全件版</h2>'+ext(zip+'full.zip','全件版 ZIP（105.9 MB）')+'<p>9,003法令・262,078条見出し・887,430参照と再照合、判例2件。30,425ファイルのため初回索引作成に時間がかかります。</p><h2>軽量版</h2>'+ext(zip+'lite.zip','軽量版 ZIP（7.8 MB）')+'<p>法令・出典索引と判例のみ。条文や調査記録はサイトまたは全件版で確認してください。</p>'+ext(hub+'blob/main/VAULT.md','検査記録・利用方法'),refs:[id(674),id(535)],back:[]}
  const record=kind(v)===1,judgment=kind(v)===3,i=record?+v.slice(-6):0
  const [k,s,b,t,st]=record?row(i):v.replace(/^case-/,'').split('/')
  const law=C[k],g=law.g,art=key(k,s),decision=F.cases[art],target=b?key(b,t):'',refs=[],[back,out]=edges(k,s)
