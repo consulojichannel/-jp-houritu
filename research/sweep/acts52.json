@@ -1,0 +1,85 @@
+{
+ "平成三十年法律第七十一号": {
+  "sha256": "7a2659c539bd4c41cec4f992a1801845a20523664af8de8763d170c9e3ab24c7",
+  "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/19620180706071.htm",
+  "title": "働き方改革を推進するための関係法律の整備に関する法律",
+  "heads": [
+   "S7",
+   "S8"
+  ],
+  "coordinates": [
+   "S7/1",
+   "S8/1"
+  ]
+ },
+ "平成二十年法律第二十三号": {
+  "sha256": "c8438d92d7983e5b30dfced51d0a59a42e691bebdc8846d8340a49d9b923b1af",
+  "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/16920080430023.htm",
+  "title": "所得税法等の一部を改正する法律",
+  "heads": [
+   "S48",
+   "8"
+  ],
+  "coordinates": [
+   "S48/1",
+   "8/1"
+  ]
+ },
+ "昭和四十九年法律第九十九号": {
+  "sha256": "bab4458b22cfee6aa764ac5126031a2e32a6df151e54ab3a94061b687c10c485",
+  "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/07219740627099.htm",
+  "title": "昭和四十四年度以後における私立学校教職員共済組合からの年金の額の改定に関する法律等の一部を改正する法律",
+  "heads": [
+   "3"
+  ],
+  "coordinates": [
+   "3/1"
+  ]
+ },
+ "平成二十五年法律第六十三号": {
+  "sha256": "4789ff3a5fd62ebaf7e48149f00961eec4315293347ed9f0a52434cfc31713fb",
+  "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/18320130626063.htm",
+  "title": "公的年金制度の健全性及び信頼性の確保のための厚生年金保険法等の一部を改正する法律",
+  "heads": [
+   "S5"
+  ],
+  "coordinates": [
+   "S5/1"
+  ]
+ },
+ "昭和六十年法律第三十四号": {
+  "sha256": "b42320de8aeb8c413c40a434daabd1242f41a412c87780b1a49ed1ae09233a14",
+  "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/10219850501034.htm",
+  "title": "国民年金法等の一部を改正する法律",
+  "heads": [
+   "S2",
+   "S8"
+  ],
+  "coordinates": [
+   "S2/1",
+   "S8/1"
+  ]
+ },
+ "平成二十六年法律第六十四号": {
+  "sha256": "3f1f84dc92a16f0f8fafcb9b9e37bc95bfd41475da02d8785f96638a19e82636",
+  "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/18620140611064.htm",
+  "title": "政府管掌年金事業等の運営の改善のための国民年金法等の一部を改正する法律",
+  "heads": [
+   "5"
+  ],
+  "coordinates": [
+   "5/1"
+  ]
+ },
+ "平成十九年法律第百二十七号": {
+  "sha256": "939d50b7893501eaf22afdac53df8518f941ade6efbfb7fdb98cedb79e1353ff",
+  "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/16820071205127.htm",
+  "title": "中国残留邦人等の円滑な帰国の促進及び永住帰国後の自立の支援に関する法律の一部を改正する法律",
+  "heads": [
+   "S4"
+  ],
+  "coordinates": [
+   "S4/2"
+  ]
+ }
+}
