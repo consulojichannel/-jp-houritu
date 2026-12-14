@@ -1,0 +1,31 @@
+{
+ "平成二十五年法律第六十三号": {
+  "sha256": "4789ff3a5fd62ebaf7e48149f00961eec4315293347ed9f0a52434cfc31713fb",
+  "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/18320130626063.htm",
+  "title": "公的年金制度の健全性及び信頼性の確保のための厚生年金保険法等の一部を改正する法律",
+  "heads": [
+   "1",
+   "S38",
+   "S40",
+   "S5"
+  ],
+  "coordinates": [
+   "1/1",
+   "S38/2",
+   "S40/4/2",
+   "S5/1",
+   "S38/1"
+  ]
+ },
+ "平成二十四年法律第六十三号": {
+  "sha256": "f3e13319be00baed555a15937f1a75e701e26ac058f9908d7e462fc9a7e282e8",
+  "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/18020120822063.htm",
+  "title": "被用者年金制度の一元化等を図るための厚生年金保険法等の一部を改正する法律",
+  "heads": [
+   "S65"
+  ],
+  "coordinates": [
+   "S65/1"
+  ]
+ }
+}
