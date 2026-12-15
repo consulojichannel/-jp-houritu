@@ -4,9 +4,9 @@ const hub='https://github.com/consulojichannel/-jp-houritu/'
 let amendmentRows={}
 function amendmentProof(d,displayID){
  const i=Number(d?.ID?.slice(-6)),r=amendmentRows[i]
- if(!r||i!==Number(displayID)||C[d.元]?.rev!==r.元版||C['329AC0000000115']?.rev!==r.掲載版||!openReasons.未確定?.[i]||d.ID!==r.ID||d.先||d.結果!=='未確定'||Number(d.位置)!==r.位置||d.元条!==r.元条)return ''
+ if(!r||i!==Number(displayID)||C[d.元]?.rev!==r.元版||C[r.掲載版.slice(0,15)]?.rev!==r.掲載版||!openReasons.未確定?.[i]||d.ID!==r.ID||d.先||d.結果!=='未確定'||Number(d.位置)!==r.位置||d.元条!==r.元条)return ''
  return '<details class="amend-proof" style="overflow-wrap:anywhere"><summary>改正法附則の掲載箇所を確認する（参照先は未確定）</summary>'+
- '<p>厚生年金保険法に収録された改正法附則との照合です。独立した改正法の版と適用時点は未確認です。</p>'+
+ '<p>'+esc(C[r.掲載版.slice(0,15)].title)+'に収録された改正法附則との照合です。独立した改正法の版と適用時点は未確認です。</p>'+
  '<p>元の第'+esc(r.元条)+'条、位置 '+esc(r.位置)+'　'+esc(r.前後)+'</p>'+
  '<p>'+esc(r.改正番号)+'　'+esc(r.参照)+'（附則ブロック '+esc(r.附則位置)+'）</p>'+
  '<div class="proof-body">'+esc(r.本文)+'</div><p>'+ext(r.出典,'e-Gov 掲載版XML')+'</p>'+
@@ -53,10 +53,10 @@ async function openSnapshot(name, spec) {
 
 function load(n){
  if(!cache.has(n)){
- const job=n==='open180'?openSnapshot(n,{"n":180,"base":160,"baseSHA":"3353a42a4656c39124e99cd14a830655360fde73b9e70170eba817a0361fc559","patchSHA":"90cca171a98cbe4966e9e79f4870f5093d0b9bb601d58eae376155c3f1ca3c57","fullSHA":"491082ea48354a3c50ae3e4dae457ca86113372833a52432bf3e1982cf70714e","pin":"534f652d8e613ec92d498f529e125e1740d9f84e"}):fetch('data/'+n+'.bin').then(async r=>{
+ const job=n==='open180'?openSnapshot(n,{"n":180,"base":160,"baseSHA":"3353a42a4656c39124e99cd14a830655360fde73b9e70170eba817a0361fc559","patchSHA":"90cca171a98cbe4966e9e79f4870f5093d0b9bb601d58eae376155c3f1ca3c57","fullSHA":"491082ea48354a3c50ae3e4dae457ca86113372833a52432bf3e1982cf70714e","pin":"29fe938bb152098a59ba48d75b300c8934d246e5"}):fetch('data/'+n+'.bin').then(async r=>{
  if(!r.ok)throw Error(n)
  let b=await r.arrayBuffer()
-   if(n==='block181'&&Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',b)),x=>x.toString(16).padStart(2,'0')).join('')!=='fcd3ff6d3cad1feef472fc8e19a2acedc51034f356684225a130683800f86c03')throw Error('改正附則の照合記録が不一致')
+   if(n==='block182'&&Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',b)),x=>x.toString(16).padStart(2,'0')).join('')!=='19c7d27bae694506741db20df84f01727c26a2b73b587dde513e151156828558')throw Error('改正附則の照合記録が不一致')
  return new Uint8Array(b)[0]===31?new Response(new Blob([b]).stream().pipeThrough(new DecompressionStream('gzip'))).json():JSON.parse(new TextDecoder().decode(b))
  })
  cache.set(n,job);job.catch(()=>cache.delete(n));if(cache.size>22)cache.delete(cache.keys().next().value)
@@ -219,7 +219,7 @@ async function openNote(){
 }
 function fail(){$('notice').textContent='読込に失敗しました。接続とIDを確認し再読み込みしてください。'}
 window.addEventListener('unhandledrejection',fail)
-Promise.all(['catalog','register','findings','sweepindex','sweepnotes','round180web','notices','open180'].map(load).concat(load('block181').then(rows=>{amendmentRows=rows}).catch(e=>console.warn('改正附則の補証を表示できません',e)))).then(([c,i,f,u,n,z,ev,why])=>{evidence=ev;openReasons=why;
+Promise.all(['catalog','register','findings','sweepindex','sweepnotes','round180web','notices','open180'].map(load).concat(load('block182').then(rows=>{amendmentRows=rows}).catch(e=>console.warn('改正附則の補証を表示できません',e)))).then(([c,i,f,u,n,z,ev,why])=>{evidence=ev;openReasons=why;
  C=c.laws;I=i;F=f;U=u;N=n;K=i.keys;Z=z;applyFurther(U,Z,K);S=Object.keys(i.states);tabs=[id(674),id(535)]
  try{saved=JSON.parse(localStorage.getItem('law-notes1')||'[]').filter(valid)}catch{}
  $('special').innerHTML=[id(674),id(535),id(64617),...Object.keys(F.cases).map(k=>'case-'+k)].map(k=>link(k)).join('')
