@@ -4,9 +4,45 @@ const hub='https://github.com/consulojichannel/-jp-houritu/'
 const ext=(u,n)=>'<a href="'+esc(u)+'" target="_blank" rel="noopener noreferrer">'+esc(n)+' ↗</a>'
 const id=i=>'JP261214-'+String(i).padStart(6,'0'),num=n=>(n.startsWith('S')?'附則 ':'')+'第'+n.replace(/^S/,'').replaceAll('_','の')+'条'
 const cache=new Map()
+async function openSnapshot(name, spec) {
+ const {base,n,baseSHA,patchSHA,fullSHA,pin}=spec
+ if(name!=='open'+n||!Number.isSafeInteger(n)||!Number.isSafeInteger(base)||n<=base||!/^[0-9a-f]{40}$/.test(pin))throw Error('wrong pin')
+ async function read(url,expected) {
+  const r=await fetch(url,{signal:AbortSignal.timeout(30000)})
+  if(!r.ok)throw Error('HTTP '+r.status)
+  const b=await r.arrayBuffer()
+  const h=[...new Uint8Array(await crypto.subtle.digest('SHA-256',b))].map(x=>x.toString(16).padStart(2,'0')).join('')
+  if(h!==expected)throw Error('digest')
+  return new Response(new Blob([b]).stream().pipeThrough(new DecompressionStream('gzip'))).json()
+ }
+ const valid=id=>/^[1-9][0-9]*$/.test(id)&&Number(id)<4294967295
+ try {
+  const [source,[from,to,keys,fields,edits]]=await Promise.all([read('data/open'+base+'.bin',baseSHA),read('data/diff'+n+'.bin',patchSHA)])
+  if(from!==base||to!==n||new Set(keys).size!==keys.length)throw Error('version')
+  for(const key of ['未確定','追補']){
+   const rows=source[key], [removed,changed]=edits[key]
+   if(!keys.includes(key)||Object.hasOwn(fields,key))throw Error('field')
+   for(const id of removed){
+    if(!valid(id)||!Object.hasOwn(rows,id)||Object.hasOwn(changed,id))throw Error('deletion')
+    delete rows[id]
+   }
+   for(const [id,v] of Object.entries(changed)){
+    if(!valid(id))throw Error('id')
+    rows[id]=v
+   }
+  }
+  return Object.fromEntries(keys.map(k=>{
+   if(!Object.hasOwn(fields,k)&&!Object.hasOwn(source,k))throw Error('key')
+   return [k,Object.hasOwn(fields,k)?fields[k]:source[k]]
+  }))
+ }catch(e){
+  return read('https://raw.githubusercontent.com/consulojichannel/-jp-houritu/'+pin+'/data/'+name+'.bin',fullSHA)
+ }
+}
+
 function load(n){
  if(!cache.has(n)){
- const job=fetch('data/'+n+'.bin').then(async r=>{
+ const job=n==='open161'?openSnapshot(n,{"n":161,"base":160,"baseSHA":"3353a42a4656c39124e99cd14a830655360fde73b9e70170eba817a0361fc559","patchSHA":"340ffa660da9e533493af3f67e851d9bf51ef00829976a2a5c7b9faa9370c4e9","fullSHA":"4fd38d7389941a482954c651f691af601641572e8e6a3421099b2e0d2948157c","pin":"f30d756755ad30e831074ca2205cbc3aeaee37e5"}):fetch('data/'+n+'.bin').then(async r=>{
  if(!r.ok)throw Error(n)
  let b=await r.arrayBuffer()
  return new Uint8Array(b)[0]===31?new Response(new Blob([b]).stream().pipeThrough(new DecompressionStream('gzip'))).json():JSON.parse(new TextDecoder().decode(b))
@@ -23,7 +59,7 @@ let evidence={}
 let openReasons={}
 function patched(d,z){
  const entry=d&&openReasons.未確定?.[Number(d.ID.slice(-6))]
- if(entry){const more=openReasons.追補?.[Number(d.ID.slice(-6))]?.追跡;if(more&&!entry[1].includes(more))d={...d,追加確認:'前次追補　'+more+'。 '+d.追加確認};const [test,need]=openReasons.方法と再開条件[entry[0]-1];d={...d,追加確認:'第160次の試行　'+test+' ／ 保留　'+entry[1]+' ／ 再開に必要な資料　'+need+'。 '+d.追加確認}}
+ if(entry){const more=openReasons.追補?.[Number(d.ID.slice(-6))]?.追跡;if(more&&!entry[1].includes(more))d={...d,追加確認:'前次追補　'+more+'。 '+d.追加確認};const [test,need]=openReasons.方法と再開条件[entry[0]-1];d={...d,追加確認:'第161次の試行　'+test+' ／ 保留　'+entry[1]+' ／ 再開に必要な資料　'+need+'。 '+d.追加確認}}
  const v=d&&evidence[Number(d.ID.slice(-6))];if(v&&!z)return {...d,追加確認:v.理由+'。適用時点は未確定。 '+d.追加確認,附則追跡:v};return z?{...d,...z,附則追跡:z.附則追跡||v,規則:z.方式,比較のみ:[],追加確認:(z.再構成?'初回は本則として抽出。'+z.再構成+' 起点の原文「'+(z.起点原文||z.根拠)+'」 ':'')+'確認したのは'+z.照合版+'の番号表です。適用時点や文意は未確定です。'+(z.掲載照合?' 掲載先の追跡（追加計上なし） '+z.掲載照合.理由:'')+(z.附則追跡?' ／ 個別資料の照合　'+z.附則追跡.根拠+' 個別の適用条件は未確定。':'')}:d}
 let Z,C,I,F,U,N,K,S,active,prior,tag='',tabs=[],saved=[],compare=false,serial=0
 const title=k=>C[k]?.title||'未特定',short=(s,n=20)=>s.length>n?s.slice(0,n)+'…':s
@@ -170,7 +206,7 @@ async function openNote(){
 }
 function fail(){$('notice').textContent='読込に失敗しました。接続とIDを確認し再読み込みしてください。'}
 window.addEventListener('unhandledrejection',fail)
-Promise.all(['catalog','register','findings','sweepindex','sweepnotes','round160web','notices','open160'].map(load)).then(([c,i,f,u,n,z,ev,why])=>{evidence=ev;openReasons=why;
+Promise.all(['catalog','register','findings','sweepindex','sweepnotes','round161web','notices','open161'].map(load)).then(([c,i,f,u,n,z,ev,why])=>{evidence=ev;openReasons=why;
  C=c.laws;I=i;F=f;U=u;N=n;K=i.keys;Z=z;applyFurther(U,Z,K);S=Object.keys(i.states);tabs=[id(674),id(535)]
  try{saved=JSON.parse(localStorage.getItem('law-notes1')||'[]').filter(valid)}catch{}
  $('special').innerHTML=[id(674),id(535),id(64617),...Object.keys(F.cases).map(k=>'case-'+k)].map(k=>link(k)).join('')
