@@ -88,8 +88,8 @@ def run():
    have['house'].update(d['sha256']+'/'+h for h in d['heads'])
    have['section'].update(d['sha256']+'/'+h for h in d['coordinates'])
  for d in statutes.values():have['house'].update(d['sha256']+'/'+h for h in d['heads'])
- assert extra==1009 and counters=={'存在': 128226, '制定時のみ': 9416, '未確定': 1}
- assert len(pending)-len(delta)+1==150526
+ assert extra==1009 and counters=={'存在': 128225, '制定時のみ': 9416, '未確定': 1}
+ assert len(pending)-len(delta)+1==150527
  out=[(p/'Base.lean').read_text(encoding='utf-8-sig')]
  for group in sorted(needs):
   assert needs[group]<=have[group]

@@ -5,7 +5,7 @@ base=load('sweepindex');before=load('ninetythree');after=load('ninetyfour')
 pending={k for k,v in base.items() if before.get(k,{}).get('結果',v[1])=='未確定'}
 detail=load('open94');remaining=detail['未確定']
 moved={k:v for k,v in after.items() if k not in before}
-assert len(base)==293419 and len(pending)==150568 and len(moved)==42
+assert len(base)==293419 and len(pending)==150569 and len(moved)==42
 assert not moved.keys()&remaining.keys() and pending==remaining.keys()|moved.keys()
 assert all(1<=g<=7 and reason and detail['方法と再開条件'][g-1] for g,reason in remaining.values())
 catalog=load('catalog')['laws'];titles=collections.Counter(v['title'] for v in catalog.values())

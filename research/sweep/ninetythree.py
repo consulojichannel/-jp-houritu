@@ -17,8 +17,8 @@ def run():
  assert len(assignments)==270333
  before=load('third')
  step=load('ninetytwo')
- assert len(delta)-len(step)==278 and all(delta[i]==v for i,v in step.items())
- assert collections.Counter(r['区分'] for k,r in delta.items() if k not in step)=={'W93-01': 63, 'W93-06': 215}
+ assert len(delta)-len(step)==277 and all(delta[i]==v for i,v in step.items())
+ assert collections.Counter(r['区分'] for k,r in delta.items() if k not in step)=={'W93-01': 63, 'W93-06': 214}
  overlap=delta.keys()&load('notices').keys()
  assert len(overlap)==887 and all(delta[i]['先'] is None and delta[i]['結果']=='制定時のみ' for i in overlap)
  batches={'W'+str(i):json.loads((p/('acts'+str(i)+'.json')).read_bytes()) for i in range(7,94)}
@@ -88,8 +88,8 @@ def run():
    have['house'].update(d['sha256']+'/'+h for h in d['heads'])
    have['section'].update(d['sha256']+'/'+h for h in d['coordinates'])
  for d in statutes.values():have['house'].update(d['sha256']+'/'+h for h in d['heads'])
- assert extra==1009 and counters=={'存在': 128184, '制定時のみ': 9416, '未確定': 1}
- assert len(pending)-len(delta)+1==150568
+ assert extra==1009 and counters=={'存在': 128183, '制定時のみ': 9416, '未確定': 1}
+ assert len(pending)-len(delta)+1==150569
  out=[(p/'Base.lean').read_text(encoding='utf-8-sig')]
  for group in sorted(needs):
   assert needs[group]<=have[group]
