@@ -51,7 +51,7 @@ def unpack_data(rev,key):
  if not re.fullmatch('[a-z0-9]+',key):raise ValueError('無効なデータ名')
  file=cache/rev/(key+'.bin')
  raw=file.read_bytes() if file.exists() else fetch('https://raw.githubusercontent.com/'+REPO+'/'+rev+'/data/'+file.name)
- if key=='block181' and hashlib.sha256(raw).hexdigest()!='fcd3ff6d3cad1feef472fc8e19a2acedc51034f356684225a130683800f86c03':raise ValueError('改正附則の照合記録が不一致')
+ if key=='block182' and hashlib.sha256(raw).hexdigest()!='19c7d27bae694506741db20df84f01727c26a2b73b587dde513e151156828558':raise ValueError('改正附則の照合記録が不一致')
  try:data=json.loads(gzip.decompress(raw))
  except Exception as e:raise ValueError('キャッシュ破損。--sync で再取得してください') from e
  if not file.exists():atomic(file,raw)
@@ -110,11 +110,11 @@ def detail(id):
    key='round180'
   note={"104937": "表の物理4列目は結合を反映すると論理6列目。", "104949": "表の物理4列目は結合を反映すると論理6列目。", "104961": "表の物理4列目は結合を反映すると論理6列目。", "105021": "表の物理4列目は結合を反映すると論理6列目。", "105371": "表の物理4列目は結合を反映すると論理6列目。", "105527": "表の物理3列目は結合を反映すると論理6列目。", "748269": "末尾の第3セルの縦結合が表を越えるため版面は未確認。参照位置は第1セル。", "748271": "末尾の第3セルの縦結合が表を越えるため版面は未確認。参照位置は第1セル。"}.get(str(j))
   if note:data={**data,'列注記':note}
-  if not later and j in reasons['未確定'] and j in {'494225', '494187', '494328', '494355', '494252', '494296', '494231', '494197', '494202', '494194', '494354', '494193', '494367', '494316', '494234', '494362', '494308', '494331', '494349', '494320', '494329', '494368', '494371', '494171', '494332', '494217', '494337', '494392', '494213', '494230', '494183', '494409', '494305', '494295', '494350', '494218', '494226', '494241', '494432', '494379', '494196', '494439', '494363', '494288', '494212'} and not data['先'] and data['結果']=='未確定':
-   try:proof=get('block181')[j]
+  if not later and j in reasons['未確定'] and j in {'494171','494183','494187','494193','494194','494196','494197','494202','494212','494213','494217','494218','494225','494226','494230','494231','494234','494241','494252','494288','494295','494296','494305','494308','494316','494320','494328','494329','494331','494332','494337','494349','494350','494354','494355','494362','494363','494367','494368','494371','494379','494392','494409','494432','494439','531198','531199','531200','531209','531212','531213','531221','531222','531223','531225'} and not data['先'] and data['結果']=='未確定':
+   try:proof=get('block182')[j]
    except (OSError,RuntimeError):proof=None  # Older snapshots lack this supplement.
    laws=get('catalog')['laws']
-   if proof and a==data['元'] and laws[a]['rev']==proof['元版'] and laws.get('329AC0000000115',{}).get('rev')==proof['掲載版']:
+   if proof and a==data['元'] and laws[a]['rev']==proof['元版'] and laws.get(proof['掲載版'][:15],{}).get('rev')==proof['掲載版']:
     if proof['ID']!=id or proof['元条']!=data['元条'] or proof['位置']!=int(data['位置']):raise ValueError('改正附則の元位置が不一致')
     data={**data,'改正附則補証':proof}
   target=data['先']
