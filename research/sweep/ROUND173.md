@@ -1,6 +1,6 @@
 ﻿# 法譜　第173次の再検査
 
-[第172次](ROUND172.md) ／ [累積差分](https://github.com/consulojichannel/-jp-houritu/blob/865897794c867f266ee7d603e79a8c845ff368c7/data/round173.bin) ／ [未確定](https://github.com/consulojichannel/-jp-houritu/blob/865897794c867f266ee7d603e79a8c845ff368c7/data/open173.bin) ／ [反例検査](audit173.py)
+[第172次](ROUND172.md) ／ [累積差分](https://github.com/consulojichannel/-jp-houritu/blob/f92468eb8a362776b861061bfe7c1fe0dad9e9d7/data/round173.bin) ／ [未確定](https://github.com/consulojichannel/-jp-houritu/blob/f92468eb8a362776b861061bfe7c1fe0dad9e9d7/data/open173.bin) ／ [反例検査](audit173.py)
 
 元260,046件のうち収録版113,054件、制定時限定4,997件、未確定141,995件（別管理373件を含む）。
 
