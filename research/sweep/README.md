@@ -1,4 +1,4 @@
-[第147次までの最新集計・検証手順](ROUND147.md)
+[第148次までの最新集計・検証手順](ROUND148.md)
 
 新規取得の一次資料は[e-Gov 法令API v2](https://laws.e-gov.go.jp/api/2/swagger-ui/)です。[公共データ利用規約第1.0版（PDL1.0）](https://www.digital.go.jp/resources/open_data/public_data_license_v1.0)に基づき加工しています。基準日2026年12月14日の現行9,003法令と未施行1,311版を別に管理します。附則は各版のXMLで出現順と改正法令番号を保持し、法令数には加えません。
 
