@@ -1,0 +1,189 @@
+{
+  "round": 272,
+  "status": "unpublished partial integration; only 452 accepted",
+  "counts": {
+    "original_ids": 260046,
+    "baseline_pending271": 135166,
+    "accepted_452": 19,
+    "pending272": 135147,
+    "held_453_454": 38
+  },
+  "column_counts": {
+    "452": {
+      "upper": 11,
+      "middle": 0,
+      "lower": 5,
+      "outside_body": 3
+    },
+    "453": {
+      "upper": 9,
+      "middle": 0,
+      "lower": 1,
+      "outside": 9,
+      "accepted": 0
+    },
+    "454": {
+      "generated_map": 1,
+      "generated_outside": 18,
+      "accepted": 0,
+      "held": 19
+    }
+  },
+  "source_api_versions": {
+    "452": {
+      "revision": "419CO0000000318_20261001_508CO0000000274",
+      "xml_sha256": "924d6bc799c222e56a801af9fe8a124e16a565e2d395298525e954803df60515"
+    },
+    "453": {
+      "revision": "426CO0000000269_20141125_000000000000000",
+      "xml_sha256": "8b0c5aa7cd9f8dddef20c1bd47406107216d79749c5fe0749609c0841210bc9d"
+    },
+    "454": {
+      "revision": "427CO0000000043_20230526_504CO0000000393",
+      "xml_sha256": "482a73b76283da029311086059271f00004559521eeaab61887fcb5b4e20fafb"
+    }
+  },
+  "sha256": {
+    "pending272": "11acd857af8c9e959916810c5406557322bbde14cbd8584b25d1983de7178813",
+    "open272": "9e702c6e12690ebddd839eb53aa37629ef0fa928083ecd0b80814906dc2918d9",
+    "ROUND272.md": "0696420782544f863e3a090052ef4f4f4d46d0115738b8a3476ad1d5e305c3dc",
+    "inputs": {
+      "shikou93\\review\\sweep\\pending271.tsv": "2ff54e0729b9fe5c8e26efbb30a0dd95e0226afa826ca7f5dc13026348c88e32",
+      "shikou93\\review\\release\\data\\open271.bin": "afc73b97aea68a35b8ea6c2fccc31da724bd9834cccab0d100246602642f7bcc",
+      "shikou93\\review\\egov_v2\\design452.md": "4ca0c2a4854f3ff3bba56d50d4073cbbe5774f66a0878d27f825ad8dff0358e8",
+      "shikou93\\review\\egov_v2\\map452.json": "812075fe92df08295751e50cd3d21d553db170bef99fcf1a0d64df9ab7780444",
+      "shikou93\\review\\egov_v2\\skip452.json": "ce5d788944419908f611234b051a1ad545cdcfbf96a154b30830c2a3462049d4",
+      "shikou93\\review\\egov_v2\\para452.json": "474340c2c6883244f0fa947805e8696a771a8042b586c7904bde5286fe94aaa0",
+      "shikou93\\review\\egov_v2\\headers452.json": "dd9b1ccdb1440fd9c13e7a574735d7b9b66b91c140577cd5a155709747b14d6f",
+      "shikou93\\review\\egov_v2\\local_ledger271\\outside_check271.md": "310ba62465052c6e4d5a123e57c33f8ce4314791f5d79b665a04652d2bd7626f",
+      "shikou93\\review\\egov_v2\\design453.md": "b92d3f14d62a81a2335e2b60e7fa258b167e9a9ada1049e121e318fb718f35b5",
+      "shikou93\\review\\egov_v2\\map453.json": "b1bc0b857cc304c925b742db96d1b81088efd096d135e2c78ee287b7d7623614",
+      "shikou93\\review\\egov_v2\\skip453.json": "83c73582e91bf841ff617d1739438cb90bad0e1390681338060c46817283cf71",
+      "shikou93\\review\\egov_v2\\para453.json": "1c49d4cc6fbf75e041ac17e46acc1c2ecdc42a05a641c8787ff3976cf15d7cfb",
+      "shikou93\\review\\egov_v2\\headers453.json": "9f2f3a2695b8a0988c748276eb8ef42d118e5a98ce55ccb9f88e56a73861a84d",
+      "shikou93\\review\\egov_v2\\design454.md": "429e30d31fc2f10c300aa474b401511b3655bc54eb9bc6981049f64a554b78a0",
+      "shikou93\\review\\egov_v2\\map454.json": "f406003d6cee019ea7dfddcd7e2cf597a00d49dd0366d96c296041a2deb4f1a4",
+      "shikou93\\review\\egov_v2\\skip454.json": "c8ba7c09a7553bee96b24f58c4d4cf66d0d942fa65349d478b9ef9ba08fcf13f",
+      "shikou93\\review\\egov_v2\\para454.json": "3664d289f0d2bbff175b2f55686f4177630af78eb88613bd4685c61180e90b94",
+      "shikou93\\review\\egov_v2\\headers454.json": "747ed496e014723c08d7ccb06a083de27ba7fc92dc416c2c3d1ad6c2b6c8f3fc",
+      "shikou93\\review\\egov_v2\\local_ledger271\\runlogs\\segment452-run01-generate.log": "d8a55148078a2f2f2c50e37d38b2999e40ab389a576f657df2e3092dab125e53",
+      "shikou93\\review\\egov_v2\\local_ledger271\\runlogs\\segment452-run02-compare.log": "3cf338711adf24c4693df34ee8108d1ca993e4175028949c58646104f2159900",
+      "shikou93\\review\\egov_v2\\local_ledger271\\runlogs\\segment453-run01-generate.log": "2c6f1e0609afe8088b183aa1935a3a726e655a922aafa10087d6bf5759ea222d",
+      "shikou93\\review\\egov_v2\\local_ledger271\\runlogs\\segment453-run02-compare.log": "31468182071e109be01b18627a0e780b08cf84195a5ff99b7ae28e2f0b8c9efc",
+      "shikou93\\review\\egov_v2\\local_ledger271\\runlogs\\segment454-run01-generate.log": "028e1a45cc04eaff1e034e201dc77c92f4fb821ba8164045d3e6b0c890525740",
+      "shikou93\\review\\egov_v2\\local_ledger271\\runlogs\\segment454-run02-compare.log": "fe09c148be130d85a3726657b2cb4a6b90ad046eff734c7249a8811b610779a5"
+    },
+    "outputs": {
+      "shikou93\\review\\egov_v2\\local_ledger272\\resolved452.tsv": "ad5e91baf13340946cdb3dc113b42631d16252b00511ba0c132dc27a7cb3e10a",
+      "shikou93\\review\\egov_v2\\local_ledger272\\held453_454.tsv": "47cd4e8d1f137c814d5686e3d6ad0cc11cc194710dab3b2e3bcb49624ff3047a"
+    }
+  },
+  "execution_metrics": {
+    "cache_limit_bytes": 25165824,
+    "whole_process_rss": "unmeasured; concurrent aggregate memory unmeasured",
+    "452": {
+      "generation": {
+        "table_index_hit": false,
+        "sqlite_hit_miss": [
+          0,
+          1
+        ],
+        "index_seconds": 26.7561,
+        "launcher_seconds": 28.5741,
+        "lru_peak_bytes": 5186292,
+        "lru_hits": 0,
+        "lru_misses": 2
+      },
+      "compare": {
+        "table_index_hit": true,
+        "sqlite_hit_miss": [
+          1,
+          1
+        ],
+        "index_seconds": 12.6608,
+        "launcher_seconds": 14.3882,
+        "lru_peak_bytes": 5186292,
+        "lru_hits": 0,
+        "lru_misses": 2,
+        "compare": true
+      }
+    },
+    "453": {
+      "generation": {
+        "table_index_hit": true,
+        "sqlite_hit_miss": [
+          0,
+          1
+        ],
+        "index_seconds": 12.2918,
+        "launcher_seconds": 13.5476,
+        "lru_peak_bytes": 4129641,
+        "lru_hits": 0,
+        "lru_misses": 2
+      },
+      "compare": {
+        "table_index_hit": true,
+        "sqlite_hit_miss": [
+          1,
+          1
+        ],
+        "index_seconds": 4.4982,
+        "launcher_seconds": 4.8944,
+        "lru_peak_bytes": 4129641,
+        "lru_hits": 0,
+        "lru_misses": 2,
+        "compare": true
+      }
+    },
+    "454": {
+      "generation": {
+        "table_index_hit": true,
+        "sqlite_hit_miss": [
+          0,
+          1
+        ],
+        "index_seconds": 4.362,
+        "launcher_seconds": 5.0616,
+        "lru_peak_bytes": 4118340,
+        "lru_hits": 0,
+        "lru_misses": 2
+      },
+      "compare": {
+        "table_index_hit": true,
+        "sqlite_hit_miss": [
+          1,
+          1
+        ],
+        "index_seconds": 5.7255,
+        "launcher_seconds": 6.4756,
+        "lru_peak_bytes": 4118340,
+        "lru_hits": 0,
+        "lru_misses": 2,
+        "compare": true,
+        "design_concordance": false
+      }
+    }
+  },
+  "generated_output_sha256": {
+    "shikou93\\review\\egov_v2\\map452.json": "812075fe92df08295751e50cd3d21d553db170bef99fcf1a0d64df9ab7780444",
+    "shikou93\\review\\egov_v2\\skip452.json": "ce5d788944419908f611234b051a1ad545cdcfbf96a154b30830c2a3462049d4",
+    "shikou93\\review\\egov_v2\\para452.json": "474340c2c6883244f0fa947805e8696a771a8042b586c7904bde5286fe94aaa0",
+    "shikou93\\review\\egov_v2\\headers452.json": "dd9b1ccdb1440fd9c13e7a574735d7b9b66b91c140577cd5a155709747b14d6f",
+    "shikou93\\review\\egov_v2\\map453.json": "b1bc0b857cc304c925b742db96d1b81088efd096d135e2c78ee287b7d7623614",
+    "shikou93\\review\\egov_v2\\skip453.json": "83c73582e91bf841ff617d1739438cb90bad0e1390681338060c46817283cf71",
+    "shikou93\\review\\egov_v2\\para453.json": "1c49d4cc6fbf75e041ac17e46acc1c2ecdc42a05a641c8787ff3976cf15d7cfb",
+    "shikou93\\review\\egov_v2\\headers453.json": "9f2f3a2695b8a0988c748276eb8ef42d118e5a98ce55ccb9f88e56a73861a84d",
+    "shikou93\\review\\egov_v2\\map454.json": "f406003d6cee019ea7dfddcd7e2cf597a00d49dd0366d96c296041a2deb4f1a4",
+    "shikou93\\review\\egov_v2\\skip454.json": "c8ba7c09a7553bee96b24f58c4d4cf66d0d942fa65349d478b9ef9ba08fcf13f",
+    "shikou93\\review\\egov_v2\\para454.json": "3664d289f0d2bbff175b2f55686f4177630af78eb88613bd4685c61180e90b94",
+    "shikou93\\review\\egov_v2\\headers454.json": "747ed496e014723c08d7ccb06a083de27ba7fc92dc416c2c3d1ad6c2b6c8f3fc"
+  },
+  "runlog_sha256": {
+    "shikou93\\review\\egov_v2\\local_ledger271\\runlogs\\segment452-run01-generate.log": "d8a55148078a2f2f2c50e37d38b2999e40ab389a576f657df2e3092dab125e53",
+    "shikou93\\review\\egov_v2\\local_ledger271\\runlogs\\segment452-run02-compare.log": "3cf338711adf24c4693df34ee8108d1ca993e4175028949c58646104f2159900",
+    "shikou93\\review\\egov_v2\\local_ledger271\\runlogs\\segment453-run01-generate.log": "2c6f1e0609afe8088b183aa1935a3a726e655a922aafa10087d6bf5759ea222d",
+    "shikou93\\review\\egov_v2\\local_ledger271\\runlogs\\segment453-run02-compare.log": "31468182071e109be01b18627a0e780b08cf84195a5ff99b7ae28e2f0b8c9efc",
+    "shikou93\\review\\egov_v2\\local_ledger271\\runlogs\\segment454-run01-generate.log": "028e1a45cc04eaff1e034e201dc77c92f4fb821ba8164045d3e6b0c890525740",
+    "shikou93\\review\\egov_v2\\local_ledger271\\runlogs\\segment454-run02-compare.log": "fe09c148be130d85a3726657b2cb4a6b90ad046eff734c7249a8811b610779a5"
+  }
+}
