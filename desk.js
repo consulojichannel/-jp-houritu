@@ -5,7 +5,7 @@ let amendmentRows={}
 function amendmentProof(d,displayID){
  const i=Number(d?.ID?.slice(-6)),r=amendmentRows[i]
  if(!r||i!==Number(displayID)||C[d.元]?.rev!==r.元版||C[r.掲載版.slice(0,15)]?.rev!==r.掲載版||!openReasons.未確定?.[i]||d.ID!==r.ID||d.先||d.結果!=='未確定'||Number(d.位置)!==r.位置||d.元条!==r.元条)return ''
- return '<details class="amend-proof" style="overflow-wrap:anywhere"><summary>改正法附則の掲載箇所を確認する（参照先は未確定）</summary>'+
+ return '<details class="amend-proof" style="overflow-wrap:anywhere"><summary>改正法附則の掲載箇所を確認する（'+(r.抄録?'抄録・':'')+'参照先は未確定）</summary>'+
  '<p>'+esc(C[r.掲載版.slice(0,15)].title)+'に収録された改正法附則との照合です。独立した改正法の版と適用時点は未確認です。</p>'+
  '<p>元の第'+esc(r.元条)+'条、位置 '+esc(r.位置)+'　'+esc(r.前後)+'</p>'+
  '<p>'+esc(r.改正番号)+'　'+esc(r.参照)+'（附則ブロック '+esc(r.附則位置)+'）</p>'+
@@ -53,10 +53,10 @@ async function openSnapshot(name, spec) {
 
 function load(n){
  if(!cache.has(n)){
- const job=n==='open253'?openSnapshot(n,{"n":253,"base":160,"baseSHA":"3353a42a4656c39124e99cd14a830655360fde73b9e70170eba817a0361fc559","patchSHA":"e57f398ddafeb8a08b1508df9da784c779751b1557b6982460889dcd977b2502","fullSHA":"9e2abcb34e1593b3ea8ebdb5a19af3563263d6c5a98cf2b29b2cd7eb36d4adb3","pin":"6053a37edc8b4e7b2e1136b862b9553abffe1fd2"}):fetch('data/'+n+'.bin').then(async r=>{
+ const job=n==='open254'?openSnapshot(n,{"n":254,"base":160,"baseSHA":"3353a42a4656c39124e99cd14a830655360fde73b9e70170eba817a0361fc559","patchSHA":"beb269e6984fa4c960caee7ab4c74041aaca8e85706d408b3c45c296b7546fb0","fullSHA":"cfb08dc8d3320f55667938b636ebcac0a98e6169a736159e3a06247b17d8ee7d","pin":"b95b342fe78ef81e81103ce34841576fed887667"}):fetch('data/'+n+'.bin').then(async r=>{
  if(!r.ok)throw Error(n)
  let b=await r.arrayBuffer()
-   if(n==='block182'&&Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',b)),x=>x.toString(16).padStart(2,'0')).join('')!=='19c7d27bae694506741db20df84f01727c26a2b73b587dde513e151156828558')throw Error('改正附則の照合記録が不一致')
+   if(n==='blockamendb'&&Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',b)),x=>x.toString(16).padStart(2,'0')).join('')!=='0a7c58851e02a850b5f629085b3b74e55d85639335b37472b410948689e22640')throw Error('改正附則の照合記録が不一致')
  return new Uint8Array(b)[0]===31?new Response(new Blob([b]).stream().pipeThrough(new DecompressionStream('gzip'))).json():JSON.parse(new TextDecoder().decode(b))
  })
  cache.set(n,job);job.catch(()=>cache.delete(n));if(cache.size>22)cache.delete(cache.keys().next().value)
@@ -71,7 +71,7 @@ let evidence={}
 let openReasons={}
 function patched(d,z){
  const entry=d&&openReasons.未確定?.[Number(d.ID.slice(-6))]
- if(entry){const more=openReasons.追補?.[Number(d.ID.slice(-6))]?.追跡;if(more&&!entry[1].includes(more))d={...d,追加確認:'前次追補　'+more+'。 '+d.追加確認};const [test,need]=openReasons.方法と再開条件[entry[0]-1];d={...d,追加確認:'第253次の試行　'+test+' ／ 保留　'+entry[1]+' ／ 再開に必要な資料　'+need+'。 '+d.追加確認}}
+ if(entry){const more=openReasons.追補?.[Number(d.ID.slice(-6))]?.追跡;if(more&&!entry[1].includes(more))d={...d,追加確認:'前次追補　'+more+'。 '+d.追加確認};const [test,need]=openReasons.方法と再開条件[entry[0]-1];d={...d,追加確認:'第254次の試行　'+test+' ／ 保留　'+entry[1]+' ／ 再開に必要な資料　'+need+'。 '+d.追加確認}}
  const v=d&&evidence[Number(d.ID.slice(-6))];if(v&&!z)return {...d,追加確認:v.理由+'。適用時点は未確定。 '+d.追加確認,附則追跡:v};return z?{...d,...z,附則追跡:z.附則追跡||v,規則:z.方式,比較のみ:[],追加確認:(z.再構成?'初回は本則として抽出。'+z.再構成+' 起点の原文「'+(z.起点原文||z.根拠)+'」 ':'')+'確認したのは'+z.照合版+'の番号表です。適用時点や文意は未確定です。'+(z.掲載照合?' 掲載先の追跡（追加計上なし） '+z.掲載照合.理由:'')+(z.附則追跡?' ／ 個別資料の照合　'+z.附則追跡.根拠+' 個別の適用条件は未確定。':'')}:d}
 let Z,C,I,F,U,N,K,S,active,prior,tag='',tabs=[],saved=[],compare=false,serial=0
 const title=k=>C[k]?.title||'未特定',short=(s,n=20)=>s.length>n?s.slice(0,n)+'…':s
@@ -219,7 +219,7 @@ async function openNote(){
 }
 function fail(){$('notice').textContent='読込に失敗しました。接続とIDを確認し再読み込みしてください。'}
 window.addEventListener('unhandledrejection',fail)
-Promise.all(['catalog','register','findings','sweepindex','sweepnotes','round253web','notices','open253'].map(load).concat(load('block182').then(rows=>{amendmentRows=rows}).catch(e=>console.warn('改正附則の補証を表示できません',e)))).then(([c,i,f,u,n,z,ev,why])=>{evidence=ev;openReasons=why;
+Promise.all(['catalog','register','findings','sweepindex','sweepnotes','round254web','notices','open254'].map(load).concat(load('blockamendb').then(rows=>{amendmentRows=rows}).catch(e=>console.warn('改正附則の補証を表示できません',e)))).then(([c,i,f,u,n,z,ev,why])=>{evidence=ev;openReasons=why;
  C=c.laws;I=i;F=f;U=u;N=n;K=i.keys;Z=z;applyFurther(U,Z,K);S=Object.keys(i.states);tabs=[id(674),id(535)]
  try{saved=JSON.parse(localStorage.getItem('law-notes1')||'[]').filter(valid)}catch{}
  $('special').innerHTML=[id(674),id(535),id(64617),...Object.keys(F.cases).map(k=>'case-'+k)].map(k=>link(k)).join('')
