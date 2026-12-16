@@ -1,0 +1,162 @@
+{
+  "counts": {
+    "accepted_new": 36,
+    "held455": 19,
+    "held457_repeat82": 2,
+    "original_ids": 260046,
+    "pending272": 135147,
+    "pending273": 135111
+  },
+  "formal_lean": {
+    "Round273.lean": "8391d1c6f86ea8794820a9942f3193dd6892ca9e61ea1682581ea0c9ff1a189e",
+    "exe_sha256": "6C452451091DE622EAD57BCB9E8677DCD20170716C58BEE54092D268EE8BC945",
+    "exit_code": 0,
+    "lean_version": "Lean (version 4.12.0, x86_64-w64-windows-gnu, commit dc2533473114, Release)",
+    "link_manifest_sha256": "6e8771df5bec0121588a2444b7d773e277e4eaa54aa67ca6cb51d1cc12935f85",
+    "package": "standard273_9ea2d028",
+    "round273.bin": "272c9c2f6ad1cc309dd2fadc495cf3e6986e3713baf401b5efeec52d09c0d98a",
+    "verified": true
+  },
+  "preflight_manifest_sha256": "0668479a4f75c59d65729b679c5b17e6672f28565335bdb9de42449b6384ac67",
+  "revision": 2,
+  "revision_history": {
+    "revision_1": {
+      "ROUND273.manifest.json": "08ca02bb0ef170b115c57441fc9accd51b7b784f072a044ec71ff5943b263f72",
+      "ROUND273.md": "c5630f8f1be4f2f1edbf8618b59b3ac1993c1172c0a334cd6bffa54c2af6e173",
+      "parent_ROUND272.manifest.json_rev1": "30bd2383003a7dac688f77e63f34de6605c75818207c01463d8dee1da4afb80b",
+      "parent_ROUND272.md_rev1": "8ef3d044f7e0e7a351ac1081f93392cab9f3b017c55b60400b71f35c8059c086",
+      "preserved_in": [
+        "standard273_9ea2d028/release/research/sweep/",
+        "egov_v2/local_ledger273/REPORT.md",
+        "egov_v2/item2_agy_task_6eb103715a65/round273_revision1/"
+      ]
+    }
+  },
+  "round": 273,
+  "segments": {
+    "455": {
+      "design_sha256": "28d19b93f66fcfff000b8fe65a6322f2d9ee19a1997eb32af47199fa924de875",
+      "expected_count": 19,
+      "expected_ids_sha256": "b35ba8b0fef2754f2e3108eb8b3048d1172175502c35c34e24402f17037ec7b2",
+      "headers_sha256": "9051309e94ceb8bc38f64b02335d05ae68cdbbe77e603d5fa82f29556a3ac97e",
+      "map_count": 19,
+      "map_sha256": "ea4d56771ab14422926b4bf8398a9a18eaa816d87364d5066ef646d1b4933c56",
+      "para_sha256": "f1ad765c00446d042dbf22445da9288cef9702dfbbb03e28ee774a1ef0ba2f56",
+      "skip_count": 0,
+      "skip_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+    },
+    "456": {
+      "design_sha256": "17054c5a313136aa4e99405141a152a08751d8c9832c346c033a25a7e515eec4",
+      "expected_count": 19,
+      "expected_ids_sha256": "6db777d4fcbadc122245d76e4c76fc53e2359700ca5a5eaae2685eb2ca987371",
+      "headers_sha256": "8b567715e04ecff94db76ded5c734e98e768c39aa6b1631176ec289ded99c789",
+      "map_count": 19,
+      "map_sha256": "5f58df2c34370e7a8b002ec0a6fdfeeaad918771b6e948a28dd254fe25460d57",
+      "para_sha256": "05afc387efac0af512abb6fa58483972c6b24a1efc9c6df23b183ecbcdc081ca",
+      "skip_count": 0,
+      "skip_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+    },
+    "457": {
+      "design_sha256": "ab0f2bd110a14e3ce99b9c61476ca61c2d77e5d97c2da2a16fddf5c0fd4e83ef",
+      "expected_count": 19,
+      "expected_ids_sha256": "a72d087ad7e66bd0e924b20a43ee74a86f138ef09f4fba936fd9a82d50c9d9ae",
+      "headers_sha256": "9dae2ed906405b8aefd8f12d9fe0ee1a1c4792ace4d5f40df34822265bcb1bf1",
+      "map_count": 17,
+      "map_sha256": "831718f8e54578413cebff5e20d7d1ea570d1b5e0d8934eb11e4b0369502755b",
+      "para_sha256": "6844fd851f753ce99ad6598f239e4fb13b88a72d9b446113e87d507dc1a1b9b8",
+      "skip_count": 2,
+      "skip_sha256": "2eddff7884a0b1c1505f6fb406af7f149c2483e01528c2a16bf03dd0f34308b8"
+    }
+  },
+  "sha256": {
+    "455_supplementary_evidence.md": "ad6f01b7e8d4bded3f9956e602b373e711b4a0a00c23fea7593ea948dbb3f631",
+    "ROUND273.md": "35d3e1b11a3c367867df2d0d2fa3722b7e3104998651604f0334670c0fe67dd3",
+    "Round273.lean": "8391d1c6f86ea8794820a9942f3193dd6892ca9e61ea1682581ea0c9ff1a189e",
+    "generation_manifest": "7d3eb2f3ef3626eda7631da0746b92acbb3a14a8ec950f9291496127fae73d47",
+    "held273": "2ee68a0e99992ffb5d30b2a2aafc7bb35fb74449c52dbeab6f444589ef45800e",
+    "local_REPORT.md": "c5630f8f1be4f2f1edbf8618b59b3ac1993c1172c0a334cd6bffa54c2af6e173",
+    "open273": "798712bb5695e388eb24b936017278e4db592dbf20f31891a45c10c676d940d0",
+    "parent_inputs_after": {
+      "ROUND272.manifest.json": "109903d1064d70b621df85a15344984e47b38f1397315c468fcbdcb2a0a315a2",
+      "ROUND272.md": "0696420782544f863e3a090052ef4f4f4d46d0115738b8a3476ad1d5e305c3dc",
+      "batch400.json": "e3a7b0c4dff0510d65941d0079cf0ba12314ef9ab5695c9814c695727454ab3a",
+      "design455.md": "28d19b93f66fcfff000b8fe65a6322f2d9ee19a1997eb32af47199fa924de875",
+      "design456.md": "17054c5a313136aa4e99405141a152a08751d8c9832c346c033a25a7e515eec4",
+      "design457.md": "ab0f2bd110a14e3ce99b9c61476ca61c2d77e5d97c2da2a16fddf5c0fd4e83ef",
+      "old_map273_wave225.json": "8ba0a8b70a1a448c586becfea7e16727a4b7aa3bd60e451b1fca905086b3339e",
+      "open272.bin": "9e702c6e12690ebddd839eb53aa37629ef0fa928083ecd0b80814906dc2918d9",
+      "pending272.tsv": "11acd857af8c9e959916810c5406557322bbde14cbd8584b25d1983de7178813",
+      "tables116.json": "a5240ea080d8c7427a9cae31ce499418e190a199e01ade954fac1ddacee59962"
+    },
+    "pending273": "c0b5b86fc98311755f6b236d7225039a8766ea23cbfee04453e1eebd7e69a46b",
+    "resolved273": "76fc114641ad21038f6372c40aa44527ec8ed20d4d53f8cd3857e4e50d3d9904",
+    "round273": "272c9c2f6ad1cc309dd2fadc495cf3e6986e3713baf401b5efeec52d09c0d98a",
+    "segment_outputs": {
+      "headers455.json": "9051309e94ceb8bc38f64b02335d05ae68cdbbe77e603d5fa82f29556a3ac97e",
+      "headers456.json": "8b567715e04ecff94db76ded5c734e98e768c39aa6b1631176ec289ded99c789",
+      "headers457.json": "9dae2ed906405b8aefd8f12d9fe0ee1a1c4792ace4d5f40df34822265bcb1bf1",
+      "map455.json": "ea4d56771ab14422926b4bf8398a9a18eaa816d87364d5066ef646d1b4933c56",
+      "map456.json": "5f58df2c34370e7a8b002ec0a6fdfeeaad918771b6e948a28dd254fe25460d57",
+      "map457.json": "831718f8e54578413cebff5e20d7d1ea570d1b5e0d8934eb11e4b0369502755b",
+      "para455.json": "f1ad765c00446d042dbf22445da9288cef9702dfbbb03e28ee774a1ef0ba2f56",
+      "para456.json": "05afc387efac0af512abb6fa58483972c6b24a1efc9c6df23b183ecbcdc081ca",
+      "para457.json": "6844fd851f753ce99ad6598f239e4fb13b88a72d9b446113e87d507dc1a1b9b8",
+      "skip455.json": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "skip456.json": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "skip457.json": "2eddff7884a0b1c1505f6fb406af7f149c2483e01528c2a16bf03dd0f34308b8"
+    }
+  },
+  "source_versions": {
+    "403AC0000000059": {
+      "api_xml_bytes": 231673,
+      "api_xml_sha256": "e332f4e85ab00ea3124b3ad148c8d57677853560d3e0830c5dce31e30dd045d0",
+      "canonical_xml_equal": true,
+      "exact_bytes_equal": false,
+      "legacy_xml_bytes": 231713,
+      "legacy_xml_sha256": "f4d29f63ee5df16ec46455c17372758010742b542b534ac20f81590f7ddf2e3b",
+      "revision": "403AC0000000059_20261120_508AC0000000029"
+    },
+    "427CO0000000343": {
+      "api_xml_bytes": 1411301,
+      "api_xml_sha256": "23f30bf8fa4d49f2cce0ae3eaa6f735da4f78241c6b6ecf823308d262a34e08a",
+      "canonical_xml_equal": true,
+      "exact_bytes_equal": false,
+      "legacy_xml_bytes": 1411341,
+      "legacy_xml_sha256": "f9d0fafd7f97b0a4e91b8a905a7b5bb5f53a6589b5bddd43b902811016f2cc0b",
+      "revision": "427CO0000000343_20261001_508CO0000000276"
+    },
+    "429AC0000000028": {
+      "api_xml_bytes": 259589,
+      "api_xml_sha256": "983a70b3b5989eaff0e1e568dc85feb29a443fa374bca0153e6a7a8200e6ffd1",
+      "canonical_xml_equal": true,
+      "exact_bytes_equal": false,
+      "legacy_xml_bytes": 259645,
+      "legacy_xml_sha256": "6e46cc714ac14719cd15788529ff73cdef2ae88ccc02cf8aad22b6ba524aa30b",
+      "revision": "429AC0000000028_20261001_507AC0000000087"
+    },
+    "501AC0000000057": {
+      "api_xml_bytes": 163282,
+      "api_xml_sha256": "caef9b655f0ee109e6cd33447db8212da7d0f32dcb4b9d561e9472f1c1d5c6f5",
+      "canonical_xml_equal": true,
+      "exact_bytes_equal": false,
+      "legacy_xml_bytes": 163338,
+      "legacy_xml_sha256": "bb391a1a2adb60e44b2372c1fdeed5cf0716cdc037090256c36c4b1ee30f647b",
+      "revision": "501AC0000000057_20251001_507AC0000000069"
+    }
+  },
+  "status": "unpublished local integration; formal Lean verified (standard273_9ea2d028); parent R272 rev2 synced",
+  "supplementary_455_followup": {
+    "adoption_changed": false,
+    "ids": [
+      "810754",
+      "810755",
+      "810761",
+      "810762",
+      "810768",
+      "810769"
+    ],
+    "readme_sha256": "8da7862eac2db9152198acb262993204cd3030d55410ac3cbab630c42323c0e1",
+    "rescan_performed": false,
+    "reverse_ledger_sha256": "6f32acb8e797016e974bf0bc0ed92412b2a7fe6fe9f9fcca2e6ad06b0f579dc6"
+  }
+}
