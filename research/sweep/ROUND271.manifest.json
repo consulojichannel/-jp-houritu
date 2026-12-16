@@ -1,0 +1,31 @@
+{
+  "round": 271,
+  "status": "fixed local input; unpublished",
+  "counts": {
+    "original_ids": 260046,
+    "captured_versions": 119826,
+    "enactment_only": 4997,
+    "resolved_this_round": 57,
+    "pending": 135166
+  },
+  "sha256": {
+    "source_pending270": "155063dddc2a43c13ac0cc7db27c8d4327c93d321bf8fce006199f3ad15eb457",
+    "pending271": "2ff54e0729b9fe5c8e26efbb30a0dd95e0226afa826ca7f5dc13026348c88e32",
+    "open270": "a7a34045173bb392b3c0838be01744641eea85fc6460ef82b5ca8c3eef57c19d",
+    "open271": "afc73b97aea68a35b8ea6c2fccc31da724bd9834cccab0d100246602642f7bcc",
+    "ROUND271.md": "663984f9dc96fce053eeeb70e562d3b5801721511f42b76df3b1a437864d1f52",
+    "inputs": {
+      "shikou93\\review\\sweep\\pending270.tsv": "155063dddc2a43c13ac0cc7db27c8d4327c93d321bf8fce006199f3ad15eb457",
+      "shikou93\\review\\release\\data\\open270.bin": "a7a34045173bb392b3c0838be01744641eea85fc6460ef82b5ca8c3eef57c19d",
+      "shikou93\\review\\egov_v2\\local_ledger271\\resolved271.tsv": "9378136bb33cbf2d7f8eabe9429e64b95ecc2aa30e8e9dd522960b061b45baf5",
+      "shikou93\\review\\egov_v2\\local_ledger271\\outside271.tsv": "cf113c7f78cc68d8968da25eff9d00351f399916a35a9b506ef379a3cde8e873",
+      "shikou93\\review\\egov_v2\\local_ledger271\\outside_check271.md": "310ba62465052c6e4d5a123e57c33f8ce4314791f5d79b665a04652d2bd7626f",
+      "shikou93\\review\\egov_v2\\design449.md": "5dd583c2e8673db672829e4080a63c73defe85cfda9d0776604eec7e9d5040ba",
+      "shikou93\\review\\egov_v2\\design450.md": "9de96f6d13d2eedeb85d1c129225bf7b3ff25cd6c825cd49111a936d2be5ac3d",
+      "shikou93\\review\\egov_v2\\design451.md": "38fad743775404b4c5d6a16ee8c7cbedf2e0e1f7bee3c58f00fb0e61afad82cb"
+    }
+  },
+  "open271_json_bytes": 18418216,
+  "open271_compressed_bytes": 1185424,
+  "lean_compiler": "unavailable; Round270.lean source-term correspondence checked by audit270 only"
+}
