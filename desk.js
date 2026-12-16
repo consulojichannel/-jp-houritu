@@ -53,7 +53,7 @@ async function openSnapshot(name, spec) {
 
 function load(n){
  if(!cache.has(n)){
- const job=n==='open235'?openSnapshot(n,{"n":235,"base":160,"baseSHA":"3353a42a4656c39124e99cd14a830655360fde73b9e70170eba817a0361fc559","patchSHA":"1257feeebcd572f84d769d01a083f6fbf510d18e4ff92821decc201425b27578","fullSHA":"d86d709a4094165d0abe933eb0553ca6994786b470822fe856ca855d14a56e72","pin":"0cb48cedbd41e891b8036e9c9318b1a67c081813"}):fetch('data/'+n+'.bin').then(async r=>{
+ const job=n==='open235'?openSnapshot(n,{"n":235,"base":160,"baseSHA":"3353a42a4656c39124e99cd14a830655360fde73b9e70170eba817a0361fc559","patchSHA":"1257feeebcd572f84d769d01a083f6fbf510d18e4ff92821decc201425b27578","fullSHA":"d86d709a4094165d0abe933eb0553ca6994786b470822fe856ca855d14a56e72","pin":"1f00f5549277cb5dc2ae6847b7a8415f94ad4bdc"}):fetch('data/'+n+'.bin').then(async r=>{
  if(!r.ok)throw Error(n)
  let b=await r.arrayBuffer()
    if(n==='block182'&&Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',b)),x=>x.toString(16).padStart(2,'0')).join('')!=='19c7d27bae694506741db20df84f01727c26a2b73b587dde513e151156828558')throw Error('改正附則の照合記録が不一致')

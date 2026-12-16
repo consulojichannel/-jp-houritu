@@ -1,8 +1,8 @@
 ﻿# 法譜　第235次の再検査
 
-[第234次](ROUND234.md) ／ [累積差分](https://github.com/consulojichannel/-jp-houritu/blob/0cb48cedbd41e891b8036e9c9318b1a67c081813/data/round235.bin) ／ [未確定](https://github.com/consulojichannel/-jp-houritu/blob/0cb48cedbd41e891b8036e9c9318b1a67c081813/data/open235.bin) ／ [反例検査](audit235.py)
+[第234次](ROUND234.md) ／ [累積差分](https://github.com/consulojichannel/-jp-houritu/blob/1f00f5549277cb5dc2ae6847b7a8415f94ad4bdc/data/round235.bin) ／ [未確定](https://github.com/consulojichannel/-jp-houritu/blob/1f00f5549277cb5dc2ae6847b7a8415f94ad4bdc/data/open235.bin) ／ [反例検査](audit235.py)
 
-元260,046件のうち収録版117,870件、制定時限定4,997件、未確定137,233件（別管理373件を含む）。前回の150,937行を維持した。個別適用は未判定。
+元260,046件のうち収録版117,870件、制定時限定4,997件、未確定137,179件（別管理373件を含む）。前回の150,937行を維持した。個別適用は未判定。
 
 [出典 e-Gov 法令API v2](https://laws.e-gov.go.jp/api/2/swagger-ui/)（PDL1.0）を加工。
 

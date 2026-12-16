@@ -90,7 +90,7 @@ async function openSnapshot(name, spec) {
 
 async function getPack(name){
  if(!cached.has(name)){
-  let p=name==='open235'?openSnapshot(name,{"n":235,"base":160,"baseSHA":"3353a42a4656c39124e99cd14a830655360fde73b9e70170eba817a0361fc559","patchSHA":"1257feeebcd572f84d769d01a083f6fbf510d18e4ff92821decc201425b27578","fullSHA":"d86d709a4094165d0abe933eb0553ca6994786b470822fe856ca855d14a56e72","pin":"0cb48cedbd41e891b8036e9c9318b1a67c081813"}):(async()=>{
+  let p=name==='open235'?openSnapshot(name,{"n":235,"base":160,"baseSHA":"3353a42a4656c39124e99cd14a830655360fde73b9e70170eba817a0361fc559","patchSHA":"1257feeebcd572f84d769d01a083f6fbf510d18e4ff92821decc201425b27578","fullSHA":"d86d709a4094165d0abe933eb0553ca6994786b470822fe856ca855d14a56e72","pin":"1f00f5549277cb5dc2ae6847b7a8415f94ad4bdc"}):(async()=>{
    let resp
    for(let attempt=0;attempt<3;attempt++){
     try{resp=await fetch(new URL('data/'+name+'.bin',document.baseURI));if(resp.ok)break}
