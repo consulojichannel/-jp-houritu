@@ -1,6 +1,6 @@
 ﻿# 法譜　第136次の再検査
 
-[第135次](ROUND135.md) ／ [累積差分](../../data/round136.bin) ／ [未確定](../../data/open136.bin) ／ [反例検査](audit136.py)
+[第135次](ROUND135.md) ／ [累積差分](../../data/round136.bin) ／ [未確定](https://github.com/consulojichannel/-jp-houritu/blob/f35bf58928ba90cdc2073129f544c76d43d40ac1/data/open136.bin) ／ [反例検査](audit136.py)
 
 元260,046件のうち収録版108,942件、制定時限定4,997件、未確定146,107件（別管理373件を含む）。
 
