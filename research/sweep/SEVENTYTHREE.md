@@ -6,4 +6,4 @@
 
 今回98件のうちAPIで元位置と参照先を再照合できたのは41件。残る57件は既存資料による検査でAPI照合待ち。累積検査はXML 33,788、構造35,091、制定資料1,022、区間1,129。Lean・元ID分割検査を通過。
 
-[検査コード](audit73.py) · [差分](../../data/seventythree.bin) · [未確定](https://github.com/consulojichannel/-jp-houritu/blob/98221ef84a4c7717df2b1943257a15018a88a367/data/open73.bin)
+[検査コード](audit73.py) · [差分](../../data/seventythree.bin) · [未確定](https://github.com/consulojichannel/-jp-houritu/blob/ea23dada02a73260e02825e4a192c82a67315364/data/open73.bin)
