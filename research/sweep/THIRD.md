@@ -1,6 +1,6 @@
 ﻿# 法譜　2026-12-14 同版での第3次照合
 
-[前回](RECHECK.md) ／ [ID検索](https://consulojichannel.github.io/-jp-houritu/research.html?sweep=1) ／ [機械台帳](https://github.com/consulojichannel/-jp-houritu/blob/f35bf58928ba90cdc2073129f544c76d43d40ac1/data/third.bin)
+[前回](RECHECK.md) ／ [ID検索](https://consulojichannel.github.io/-jp-houritu/research.html?sweep=1) ／ [機械台帳](https://github.com/consulojichannel/-jp-houritu/blob/98221ef84a4c7717df2b1943257a15018a88a367/data/third.bin)
 
 初版887,430行のうち未解決293,419行のみを追跡。初回5,251、A〜Cの4,725、D〜Iの13,110を除く270,333行を数値ID順で各班の偶奇に分割。T01〜06はD〜Iの偶数、T07〜12は奇数（0始まり）。元ID・法令・条・文字位置・前後・先条を照合。各班の対象数と採用数は順に 22391/1133、22285/962、22483/824、22637/962、22820/752、22552/946、22391/734、22284/917、22482/565、22637/997、22820/829、22551/667。
 
