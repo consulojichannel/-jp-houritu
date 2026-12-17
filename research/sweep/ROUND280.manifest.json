@@ -1,0 +1,424 @@
+{
+  "round": 280,
+  "status": "formal integration; Lean 4.12.0 dual-verified; ready for release publication",
+  "counts": {
+    "original_ids": 260046,
+    "pending279": 134624,
+    "accepted_new": 40,
+    "accepted_breakdown": {
+      "W280_491": 3,
+      "W280_496": 5,
+      "W280_503": 6,
+      "W280_509": 1,
+      "W280_512": 2,
+      "W280_515": 2,
+      "W280_526": 3,
+      "W280_527": 4,
+      "W280_538": 9,
+      "W280_541": 1,
+      "W280_542": 4
+    },
+    "held_total": 190,
+    "held_breakdown": {
+      "W280_491": [
+        "557992",
+        "557994",
+        "557998",
+        "557999",
+        "558000",
+        "558002",
+        "558004",
+        "558005",
+        "558006",
+        "558007",
+        "558008",
+        "558012",
+        "558014",
+        "558015"
+      ],
+      "W280_496": [
+        "87293",
+        "87294",
+        "87295",
+        "87296",
+        "87297",
+        "87301",
+        "87305",
+        "87306",
+        "87312",
+        "87314",
+        "87315"
+      ],
+      "W280_503": [
+        "510107",
+        "510108",
+        "510109",
+        "510110",
+        "510112",
+        "510114",
+        "510119",
+        "510120",
+        "510121",
+        "510122"
+      ],
+      "W280_505": [
+        "529992",
+        "529993",
+        "529994",
+        "529995",
+        "529996",
+        "529997",
+        "529999",
+        "530000",
+        "530001",
+        "530002",
+        "530003",
+        "530005",
+        "530006",
+        "530007",
+        "530008",
+        "530009"
+      ],
+      "W280_506": [
+        "529472",
+        "529486",
+        "529487",
+        "529488",
+        "529489",
+        "529490",
+        "529491",
+        "529494",
+        "529495",
+        "529496",
+        "529497",
+        "529499",
+        "529500",
+        "529501",
+        "529502",
+        "529503"
+      ],
+      "W280_507": [
+        "529600",
+        "529601",
+        "529602",
+        "529603",
+        "529604",
+        "529605",
+        "529607",
+        "529608",
+        "529609",
+        "529610",
+        "529611",
+        "529613",
+        "529614",
+        "529615",
+        "529616",
+        "529617"
+      ],
+      "W280_509": [
+        "848697",
+        "848698",
+        "848699",
+        "848702",
+        "848703",
+        "848704",
+        "848706",
+        "848707",
+        "848708",
+        "848710",
+        "848711",
+        "848712",
+        "848713",
+        "848714",
+        "848716"
+      ],
+      "W280_512": [
+        "190682",
+        "190683",
+        "190684",
+        "190694",
+        "190695",
+        "190697",
+        "190711",
+        "190728",
+        "190732",
+        "190735",
+        "190738",
+        "190742",
+        "190745"
+      ],
+      "W280_515": [
+        "331197",
+        "331199",
+        "331200",
+        "331201",
+        "331202",
+        "331204",
+        "331205",
+        "331206",
+        "331207",
+        "331209",
+        "331211",
+        "331212",
+        "331213"
+      ],
+      "W280_518": [
+        "529902",
+        "529903",
+        "529904",
+        "529905",
+        "529906",
+        "529907",
+        "529910",
+        "529911",
+        "529912",
+        "529913",
+        "529915",
+        "529916",
+        "529917",
+        "529918",
+        "529919"
+      ],
+      "W280_526": [
+        "682233",
+        "682234",
+        "682235",
+        "682236",
+        "682237",
+        "682239",
+        "682240",
+        "682243",
+        "682247",
+        "682248",
+        "682249",
+        "682250"
+      ],
+      "W280_527": [
+        "711962",
+        "711963",
+        "711964",
+        "711965",
+        "711967",
+        "711969",
+        "711970",
+        "711978",
+        "711979",
+        "711980",
+        "711981"
+      ],
+      "W280_538": [
+        "286887",
+        "286889",
+        "286894",
+        "286897",
+        "286903"
+      ],
+      "W280_541": [
+        "439436",
+        "439440",
+        "439442",
+        "439443",
+        "439444",
+        "439446",
+        "439448",
+        "439449",
+        "439450",
+        "439451",
+        "439452",
+        "439454",
+        "439455"
+      ],
+      "W280_542": [
+        "463443",
+        "463444",
+        "463445",
+        "463446",
+        "463448",
+        "463452",
+        "463453",
+        "463454",
+        "463457",
+        "463458"
+      ]
+    },
+    "held_categories": {
+      "complex_col0_cell": 1,
+      "leadin_marker": 20,
+      "outside_w280_col0_scope": 169
+    },
+    "group_counts": {
+      "W280-01": 40
+    },
+    "pending280": 134584,
+    "round280_total": 153585,
+    "round280_present": 144168,
+    "round280_enacted_only": 9416,
+    "round280_unconfirmed": 1
+  },
+  "formal_lean": {
+    "Round280.lean": "a667136e34fd59c3c78567e928d34c646514e33af3bc22b5498a038748c35d39",
+    "lean_bytes": 16031024,
+    "exe_sha256": "6c452451091de622ead57bcb9e8677dcd20170716c58bee54092d268ee8bc945",
+    "lean_version": "Lean (version 4.12.0, x86_64-w64-windows-gnu, commit dc2533473114, Release)",
+    "runs": [
+      {
+        "run": 1,
+        "exit_code": 0,
+        "elapsed_s": 3.048074,
+        "stdout_bytes": 0,
+        "stderr_bytes": 0
+      },
+      {
+        "run": 2,
+        "exit_code": 0,
+        "elapsed_s": 3.232995,
+        "stdout_bytes": 0,
+        "stderr_bytes": 0
+      }
+    ],
+    "needs_counts": {
+      "house": 1027,
+      "section": 1134,
+      "structure": 38810,
+      "xml": 35959
+    },
+    "verified": true
+  },
+  "upstream_bundle": {
+    "primary_run_sha256": "d759c8a5da14daf45afa6194a4a0b7af4dfd06672dc6e43523993ba423548905",
+    "independent_run_sha256": "e578a9f0e6d3f6170a8763154bdba5f1f3796aa761b99fc0f463974aa626fa66",
+    "compare_runs_status": "equivalent",
+    "compare_runs_mismatched": [],
+    "wave280_preflight_manifest_sha256": "558a5a3f337e18c151b4f7a3554969c02bc9066c57d88cd6d50657ae3d01863a",
+    "pre_integration_promotions_and_fixes": "added design491/496/503/505/506/507/509/512/515/518/526/527/538/541/542.md; registered 12 Wave 280 revisions in future_wave_preflight.py probes (2 existing entries extended, full-coverage guard kept)"
+  },
+  "sha256": {
+    "ROUND280.md": "06234abbec0f6776ada2471cd0734b1ddbf6c32f42f2d50c3e4d13d5497ca40c",
+    "Round280.lean": "a667136e34fd59c3c78567e928d34c646514e33af3bc22b5498a038748c35d39",
+    "open280": "a8bbfc9b1afb709161912ef27a93756fd1c870f7217a8e596093177d13a38377",
+    "pending280": "4ca0f99b5a5bfe2456dcfc219dc1687338de291301efd1677447baf558577e03",
+    "round280": "ed57a6e2077b65c49f854733d9c527c4543472d511b44698dac3fcafc9bc5ed6",
+    "round280heads": "0824e4f1f98ce0646d9ab4b11efd858470de58f6f34ea115add946f509cc7fa1",
+    "resolved280": "fa2239d4cab538c99c150f21f3ac2bcbb2b4c53754cc38cd8d6891385c815830",
+    "held280": "0580288195d6b7c8318af23d008febe606a6822890b2ee625d56cedb443be587",
+    "proof280": "3edb8925d3bcbd7c73714fd15b8d6fa8e61f9dc538f6293e6bf04ce4a188a8dc",
+    "parent_inputs": {
+      "open279.bin": "e36964e192ea21806e54ffb0f5183a82dca07c8afa8ea04a247202cb449a5bbd",
+      "pending279.tsv": "ec9eb7d816013303e1c307b83e1033b5ff68543d0b35446eff569864ad95807c",
+      "round279.bin": "ec8f22987ab0ab5220f1f73c9e6f20eecdaf05c7a27629aeacbaa1b74de2db5d",
+      "round279heads.bin": "9466c78b03a1b3b1b73d2d369c5faf6ffe1c0bc8ed83299756c163cb0cd90046",
+      "ROUND279.manifest.json": "b9c5b62ff531bf272f0eaf27ac43e72062af79cde4be8d42ca4c26fc29fb3bfb",
+      "ROUND279.md": "11ad9796acb570a7a9f29abbc3088c44f67b77dc1baa1b49c121404833d6bf61"
+    }
+  },
+  "source_versions": {
+    "325AC1000000100": {
+      "api_xml_bytes": 2109898,
+      "api_xml_sha256": "70664efb8a9eb0852e683a0522c2fc82fff59aa4a52c8d0cd51511bdde428eb4",
+      "canonical_xml_equal": true,
+      "exact_bytes_equal": false,
+      "legacy_xml_bytes": 2109954,
+      "legacy_xml_sha256": "e21155ca26c0f12918ceeceb9836703bee25d27cfd7d3553469f043262d292d9",
+      "revision": "325AC1000000100_20260903_508AC0000000027"
+    },
+    "332AC0000000026": {
+      "api_xml_bytes": 14474767,
+      "api_xml_sha256": "47bd965938169da27b968269b652337e851ec89c687223c0b4d0de501c4ccca2",
+      "canonical_xml_equal": true,
+      "exact_bytes_equal": false,
+      "legacy_xml_bytes": 14474807,
+      "legacy_xml_sha256": "bf2aec03af0a4418e6ffc40899d896e1ecaf31b0a272a0c33f7968fa8b462366",
+      "revision": "332AC0000000026_20261201_508AC0000000012"
+    },
+    "337CO0000000352": {
+      "api_xml_bytes": 2102856,
+      "api_xml_sha256": "4cd7cd6e31d89490df5cf8452402a7fe3d57b23de1368a01fc2fe34b4d78cc55",
+      "canonical_xml_equal": true,
+      "exact_bytes_equal": false,
+      "legacy_xml_bytes": 2102912,
+      "legacy_xml_sha256": "dfbc81be361784e6c99447cd2f77174c8d739c4d476ac0b2f2e9cfadeda14706",
+      "revision": "337CO0000000352_20261001_508CO0000000311"
+    },
+    "342AC0000000081": {
+      "api_xml_bytes": 1408735,
+      "api_xml_sha256": "ee11aa552064e3698fe836bef9de23350e5a217df1066c457ad1566c8f9bb371",
+      "canonical_xml_equal": true,
+      "exact_bytes_equal": false,
+      "legacy_xml_bytes": 1408791,
+      "legacy_xml_sha256": "11201e5a626662a1076c3436acac46e0ffa28146b7d2a501b79c758dd70908d2",
+      "revision": "342AC0000000081_20261024_508AC0000000066"
+    },
+    "359AC0000000086": {
+      "api_xml_bytes": 1076881,
+      "api_xml_sha256": "a491d18d2863e4d94ba8f07c8843c068fa314d2e1fbc00e073bc8870ed478bd8",
+      "canonical_xml_equal": true,
+      "exact_bytes_equal": false,
+      "legacy_xml_bytes": 1076937,
+      "legacy_xml_sha256": "538dcaef921ab54b331d55fd1e4c909a865f3956f148508893f4b434b3290482",
+      "revision": "359AC0000000086_20260527_507AC0000000046"
+    },
+    "401AC0000000083": {
+      "api_xml_bytes": 366787,
+      "api_xml_sha256": "efb9c087e1a1e3f91b7106dcd76f55afd24d337d1c544891ee2b08342c7d013c",
+      "canonical_xml_equal": true,
+      "exact_bytes_equal": false,
+      "legacy_xml_bytes": 366843,
+      "legacy_xml_sha256": "1626f758dfa4570ac555aaf5858ffc7ae5fe6cfc8a4179fdec7dfe3c508a3bb3",
+      "revision": "401AC0000000083_20260521_505AC0000000063"
+    },
+    "407M50000200040": {
+      "api_xml_bytes": 130733,
+      "api_xml_sha256": "a49a4c2d59b4d0d50b7d374f5f9794a123b62ffbef6fd4bc090df7855a5bc702",
+      "canonical_xml_equal": true,
+      "exact_bytes_equal": false,
+      "legacy_xml_bytes": 130789,
+      "legacy_xml_sha256": "5918e42b7361eacb6cbe90c14d1e0b2406c05679ccc326e116556954776cb25d",
+      "revision": "407M50000200040_20231228_505M60000200067"
+    },
+    "409AC0000000123": {
+      "api_xml_bytes": 1791008,
+      "api_xml_sha256": "0c9401160401da82c599754e0bb2038974e0d3eb1a31ae6704e73950cce4e906",
+      "canonical_xml_equal": true,
+      "exact_bytes_equal": false,
+      "legacy_xml_bytes": 1791064,
+      "legacy_xml_sha256": "ed39e8eab659a53f71ff5115c63f8dc6cb924842f031902a9d4615f4282ed1c4",
+      "revision": "409AC0000000123_20261001_507AC0000000087"
+    },
+    "411AC0000000081": {
+      "api_xml_bytes": 308487,
+      "api_xml_sha256": "22828937e64b1978f679863e3e939ae0f801050a247a92e2d03d1867c562f2a2",
+      "canonical_xml_equal": true,
+      "exact_bytes_equal": false,
+      "legacy_xml_bytes": 308543,
+      "legacy_xml_sha256": "f035900997ef01a3797b6e84b026b589a952999fda2d6d6c138022064d72c3d0",
+      "revision": "411AC0000000081_20250601_504AC0000000068"
+    },
+    "417M60000200019": {
+      "api_xml_bytes": 82572,
+      "api_xml_sha256": "01ce87451b582a1ad220f1c3201420fd0411672dd24812dff6f56d260de91b43",
+      "canonical_xml_equal": true,
+      "exact_bytes_equal": false,
+      "legacy_xml_bytes": 82628,
+      "legacy_xml_sha256": "24afe4988c525fe976e6bcd6086b4065631301ddbaa9c555a5618988de347e1f",
+      "revision": "417M60000200019_20230929_505M60000200048"
+    },
+    "419AC1000000051": {
+      "api_xml_bytes": 358396,
+      "api_xml_sha256": "059dd50109fd8ebf65c86a75ee1ffbf34087e72d7d2957897887df02c2e3d499",
+      "canonical_xml_equal": true,
+      "exact_bytes_equal": false,
+      "legacy_xml_bytes": 358452,
+      "legacy_xml_sha256": "5ffeb23d3c098ed16ace9b69d02eba080c9cb00eb40b222f5546d3715c2bc96e",
+      "revision": "419AC1000000051_20261031_508AC1000000073"
+    },
+    "502AC1000000078": {
+      "api_xml_bytes": 395035,
+      "api_xml_sha256": "61c483ca276161f5b36ed753bdd7cfc405e616ae0258a0d46cdc23d6a4f58fd1",
+      "canonical_xml_equal": true,
+      "exact_bytes_equal": false,
+      "legacy_xml_bytes": 395091,
+      "legacy_xml_sha256": "ed25415e13b2fcd23af0fe99a9810a0db950a98e7584b0d2de5fac187d48b8f7",
+      "revision": "502AC1000000078_20251001_504AC0000000104"
+    }
+  }
+}
