@@ -1,6 +1,6 @@
 ﻿# 法譜　第233次の再検査
 
-[第232次](ROUND232.md) ／ [累積差分](https://github.com/consulojichannel/-jp-houritu/blob/fd77fa5fded20e4fcede4b2b6617d5124ee46291/data/round233.bin) ／ [未確定](https://github.com/consulojichannel/-jp-houritu/blob/fd77fa5fded20e4fcede4b2b6617d5124ee46291/data/open233.bin) ／ [反例検査](audit233.py)
+[第232次](ROUND232.md) ／ [累積差分](https://github.com/consulojichannel/-jp-houritu/blob/34897ddf6a695b37168b71580a147198faa2d093/data/round233.bin) ／ [未確定](https://github.com/consulojichannel/-jp-houritu/blob/34897ddf6a695b37168b71580a147198faa2d093/data/open233.bin) ／ [反例検査](audit233.py)
 
 元260,046件のうち収録版117,735件、制定時限定4,997件、未確定137,314件（別管理373件を含む）。前回の150,799行を維持した。個別適用は未判定。
 
