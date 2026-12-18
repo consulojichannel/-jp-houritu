@@ -1,6 +1,6 @@
 # 法譜　第272次（限定統合・未公開）
 
-[前次の未確定スナップショット](../../data/open271.bin) ／ [累積差分](https://github.com/consulojichannel/-jp-houritu/blob/384b4930a3e1400730ca4ea6e32bc65a25213d1c/data/round272.bin) ／ [今回の未確定スナップショット](https://github.com/consulojichannel/-jp-houritu/blob/384b4930a3e1400730ca4ea6e32bc65a25213d1c/data/open272.bin) ／ [採用19件](../../../egov_v2/local_ledger272/resolved452.tsv) ／ [保留38件](../../../egov_v2/local_ledger272/held453_454.tsv)
+[前次の未確定スナップショット](../../data/open271.bin) ／ [累積差分](https://github.com/consulojichannel/-jp-houritu/blob/6a2bc8bff4ba9eeb5636703a92f6388bcc6b518f/data/round272.bin) ／ [今回の未確定スナップショット](https://github.com/consulojichannel/-jp-houritu/blob/6a2bc8bff4ba9eeb5636703a92f6388bcc6b518f/data/open272.bin) ／ [採用19件](../../../egov_v2/local_ledger272/resolved452.tsv) ／ [保留38件](../../../egov_v2/local_ledger272/held453_454.tsv)
 
 ## 件数と保全
 
