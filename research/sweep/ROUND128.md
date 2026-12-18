@@ -1,6 +1,6 @@
 ﻿# 法譜　第128次の再検査
 
-[第127次](ROUND127.md) ／ [累積差分](../../data/round128.bin) ／ [未確定](https://github.com/consulojichannel/-jp-houritu/blob/34897ddf6a695b37168b71580a147198faa2d093/data/open128.bin) ／ [反例検査](audit128.py)
+[第127次](ROUND127.md) ／ [累積差分](../../data/round128.bin) ／ [未確定](https://github.com/consulojichannel/-jp-houritu/blob/27b40234c761e2766717081dc93861fd7cfa873a/data/open128.bin) ／ [反例検査](audit128.py)
 
 元260,046件のうち収録版108,205件、制定時限定4,997件、未確定146,844件（別管理373件を含む）。
 
