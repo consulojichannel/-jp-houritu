@@ -1,6 +1,6 @@
 ﻿# 法譜　第107次の再検査
 
-[第106次](ROUND106.md) ／ [累積差分](../../data/round107.bin) ／ [未確定](https://github.com/consulojichannel/-jp-houritu/blob/b8481fbbf179e48f5e6672cdc37b08fceebb3f63/data/open107.bin) ／ [反例検査](audit107.py)
+[第106次](ROUND106.md) ／ [累積差分](../../data/round107.bin) ／ [未確定](https://github.com/consulojichannel/-jp-houritu/blob/130fbd27bb1399679502ec04f34b418551203378/data/open107.bin) ／ [反例検査](audit107.py)
 
 元260,046件のうち収録版105,114件、制定時限定4,997件、未確定149,935件（別管理373件を含む）。
 
