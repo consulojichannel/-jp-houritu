@@ -1,6 +1,6 @@
 # 法譜　第45次の再検査
 
-[第44次](FORTYFOUR.md) ／ [調査室](https://consulojichannel.github.io/-jp-houritu/research.html?sweep=1) ／ [累積差分](../../data/fortyfive.bin) ／ [残件と追補](https://github.com/consulojichannel/-jp-houritu/blob/1b29570820ff06280b4abd3f43fd3c31aa5af0ed/data/open45.bin) ／ [反例検査](audit45.py)
+[第44次](FORTYFOUR.md) ／ [調査室](https://consulojichannel.github.io/-jp-houritu/research.html?sweep=1) ／ [累積差分](../../data/fortyfive.bin) ／ [残件と追補](https://github.com/consulojichannel/-jp-houritu/blob/1832b2f4744272a7cfc71d82fa1c8501c77aff09/data/open45.bin) ／ [反例検査](audit45.py)
 
 2026-12-14固定887,430行のうち初回未解決293,419行を追跡。収録先117,847（存在117,818、削除7、不存在候補11、資料・範囲保留11）、制定時のみ8,817、未確定166,755。後二者の収録先IDは空。前次167,182から区画順に146、102、53、42、11、73、0の計427を分離。収録版427と制定時0を区別した。
 
