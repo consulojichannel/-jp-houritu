@@ -1,6 +1,6 @@
 # 法譜　第271次（固定入力・未公開）
 
-[第270次](ROUND270.md) ／ [累積差分](https://github.com/consulojichannel/-jp-houritu/blob/27b40234c761e2766717081dc93861fd7cfa873a/data/round271.bin) ／ [未確定スナップショット](https://github.com/consulojichannel/-jp-houritu/blob/27b40234c761e2766717081dc93861fd7cfa873a/data/open271.bin)
+[第270次](ROUND270.md) ／ [累積差分](https://github.com/consulojichannel/-jp-houritu/blob/500e7c0338a0f734d467ed5831cd07f4e1644b58/data/round271.bin) ／ [未確定スナップショット](https://github.com/consulojichannel/-jp-houritu/blob/500e7c0338a0f734d467ed5831cd07f4e1644b58/data/open271.bin)
 
 ## ID保全
 
