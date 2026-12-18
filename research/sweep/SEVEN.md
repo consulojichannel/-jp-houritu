@@ -1,6 +1,6 @@
 ﻿# 法譜　第7次の原文・版と保留根拠の照合
 
-[前段](SIX.md) ／ [調査室](https://consulojichannel.github.io/-jp-houritu/research.html?sweep=1) ／ [累積差分](https://github.com/consulojichannel/-jp-houritu/blob/30fcb7c4f643347fce2e1e562e5bb297c29646da/data/seven.bin) ／ [残件と再開条件](https://github.com/consulojichannel/-jp-houritu/blob/30fcb7c4f643347fce2e1e562e5bb297c29646da/data/open7.bin) ／ [追加制定資料](acts7.json) ／ [反例検査](audit7.py)
+[前段](SIX.md) ／ [調査室](https://consulojichannel.github.io/-jp-houritu/research.html?sweep=1) ／ [累積差分](https://github.com/consulojichannel/-jp-houritu/blob/384b4930a3e1400730ca4ea6e32bc65a25213d1c/data/seven.bin) ／ [残件と再開条件](https://github.com/consulojichannel/-jp-houritu/blob/384b4930a3e1400730ca4ea6e32bc65a25213d1c/data/open7.bin) ／ [追加制定資料](acts7.json) ／ [反例検査](audit7.py)
 
 2026-12-14の固定した887,430行のうち初版未解決293,419行。累計で収録先60,773（存在60,744、削除7、不存在候補11、資料・範囲保留11）。制定時のみ5,565の先IDは空欄。未確定227,081。両者の合計232,646は収録版の先IDなし。
 

@@ -1,6 +1,6 @@
 ﻿# 法譜　第80次の再検査
 
-[第79次](SEVENTYNINE.md) ／ [累積差分](../../data/eighty.bin) ／ [未確定](https://github.com/consulojichannel/-jp-houritu/blob/30fcb7c4f643347fce2e1e562e5bb297c29646da/data/open80.bin) ／ [反例検査](audit80.py)
+[第79次](SEVENTYNINE.md) ／ [累積差分](../../data/eighty.bin) ／ [未確定](https://github.com/consulojichannel/-jp-houritu/blob/384b4930a3e1400730ca4ea6e32bc65a25213d1c/data/open80.bin) ／ [反例検査](audit80.py)
 
 元260,046件の内訳は収録版102,588件、制定時限定4,997件、未確定152,461件（別管理373件を含む）。今回、収録版で136件の参照先を確認した。個別適用は未判定。
 
