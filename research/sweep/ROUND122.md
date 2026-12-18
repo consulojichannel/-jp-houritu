@@ -1,6 +1,6 @@
 ﻿# 法譜　第122次の再検査
 
-[第121次](ROUND121.md) ／ [累積差分](../../data/round122.bin) ／ [未確定](https://github.com/consulojichannel/-jp-houritu/blob/c4407152d245230f32b97b48b543fb00becd0bcc/data/open122.bin) ／ [反例検査](audit122.py)
+[第121次](ROUND121.md) ／ [累積差分](../../data/round122.bin) ／ [未確定](https://github.com/consulojichannel/-jp-houritu/blob/24588d0dfdf8ce1e03f8af100266e768763b8a7d/data/open122.bin) ／ [反例検査](audit122.py)
 
 元260,046件のうち収録版106,971件、制定時限定4,997件、未確定148,078件（別管理373件を含む）。
 
