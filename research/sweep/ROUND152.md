@@ -1,6 +1,6 @@
 ﻿# 法譜　第152次の再検査
 
-[第151次](ROUND151.md) ／ [累積差分](../../data/round152.bin) ／ [未確定](https://github.com/consulojichannel/-jp-houritu/blob/4e1733a016722cdd39bf18d82fe1363d89928cd8/data/open152.bin) ／ [反例検査](audit152.py)
+[第151次](ROUND151.md) ／ [累積差分](../../data/round152.bin) ／ [未確定](https://github.com/consulojichannel/-jp-houritu/blob/359d57096f1cfc56054f23f890c1cb63c5062d56/data/open152.bin) ／ [反例検査](audit152.py)
 
 元260,046件のうち収録版110,213件、制定時限定4,997件、未確定144,836件（別管理373件を含む）。
 

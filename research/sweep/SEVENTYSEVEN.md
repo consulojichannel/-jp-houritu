@@ -1,6 +1,6 @@
 ﻿# 法譜　第77次の再検査
 
-[第76次](SEVENTYSIX.md) ／ [累積差分](../../data/seventyseven.bin) ／ [未確定](https://github.com/consulojichannel/-jp-houritu/blob/4e1733a016722cdd39bf18d82fe1363d89928cd8/data/open77.bin) ／ [反例検査](audit77.py)
+[第76次](SEVENTYSIX.md) ／ [累積差分](../../data/seventyseven.bin) ／ [未確定](https://github.com/consulojichannel/-jp-houritu/blob/359d57096f1cfc56054f23f890c1cb63c5062d56/data/open77.bin) ／ [反例検査](audit77.py)
 
 元260,046件の内訳は収録版102,234件、制定時限定4,997件、未確定152,815件（別管理373件を含む）。今回は収録版で77件の参照先を確認。個別適用は未判定。
 
