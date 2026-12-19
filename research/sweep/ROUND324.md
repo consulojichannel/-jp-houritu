@@ -1,0 +1,53 @@
+# Round 324 formal integration
+
+[前次の未確定スナップショット](../../data/open323.bin) ／ [累積差分](../../data/round324.bin) ／ [今回の未確定スナップショット](../../data/open324.bin)
+
+Formal Lean 4.12.0 proof verified (`Round324.lean` SHA-256 `1d7f3d593b329e03ec0343cd8ad2f50ae40cd388dd153f3edfbfe68826761df1`, `round324.bin` SHA-256 `8823e33850a7036bb83b3661d33e724451880bb24d503ec313769d8d483c8c5e`, `open324.bin` SHA-256 `a5c5ffef9a74c145d00e4f945b26ca0903c069fc3e2960668736c11cbcae9235`, `round324heads.bin` SHA-256 `8ece2b9f87b61660b4f93d940565fb6d573dbab66700f9ca9df916ef0cdf3198`, independent 2-run exit code 0). Parent inputs match R323 published state (`pending323.tsv` `82ac42a05b4e30437698bf7191f5cbda4097ee8ac2b1c6bfd98b0d53b74d1529`, `open323.bin` `d41af197ad5f25534f7ff8559f9e385ebf629f704cb436575c724d3dad8740ef`, `round323.bin` `897595bcafd7fd03fb807d8245038d076048c21f65d1b9ab9ca05d847ba66dfb`). Round 324 confirms **1,065** citations, the largest single round so far: a **4-wave union** of the third-pass `w317_rewave43_batch_plan.json` series W317..W359 [43 waves, 11,380 citations] -- **W327** (258/1), **W328** (277/1), **W329** (269/4), **W330** (261/5) -- 33 source laws (citations by source kind: 府省令 176, 政令 207, 法律 682) -> 118 union pinned current revisions (all `sources.sqlite` matched=1; the R321 EC#10 exemption is not used); 1,076 citations (T1 108 / T2 968), all MainProvision; upstream audits 0915 248, 0950 249, 1025 502, 1135 77. It integrates **1,065** unconditional primary-source confirmed citations (419 same-law + 646 cross-law; reducing remaining unconfirmed to **123,686**, below 124,000 for the first time) from 33 formal designs (`design2869.md`..`design2901.md`, 0 audit-only designs; 33 adopting source laws -> 114 adopted destination laws): 396 `p3r_self`, 387 `p3r_dou`, 94 `p3r_abbrev`, 80 `p3r_title`, 44 `ch6_pinned_official_title_conj`, 19 `ch5_ctx_def_abbrev`, 19 `self_prose`, 9 `ch3b_same_sent_pinned_title_douhou_conj`, 8 `ch3b_same_sent_pinned_title_douhou`, 4 `table_self_col0`, 3 `ch2_conj_chain_explicit`, 2 `ch3_same_sent_douhou`. Tier 1 rows (108, no upstream module proof) are confirmed by the native production channels AND-gated by the port proof; Tier 2 rows (957 of 968) are confirmed by the unchanged **R319 T2 channel stage** (stage code byte-identical to R319..R323; the T2 port manifest is the R323 manifest + the 56-law W327-W330 revision extension; the W327 [18] / W328 [23] / W329 [41] / W330 [27] title pins already existed): each track independently re-derives the chain head with its own port resolver, requires the sealed EC#1..#117 guard stack + EC#118 to be clean on its own XML/body/position, releases the module codes only then, and re-runs every downstream native guard on the port-derived chain (port families of the 1,065: SELF 419 / DOU 406 / TITLE 127 / ABBREV 113). Strictly held: **11** rows -- EC#118 `ec118_self_scope_head_external_law` **5** (the 1350 `m3c 17` rows: 医療法第七十条の十六 `043080` [chain head 一般社団法人及び一般財団法人に関する法律], 事業性融資の推進等に関する法律第二百二十三条 `871701`/`871702`/`871705`/`871709` [chain head 不動産登記法]; T2 port quarantine, primary-XML audited by the prep), EC#76 `ec76_conj_chain_upper_narabini_switch` **3** (関税法施行令第六十二条の十六 `166223`, 海洋汚染等及び海上災害の防止に関する法律施行規則第十二条の十四の十七 `367891`/`367893`) and `ec76_conj_chain_ext_law_paren` **3** (銀行法第五十七条の六 `418833`/`418834`/`418835`) (SELF port proof clean, post-release phase-3 fires on the port chain) -- exactly as the W327-W330 prep predicted (the R321 EC#29 hold-direction rule fired 0 times). All 11 stay in pending324 with resolution=null. Both tracks reproduce the prep ledger 1,065/11 exactly (IDs, destinations, families, target SHA-256), the resolution logs, T2 port findings (1,076/1,076) and all 132 outputs are byte-identical to the sealed W327-W330 prep production replica, and the R324 code reproduces the sealed R323 W323-W326 bundle (1,000/12), R322 W322 bundle (214/3), R321 W321 bundle (275/7), R320 W320 bundle (204/1), R319 W319 bundle (312/1), R318 W318 bundle (155/0), R317 W317 bundle (157/0) and R316 W316 bundle (146/69) byte-for-byte. No catalogue-shared destination title (DUP_TITLE_PINS empty). The Japanese hold-reason map stays at 191 codes (`hold_reason_jp_map_r324.json` = R323 verbatim, KeyError 0). `egov_v2/future_wave_preflight.py` registered 4 new revisions (+5 article probes) and extended 98 existing revisions (+873 article probes) -- 878 probes absent from the pre-patch file (which fails fast on the 4 unregistered revisions) -- raising total registered revisions from 2,105 to **2,109** and preserving all 54 `S:` probes and the full-coverage guard (38/38 sealed originals and 468/468 SHA256SUMS untouched). Live Wave 324 preflight (`preflight_ready`, 118 edition pins, 118/118 `common_body_projections` covering all 1,147 W327-W330 articles and equal to the prep isolated patched preflight, 8/8 invalid rejected) passed, and Primary/Independent bundles matched 132/132 files under one-shot `compare_runs.py` (resolution logs byte-identical). S2-enabled `sweep/pages243.py` publishes `hofu-pages` with full incremental tree SHA parity.
+
+## Decisions
+
+- **2869 (`322AC0000000054` 昭和二十二年法律第五十四号（私的独占の禁止及び公正取引の確保に関する法律） → 1 dst laws)**: accept **29**; strictly hold **0** (none).
+- **2870 (`323AC0000000205` 医療法 → 3 dst laws)**: accept **39**; strictly hold **1** (`ec118_self_scope_head_external_law` 1).
+- **2871 (`324AC0000000181` 中小企業等協同組合法 → 5 dst laws)**: accept **26**; strictly hold **0** (none).
+- **2872 (`325AC0000000201` 建築基準法 → 1 dst laws)**: accept **40**; strictly hold **0** (none).
+- **2873 (`325CO0000000089` 公職選挙法施行令 → 4 dst laws)**: accept **30**; strictly hold **0** (none).
+- **2874 (`326AC0000000045` 社会福祉法 → 6 dst laws)**: accept **32**; strictly hold **0** (none).
+- **2875 (`327AC0000000140` 日本国とアメリカ合衆国との間の相互協力及び安全保障条約第六条に基づく施設及び区域並びに日本国における合衆国軍隊の地位に関する協定の実施に伴う土地等の使用等に関する特別措置法 → 3 dst laws)**: accept **45**; strictly hold **0** (none).
+- **2876 (`329CO0000000150` 関税法施行令 → 6 dst laws)**: accept **39**; strictly hold **1** (`ec76_conj_chain_upper_narabini_switch` 1).
+- **2877 (`329M50000002023` 地方税法施行規則 → 6 dst laws)**: accept **32**; strictly hold **0** (none).
+- **2878 (`332AC0000000185` 中小企業団体の組織に関する法律 → 2 dst laws)**: accept **42**; strictly hold **0** (none).
+- **2879 (`333CO0000000207` 国家公務員共済組合法施行令 → 5 dst laws)**: accept **33**; strictly hold **0** (none).
+- **2880 (`334AC0000000127` 商標法 → 2 dst laws)**: accept **29**; strictly hold **0** (none).
+- **2881 (`335M50000400013` 商標法施行規則 → 3 dst laws)**: accept **25**; strictly hold **0** (none).
+- **2882 (`340CO0000000321` 金融商品取引法施行令 → 4 dst laws)**: accept **46**; strictly hold **0** (none).
+- **2883 (`340M50000040011` 所得税法施行規則 → 6 dst laws)**: accept **27**; strictly hold **0** (none).
+- **2884 (`344AC0000000046` 租税条約等の実施に伴う所得税法、法人税法及び地方税法の特例等に関する法律 → 4 dst laws)**: accept **31**; strictly hold **0** (none).
+- **2885 (`346AC0000000034` 預金保険法 → 5 dst laws)**: accept **30**; strictly hold **0** (none).
+- **2886 (`346M50000800038` 海洋汚染等及び海上災害の防止に関する法律施行規則 → 4 dst laws)**: accept **25**; strictly hold **2** (`ec76_conj_chain_upper_narabini_switch` 2).
+- **2887 (`356AC0000000059` 銀行法 → 2 dst laws)**: accept **24**; strictly hold **3** (`ec76_conj_chain_ext_law_paren` 3).
+- **2888 (`360AC0000000088` 労働者派遣事業の適正な運営の確保及び派遣労働者の保護等に関する法律 → 5 dst laws)**: accept **38**; strictly hold **0** (none).
+- **2889 (`407CO0000000425` 保険業法施行令 → 5 dst laws)**: accept **25**; strictly hold **0** (none).
+- **2890 (`412AC0000000101` 金融サービスの提供及び利用環境の整備等に関する法律 → 9 dst laws)**: accept **46**; strictly hold **0** (none).
+- **2891 (`414AC0000000022` 都市再生特別措置法 → 9 dst laws)**: accept **27**; strictly hold **0** (none).
+- **2892 (`414CO0000000362` 社債、株式等の振替に関する法律施行令 → 3 dst laws)**: accept **34**; strictly hold **0** (none).
+- **2893 (`416M60000200107` 動物用医薬品等取締規則 → 1 dst laws)**: accept **35**; strictly hold **0** (none).
+- **2894 (`419AC0000000059` 地域公共交通の活性化及び再生に関する法律 → 2 dst laws)**: accept **28**; strictly hold **0** (none).
+- **2895 (`419AC0000000074` 株式会社商工組合中央金庫法 → 4 dst laws)**: accept **31**; strictly hold **0** (none).
+- **2896 (`421AC0000000059` 資金決済に関する法律 → 2 dst laws)**: accept **34**; strictly hold **0** (none).
+- **2897 (`423AC0000000029` 東日本大震災の被災者等に係る国税関係法律の臨時特例に関する法律 → 6 dst laws)**: accept **29**; strictly hold **0** (none).
+- **2898 (`424AC0000000025` 福島復興再生特別措置法 → 7 dst laws)**: accept **29**; strictly hold **0** (none).
+- **2899 (`504M60004008001` 地方公共団体情報システムの標準化に関する法律第二条第一項に規定する標準化対象事務を定める政令に規定するデジタル庁令・総務省令で定める事務を定める命令 → 6 dst laws)**: accept **32**; strictly hold **0** (none).
+- **2900 (`506AC0000000037` 脱炭素成長型経済構造への円滑な移行のための低炭素水素等の供給及び利用の促進に関する法律 → 2 dst laws)**: accept **25**; strictly hold **0** (none).
+- **2901 (`506AC0000000052` 事業性融資の推進等に関する法律 → 15 dst laws)**: accept **28**; strictly hold **4** (`ec118_self_scope_head_external_law` 4).
+
+## Counts and ledger integrity
+
+- Accepted difference: **1,065** unique IDs (`W324-01`: 10, `W324-02`: 3, `W324-03`: 329, `W324-04`: 323, `W324-05`: 33, `W324-06`: 367; roles: `ch2_conj_chain_explicit`: 3, `ch3_same_sent_douhou`: 2, `ch3b_same_sent_pinned_title_douhou`: 8, `ch3b_same_sent_pinned_title_douhou_conj`: 9, `ch5_ctx_def_abbrev`: 19, `ch6_pinned_official_title_conj`: 44, `p3r_abbrev`: 94, `p3r_dou`: 387, `p3r_self`: 396, `p3r_title`: 80, `self_prose`: 19, `table_self_col0`: 4; layers: `MainProvision`: 1065).
+- Audit-only partitions (0 confirmed / all held): **0**; 33 adopting partitions.
+- Strictly held in this round: **11** unique IDs (EC#118 [m3c17] `JP261214-043080`, `871701`, `871702`, `871705`, `871709`; EC#76 `JP261214-166223`, `367891`, `367893` [upper_narabini], `418833`, `418834`, `418835` [ext_law_paren]; 5 `ec118_self_scope_head_external_law`, 3 `ec76_conj_chain_ext_law_paren`, 3 `ec76_conj_chain_upper_narabini_switch`). No guesses, exclusions, or reclassifications.
+- `pending324.tsv` / `open324.bin`: **123,686** (`pending323` 124,751 minus 1,065).
+- `round324.bin`: **164,483** rows (`存在` 155,066 + `制定時のみ` 9,416 + `未確定` 1 [`11476`]).
+
+## Editions and verification
+
+All 118 union pinned current editions (33 source laws + the other destination laws) record API XML SHA-256 and legacy `laws.zip` XML SHA-256 separately (`canonical_xml_equal = true` for all 118; no EC#10 exemption used). Audit-only partitions: 0. The negative mutation audit rejected all 8 synthetic mutations (same-title gate exercised synthetically; DUP_TITLE_PINS empty). Lean 4.12.0 (`Lean (version 4.12.0, x86_64-w64-windows-gnu, commit dc2533473114, Release)`) verified `Round324.lean` (`16,905,503` B) twice, independently, with exit code 0 (`Run 1: 4.4380s`, `Run 2: 3.5133s`).
