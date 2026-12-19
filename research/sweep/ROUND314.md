@@ -1,0 +1,182 @@
+# Round 314 formal integration
+
+[前次の未確定スナップショット](../../data/open313.bin) ／ [累積差分](https://github.com/consulojichannel/-jp-houritu/blob/4982321de0f26600d75c4111671cd23cb891d070/data/round314.bin) ／ [今回の未確定スナップショット](https://github.com/consulojichannel/-jp-houritu/blob/4982321de0f26600d75c4111671cd23cb891d070/data/open314.bin)
+
+Formal Lean 4.12.0 proof verified (`Round314.lean` SHA-256 `019f6fcf203163ce6de4e25193d15b77485be1d5b030928160110652e1108fae`, `round314.bin` SHA-256 `8b7a8c2d6acfd105cb2c44a872d13e58861a0426f9197463fc9adec0e4cbc80b`, `open314.bin` SHA-256 `82591abe80c6eaae69b984627b6c3414ec35daadd2aa47647e4f969517383838`, `round314heads.bin` SHA-256 `40eee0dafdef835e9f205795388a1f66fd7cbba79a85b52da6711b6c562e7940`, independent 2-run exit code 0). Parent inputs match R313 published state (`pending313.tsv` `2e75eb473b42d0185d03474e36b55a3365837572c6a04a25a526ab4a997b8609`, `open313.bin` `1e05a82867b1cde4f2e89ab32cdcd44622ac9694f3d12d612652ff34cbc2384f`, `round313.bin` `dfab067b631135bd5f4a65dca596e0c9a584f0e53f89598e26ae657151c0c97e`). Wave 314 (`w308_batch_plan.json` W314, the seventh wave of the W308..W316 series; T3B_main_small_law_tail, 162 source laws -> 148 destination laws, 294 union pinned current revisions with 16 intersecting; advisory paren rate 15.52%; 19 table rows) integrates **214** unconditional primary-source confirmed citations (all MainProvision; 8 same-law [3 `self_prose` + 5 `table_self_col0` with the middle-column phrase verbatim in the target article] + 206 cross-law; reducing remaining unconfirmed to **127,437**) across 162 formal designs (`design2202.md`–`design2363.md`, 30 audit-only designs [`2209` 児童福祉法 0/1, `2216` 建設業法 0/1, `2219` 海上運送法 0/1, `2221` 通訳案内士法 0/1, `2229` 地方税法 0/2, `2231` 一般職の職員の給与に関する法律 0/2, `2235` 火薬類取締法施行令 0/3, `2236` 閉鎖機関の引当財産の管理に関する政令 0/1, `2239` 精神保健及び精神障害者福祉に関する法律施行規則 0/2, `2242` 道路運送法 0/1, `2250` モーターボート競走法施行規則 0/1, `2254` 気象業務法 0/1, `2259` 航空法 0/1, `2261` 宅地建物取引業法 0/1, `2263` 日本国とアメリカ合衆国との間の相互協力及び安全保障条約第六条に基づく施設及び区域並びに日本国における合衆国軍隊の地位に関する協定の実施に伴う土地等の使用等に関する特別措置法施行令 0/1, `2267` ガス事業法施行令 0/2, `2289` 沖縄弁護士に関する政令 0/2, `2291` 伝統的工芸品産業の振興に関する法律施行令 0/2, `2293` 船舶油濁等損害賠償保障法施行規則 0/2, `2302` 輸出差止申立て等又は輸入差止申立て等に係る損害賠償供託金に関する規則 0/2, `2319` 金融機能の強化のための特別措置に関する法律 0/2, `2323` 都市計画区域外の景観重要樹木及び景観協定に関する省令 0/3, `2325` 郵政民営化法施行令 0/2, `2327` 社会保障協定の実施に伴う厚生年金保険法等の特例等に関する法律 0/2, `2332` 中小企業における経営の承継の円滑化に関する法律施行規則 0/2, `2337` 平成二十三年原子力事故による被害に係る緊急措置に関する法律の施行に伴う会計検査の実施に関し必要な事項を定める規則 0/2, `2350` 特別法人事業税及び特別法人事業譲与税に関する法律施行令 0/2, `2351` 農林水産物及び食品の輸出の促進に関する法律 0/2, `2354` 厚生労働省関係地域人口の急減に対処するための特定地域づくり事業の推進に関する法律施行規則 0/2, `2361` 貨物自動車運送事業法施行令 0/2] with 0 confirmed and all 51 citations strictly held; 132 adopting source laws -> 124 adopted destination laws): 107 `ch5_ctx_def_abbrev`, 48 `ch6_pinned_official_title_conj`, 23 `ch2_conj_chain_explicit`, 13 `ch3b_same_sent_pinned_title_douhou`, 8 `ch3_same_sent_douhou`, 5 `table_self_col0`, 3 `ch3b_same_sent_pinned_title_douhou_conj`, 3 `ch4_same_sent_inline_abbrev_conj`, 3 `self_prose`, 1 `ch3_same_sent_douhou_conj`. Strictly held 76 citations (22 `enclosing_conditional_paren`, 13 `ec76_conj_chain_upper_narabini_switch`, 8 `ec83b_cross_law_table_col0_channel_unverified`, 6 `clause_tail_limiting_paren`, 5 `clause_tail_exclusion_paren`, 5 `trailing_paren_restriction`, 4 `ec18_reversion_or_transitional_source`, 4 `ec79_chain_final_junyo_or_cond_paren`, 2 `ec83a_self_table_non_col0_or_inherited_channel`, 2 `self_table_lead_in_ext_law`, 2 `self_table_lead_in_not_yomikae`, 1 `chain_final_korera_junyo_paren`, 1 `ec68_time_frozen_statute`, 1 `ec79c_range_chain_final_modifier_paren`) remain `未確定` in `pending314.tsv` and `open314.bin` without guessing or exclusion (Japanese reasons from the 91-code `hold_reason_jp_map_w314.json` = W313 87 codes + EC#113a/EC#113b/EC#114/EC#115). Table rows: EC#83b holds all 8 cross-law table col0 rows in both tracks with target law equal to the upstream destination (4 `x2b_bare_single_leadin_lawnum`, 4 on the new symmetric R314 channel `x2_qual_def_dict_lawnum_same_article` [lead-in 「表の上欄に掲げる<略称>の規定」 whose 略称 is defined in the same article by an explicit law-number pin], never the self-law path); EC#83a holds the 2 self-table col2 rows (金融機能強化法); self-table rows: 5 confirmed (`table_self_col0`), lead-in not yomikae 2 and lead-in external law 2 held. Same-title destinations (地方公共団体の議会の議員及び長の選挙期日等の臨時特例に関する法律, shared by 426AC0000000125 / 504AC0000000084 / 508AC0000000083) are admitted only under the R313 Option A rule: 504AC0000000084 (3 IDs, source 504CO0000000352 enactment statement 「（令和四年法律第八十四号）」) and 508AC0000000083 (2 IDs, source 508CO0000000351 「（令和八年法律第八十三号）」), with exact law number and exact law ID; both extraction tracks now scan pins per law number and never resolve a shared title bare. W314 has no EC#49..61 advisory; EC#81 / EC#110 / EC#113 / EC#114 / EC#115 fire 0 and EC#112 releases 0. `egov_v2/future_wave_preflight.py` registered 127 new revisions (+183 article probes, +0 new `S:` probes) and extended 124 existing revisions (+167 article probes), bringing total registered revisions from 1,629 to **1,756** while preserving all 35 prior `S:` probes and the full-coverage guard (38/38 sealed originals and 468/468 SHA256SUMS untouched). Live Wave 314 preflight (`preflight_ready`, 294 edition pins, 294/294 `common_body_projections` covering all 442 W314 articles, `fixture-wave314` 8/8 invalid rejected) passed, and Primary/Independent bundles matched 648/648 files under one-shot `compare_runs.py` with full symmetric EC#1..EC#83 + EC#79(c) + EC#110 + EC#112 + EC#113..EC#115 guards (13 `ec76_conj_chain_upper_narabini_switch`, 4 `ec79_chain_final_junyo_or_cond_paren`, 1 `ec79c_range_chain_final_modifier_paren` Phase-3 first-reason holds). S2-enabled `sweep/pages243.py` publishes `hofu-pages` with full incremental tree SHA parity.
+
+## Decisions
+
+- **2202 (`138AC1000000066` 明治三十八年法律第六十六号（外国ニ於テ流通スル貨幣紙幣銀行券証券偽造変造及模造ニ関スル法律） → 1 dst laws)**: accept **1**; strictly hold **0** (none).
+- **2203 (`145AC0000000021` 臘虎膃肭獣猟獲取締法 → 1 dst laws)**: accept **1**; strictly hold **0** (none).
+- **2204 (`210AC0000000057` 公有水面埋立法 → 1 dst laws)**: accept **1**; strictly hold **0** (none).
+- **2205 (`215AC0000000060` 大正十五年法律第六十号（暴力行為等処罰ニ関スル法律） → 1 dst laws)**: accept **2**; strictly hold **0** (none).
+- **2206 (`215M10000008036` 健康保険法施行規則 → 2 dst laws)**: accept **2**; strictly hold **0** (none).
+- **2207 (`306M10000040023` 無尽業法施行細則 → 1 dst laws)**: accept **1**; strictly hold **0** (none).
+- **2208 (`315M10000100005` 船員保険法施行規則 → 1 dst laws)**: accept **1**; strictly hold **0** (none).
+- **2209 (`322AC0000000164` 児童福祉法 → 1 dst laws)**: accept **0**; strictly hold **1** (`ec76_conj_chain_upper_narabini_switch` 1). **[audit-only partition: 0 confirmed / all held]**
+- **2210 (`322CO0000000225` 災害救助法施行令 → 1 dst laws)**: accept **1**; strictly hold **0** (none).
+- **2211 (`322M40000100023` 労働基準法施行規則 → 2 dst laws)**: accept **2**; strictly hold **0** (none).
+- **2212 (`323AC0000000137` 興行場法 → 1 dst laws)**: accept **1**; strictly hold **0** (none).
+- **2213 (`323AC0000000138` 旅館業法 → 2 dst laws)**: accept **2**; strictly hold **0** (none).
+- **2214 (`323AC1000000186` 消防法 → 1 dst laws)**: accept **2**; strictly hold **0** (none).
+- **2215 (`323M40000100063` 児童福祉施設の設備及び運営に関する基準 → 1 dst laws)**: accept **1**; strictly hold **0** (none).
+- **2216 (`324AC0000000100` 建設業法 → 1 dst laws)**: accept **0**; strictly hold **1** (`ec76_conj_chain_upper_narabini_switch` 1). **[audit-only partition: 0 confirmed / all held]**
+- **2217 (`324AC0000000149` 文部科学省著作教科書の出版権等に関する法律 → 1 dst laws)**: accept **1**; strictly hold **0** (none).
+- **2218 (`324AC0000000183` 協同組合による金融事業に関する法律 → 1 dst laws)**: accept **1**; strictly hold **0** (none).
+- **2219 (`324AC0000000187` 海上運送法 → 1 dst laws)**: accept **0**; strictly hold **1** (`ec76_conj_chain_upper_narabini_switch` 1). **[audit-only partition: 0 confirmed / all held]**
+- **2220 (`324AC0000000204` 死体解剖保存法 → 1 dst laws)**: accept **1**; strictly hold **0** (none).
+- **2221 (`324AC0000000210` 通訳案内士法 → 1 dst laws)**: accept **0**; strictly hold **1** (`ec76_conj_chain_upper_narabini_switch` 1). **[audit-only partition: 0 confirmed / all held]**
+- **2222 (`324CO0000000034` 学校施設の確保に関する政令 → 1 dst laws)**: accept **1**; strictly hold **0** (none).
+- **2223 (`324CO0000000231` 労働組合法施行令 → 1 dst laws)**: accept **1**; strictly hold **0** (none).
+- **2224 (`324CO0000000408` 産業標準化法に基づく登録申請手数料の額等を定める政令 → 1 dst laws)**: accept **1**; strictly hold **1** (`clause_tail_limiting_paren` 1).
+- **2225 (`324M40000080005` 学校施設の確保に関する政令施行規則 → 1 dst laws)**: accept **1**; strictly hold **0** (none).
+- **2226 (`324M50000800049` 海上運送法施行規則 → 1 dst laws)**: accept **1**; strictly hold **0** (none).
+- **2227 (`325AC0000000053` 森林病害虫等防除法 → 1 dst laws)**: accept **1**; strictly hold **0** (none).
+- **2228 (`325AC0000000158` 質屋営業法 → 1 dst laws)**: accept **2**; strictly hold **0** (none).
+- **2229 (`325AC0000000226` 地方税法 → 1 dst laws)**: accept **0**; strictly hold **2** (`self_table_lead_in_not_yomikae` 2). **[audit-only partition: 0 confirmed / all held]**
+- **2230 (`325AC0000000303` 毒物及び劇物取締法 → 1 dst laws)**: accept **1**; strictly hold **0** (none).
+- **2231 (`325AC1000000095` 一般職の職員の給与に関する法律 → 1 dst laws)**: accept **0**; strictly hold **2** (`enclosing_conditional_paren` 2). **[audit-only partition: 0 confirmed / all held]**
+- **2232 (`325AC1000000207` クリーニング業法 → 1 dst laws)**: accept **1**; strictly hold **0** (none).
+- **2233 (`325CO0000000152` 農林水産業施設災害復旧事業費国庫補助の暫定措置に関する法律施行令 → 1 dst laws)**: accept **1**; strictly hold **0** (none).
+- **2234 (`325CO0000000245` 地方税法施行令 → 1 dst laws)**: accept **2**; strictly hold **0** (none).
+- **2235 (`325CO0000000323` 火薬類取締法施行令 → 1 dst laws)**: accept **0**; strictly hold **3** (`clause_tail_exclusion_paren` 3). **[audit-only partition: 0 confirmed / all held]**
+- **2236 (`325CO0000000369` 閉鎖機関の引当財産の管理に関する政令 → 1 dst laws)**: accept **0**; strictly hold **1** (`ec68_time_frozen_statute` 1). **[audit-only partition: 0 confirmed / all held]**
+- **2237 (`325M50000040017` 相続税法施行規則 → 1 dst laws)**: accept **1**; strictly hold **0** (none).
+- **2238 (`325M50000040100` 外国政府の不動産に関する権利の取得に関する省令 → 1 dst laws)**: accept **1**; strictly hold **0** (none).
+- **2239 (`325M50000100031` 精神保健及び精神障害者福祉に関する法律施行規則 → 1 dst laws)**: accept **0**; strictly hold **2** (`clause_tail_exclusion_paren` 1, `trailing_paren_restriction` 1). **[audit-only partition: 0 confirmed / all held]**
+- **2240 (`325M50000800042` 造船法施行規則 → 1 dst laws)**: accept **1**; strictly hold **0** (none).
+- **2241 (`325M50010000094` 農林水産業施設災害復旧事業費国庫補助の暫定措置に関する法律施行規則 → 1 dst laws)**: accept **1**; strictly hold **0** (none).
+- **2242 (`326AC0000000183` 道路運送法 → 1 dst laws)**: accept **0**; strictly hold **1** (`ec76_conj_chain_upper_narabini_switch` 1). **[audit-only partition: 0 confirmed / all held]**
+- **2243 (`326AC0100000198` 投資信託及び投資法人に関する法律 → 1 dst laws)**: accept **2**; strictly hold **0** (none).
+- **2244 (`326AC0100000226` 診療放射線技師法 → 1 dst laws)**: accept **1**; strictly hold **0** (none).
+- **2245 (`326AC0100000252` 覚醒剤取締法 → 1 dst laws)**: accept **1**; strictly hold **0** (none).
+- **2246 (`326CO0000000078` 農業委員会等に関する法律施行令 → 1 dst laws)**: accept **1**; strictly hold **0** (none).
+- **2247 (`326CO0000000107` 公共土木施設災害復旧事業費国庫負担法施行令 → 1 dst laws)**: accept **2**; strictly hold **0** (none).
+- **2248 (`326CO0000000216` 税理士法施行令 → 1 dst laws)**: accept **1**; strictly hold **0** (none).
+- **2249 (`326CO0000000240` 公営住宅法施行令 → 1 dst laws)**: accept **1**; strictly hold **0** (none).
+- **2250 (`326M50000800059` モーターボート競走法施行規則 → 1 dst laws)**: accept **0**; strictly hold **1** (`ec76_conj_chain_upper_narabini_switch` 1). **[audit-only partition: 0 confirmed / all held]**
+- **2251 (`326M50004000019` 公営住宅法施行規則 → 1 dst laws)**: accept **2**; strictly hold **0** (none).
+- **2252 (`326M50010000023` 農業委員会等に関する法律施行規則 → 1 dst laws)**: accept **1**; strictly hold **0** (none).
+- **2253 (`326M50010000053` 海岸、林地荒廃防止施設、地すべり防止施設及び漁港に関し公共土木施設災害復旧事業費国庫負担法を施行する省令 → 1 dst laws)**: accept **1**; strictly hold **0** (none).
+- **2254 (`327AC0000000165` 気象業務法 → 1 dst laws)**: accept **0**; strictly hold **1** (`ec76_conj_chain_upper_narabini_switch` 1). **[audit-only partition: 0 confirmed / all held]**
+- **2255 (`327AC0000000187` 長期信用銀行法 → 1 dst laws)**: accept **2**; strictly hold **0** (none).
+- **2256 (`327AC0000000201` 外国軍用艦船等に関する検疫法特例 → 1 dst laws)**: accept **2**; strictly hold **0** (none).
+- **2257 (`327AC0000000219` 国有財産特別措置法 → 1 dst laws)**: accept **1**; strictly hold **0** (none).
+- **2258 (`327AC0000000229` 農地法 → 1 dst laws)**: accept **1**; strictly hold **0** (none).
+- **2259 (`327AC0000000231` 航空法 → 1 dst laws)**: accept **0**; strictly hold **1** (`ec76_conj_chain_upper_narabini_switch` 1). **[audit-only partition: 0 confirmed / all held]**
+- **2260 (`327AC0000000266` 防衛省の職員の給与等に関する法律 → 1 dst laws)**: accept **2**; strictly hold **0** (none).
+- **2261 (`327AC1000000176` 宅地建物取引業法 → 1 dst laws)**: accept **0**; strictly hold **1** (`ec76_conj_chain_upper_narabini_switch` 1). **[audit-only partition: 0 confirmed / all held]**
+- **2262 (`327AC1000000226` 離島航路整備法 → 1 dst laws)**: accept **1**; strictly hold **0** (none).
+- **2263 (`327CO0000000149` 日本国とアメリカ合衆国との間の相互協力及び安全保障条約第六条に基づく施設及び区域並びに日本国における合衆国軍隊の地位に関する協定の実施に伴う土地等の使用等に関する特別措置法施行令 → 1 dst laws)**: accept **0**; strictly hold **1** (`trailing_paren_restriction` 1). **[audit-only partition: 0 confirmed / all held]**
+- **2264 (`327M50000002030` 日本国とアメリカ合衆国との間の相互協力及び安全保障条約第六条に基づく施設及び区域並びに日本国における合衆国軍隊の地位に関する協定の実施に伴う土地等の使用等に関する特別措置法施行規則 → 1 dst laws)**: accept **1**; strictly hold **0** (none).
+- **2265 (`328AC0000000014` 麻薬及び向精神薬取締法 → 1 dst laws)**: accept **1**; strictly hold **0** (none).
+- **2266 (`328CO0000000425` 私立学校教職員共済法施行令 → 1 dst laws)**: accept **2**; strictly hold **0** (none).
+- **2267 (`329CO0000000068` ガス事業法施行令 → 1 dst laws)**: accept **0**; strictly hold **2** (`ec83b_cross_law_table_col0_channel_unverified` 2). **[audit-only partition: 0 confirmed / all held]**
+- **2268 (`329CO0000000128` 日本国における国際連合の軍隊の地位に関する協定の実施に伴う所得税法等の臨時特例に関する法律施行令 → 1 dst laws)**: accept **2**; strictly hold **0** (none).
+- **2269 (`330AC0000000037` 輸入品に対する内国消費税の徴収等に関する法律 → 1 dst laws)**: accept **2**; strictly hold **0** (none).
+- **2270 (`331CO0000000332` 海岸法施行令 → 2 dst laws)**: accept **2**; strictly hold **0** (none).
+- **2271 (`332CO0000000112` 引揚者給付金等支給法施行令 → 1 dst laws)**: accept **2**; strictly hold **0** (none).
+- **2272 (`332M50000040015` 租税特別措置法施行規則 → 1 dst laws)**: accept **2**; strictly hold **0** (none).
+- **2273 (`332M50000040049` 引揚者国庫債券の発行交付等に関する省令 → 2 dst laws)**: accept **2**; strictly hold **0** (none).
+- **2274 (`332M50000100045` 水道法施行規則 → 1 dst laws)**: accept **2**; strictly hold **0** (none).
+- **2275 (`332M50004000012` 宅地建物取引業法施行規則 → 1 dst laws)**: accept **2**; strictly hold **0** (none).
+- **2276 (`333CO0000000033` 銃砲刀剣類所持等取締法施行令 → 3 dst laws)**: accept **1**; strictly hold **2** (`clause_tail_limiting_paren` 2).
+- **2277 (`336AC0000000148` 原子力損害賠償補償契約に関する法律 → 1 dst laws)**: accept **2**; strictly hold **0** (none).
+- **2278 (`338CO0000000358` 戦傷病者特別援護法施行令 → 1 dst laws)**: accept **1**; strictly hold **1** (`trailing_paren_restriction` 1).
+- **2279 (`340CO0000000327` 理学療法士及び作業療法士法施行令 → 1 dst laws)**: accept **2**; strictly hold **0** (none).
+- **2280 (`341M50000800054` 小型船造船業法施行規則 → 1 dst laws)**: accept **2**; strictly hold **0** (none).
+- **2281 (`341M50002000023` 労働施策の総合的な推進並びに労働者の雇用の安定及び職業生活の充実等に関する法律施行規則 → 2 dst laws)**: accept **2**; strictly hold **0** (none).
+- **2282 (`342AC1000000131` 土砂等を運搬する大型自動車による交通事故の防止等に関する特別措置法 → 1 dst laws)**: accept **2**; strictly hold **0** (none).
+- **2283 (`342CO0000000284` 公共用飛行場周辺における航空機騒音による障害の防止等に関する法律施行令 → 2 dst laws)**: accept **2**; strictly hold **0** (none).
+- **2284 (`343CO0000000329` 大気汚染防止法施行令 → 1 dst laws)**: accept **1**; strictly hold **2** (`ec79_chain_final_junyo_or_cond_paren` 2).
+- **2285 (`345AC0000000117` 国際機関等に派遣される一般職の国家公務員の処遇等に関する法律 → 2 dst laws)**: accept **2**; strictly hold **0** (none).
+- **2286 (`346CO0000000205` 海洋水産資源開発促進法施行令 → 1 dst laws)**: accept **2**; strictly hold **0** (none).
+- **2287 (`346M50000002010` 使用済燃料の再処理の事業に関する規則 → 1 dst laws)**: accept **2**; strictly hold **0** (none).
+- **2288 (`346M50010000052` 卸売市場法施行規則 → 1 dst laws)**: accept **2**; strictly hold **1** (`ec76_conj_chain_upper_narabini_switch` 1).
+- **2289 (`347CO0000000169` 沖縄弁護士に関する政令 → 1 dst laws)**: accept **0**; strictly hold **2** (`ec18_reversion_or_transitional_source` 2). **[audit-only partition: 0 confirmed / all held]**
+- **2290 (`348M50000040005` 企業内容等の開示に関する内閣府令 → 1 dst laws)**: accept **1**; strictly hold **2** (`enclosing_conditional_paren` 2).
+- **2291 (`349CO0000000177` 伝統的工芸品産業の振興に関する法律施行令 → 1 dst laws)**: accept **0**; strictly hold **2** (`ec76_conj_chain_upper_narabini_switch` 2). **[audit-only partition: 0 confirmed / all held]**
+- **2292 (`349CO0000000387` 国土利用計画法施行令 → 2 dst laws)**: accept **2**; strictly hold **0** (none).
+- **2293 (`351M50000800003` 船舶油濁等損害賠償保障法施行規則 → 1 dst laws)**: accept **0**; strictly hold **2** (`chain_final_korera_junyo_paren` 1, `trailing_paren_restriction` 1). **[audit-only partition: 0 confirmed / all held]**
+- **2294 (`351M50002000029` 建設労働者の雇用の改善等に関する法律施行規則 → 1 dst laws)**: accept **2**; strictly hold **0** (none).
+- **2295 (`353M50000400077` 実用発電用原子炉の設置、運転等に関する規則 → 1 dst laws)**: accept **2**; strictly hold **0** (none).
+- **2296 (`354AC0000000051` 林業経営基盤の強化等の促進のための資金の融通等に関する暫定措置法 → 1 dst laws)**: accept **2**; strictly hold **0** (none).
+- **2297 (`357M50000080003` 短期大学通信教育設置基準 → 1 dst laws)**: accept **1**; strictly hold **1** (`ec76_conj_chain_upper_narabini_switch` 1).
+- **2298 (`360CO0000000037` 湖沼水質保全特別措置法施行令 → 2 dst laws)**: accept **1**; strictly hold **1** (`ec79_chain_final_junyo_or_cond_paren` 1).
+- **2299 (`403M50000040054` 電子情報処理組織を使用して処理する場合における国税等の徴収関係事務等の取扱いの特例に関する省令 → 1 dst laws)**: accept **3**; strictly hold **0** (none).
+- **2300 (`404M50004000010` 地方拠点都市地域における都市計画法の特例等に関する省令 → 1 dst laws)**: accept **2**; strictly hold **0** (none).
+- **2301 (`405CO0000000398` 協同組織金融機関の優先出資に関する法律施行令 → 1 dst laws)**: accept **2**; strictly hold **0** (none).
+- **2302 (`406M50000050005` 輸出差止申立て等又は輸入差止申立て等に係る損害賠償供託金に関する規則 → 1 dst laws)**: accept **0**; strictly hold **2** (`self_table_lead_in_ext_law` 2). **[audit-only partition: 0 confirmed / all held]**
+- **2303 (`407CO0000000026` 原子爆弾被爆者に対する援護に関する法律施行令 → 1 dst laws)**: accept **1**; strictly hold **2** (`ec79_chain_final_junyo_or_cond_paren` 1, `trailing_paren_restriction` 1).
+- **2304 (`410AC0000000099` 美術品の美術館における公開の促進に関する法律 → 1 dst laws)**: accept **2**; strictly hold **0** (none).
+- **2305 (`410CO0000000028` 預金保険機構債令 → 1 dst laws)**: accept **2**; strictly hold **0** (none).
+- **2306 (`410CO0000000392` 金融庁組織令 → 1 dst laws)**: accept **2**; strictly hold **0** (none).
+- **2307 (`411M50000008035` 住民基本台帳法施行規則 → 1 dst laws)**: accept **2**; strictly hold **0** (none).
+- **2308 (`412AC1000000082` 児童虐待の防止等に関する法律 → 1 dst laws)**: accept **2**; strictly hold **0** (none).
+- **2309 (`412CO0000000101` 国家公務員倫理規程 → 1 dst laws)**: accept **2**; strictly hold **0** (none).
+- **2310 (`412CO0000000500` 大深度地下の公共的使用に関する特別措置法施行令 → 1 dst laws)**: accept **2**; strictly hold **0** (none).
+- **2311 (`412M50000002131` 特定目的信託の受益証券の募集等を行う原委託者に係る行為規制等に関する内閣府令 → 2 dst laws)**: accept **2**; strictly hold **0** (none).
+- **2312 (`412M50400000004` 運転免許取得者等教育の認定に関する規則 → 2 dst laws)**: accept **1**; strictly hold **1** (`enclosing_conditional_paren` 1).
+- **2313 (`413M60000002004` 沖縄総合事務局組織規則 → 2 dst laws)**: accept **2**; strictly hold **0** (none).
+- **2314 (`414CO0000000116` 経済連携協定に基づく関税の緊急措置に関する政令 → 1 dst laws)**: accept **2**; strictly hold **0** (none).
+- **2315 (`414M60000002088` 金融機関等の組織再編成の促進のための特別措置に関する内閣府令 → 1 dst laws)**: accept **3**; strictly hold **0** (none).
+- **2316 (`414M60001400007` 使用済自動車の再資源化等に関する法律施行規則 → 1 dst laws)**: accept **2**; strictly hold **0** (none).
+- **2317 (`415M60000040024` 予算決算及び会計に係る情報通信の技術の利用に関する対象手続等を定める省令 → 2 dst laws)**: accept **2**; strictly hold **0** (none).
+- **2318 (`415M60000080051` 独立行政法人日本スポーツ振興センターに関する省令 → 2 dst laws)**: accept **1**; strictly hold **2** (`enclosing_conditional_paren` 2).
+- **2319 (`416AC0000000128` 金融機能の強化のための特別措置に関する法律 → 1 dst laws)**: accept **0**; strictly hold **2** (`ec83a_self_table_non_col0_or_inherited_channel` 2). **[audit-only partition: 0 confirmed / all held]**
+- **2320 (`416CO0000000393` 武力攻撃事態及び存立危機事態における捕虜等の取扱いに関する法律施行令 → 1 dst laws)**: accept **2**; strictly hold **0** (none).
+- **2321 (`416M60000002018` 公認会計士試験規則 → 1 dst laws)**: accept **2**; strictly hold **0** (none).
+- **2322 (`416M60000100150` 心神喪失等の状態で重大な他害行為を行った者の医療及び観察等に関する法律第六条第二項の名簿及び同法第十五条第二項の名簿に関する省令 → 2 dst laws)**: accept **2**; strictly hold **0** (none).
+- **2323 (`416M60000A00004` 都市計画区域外の景観重要樹木及び景観協定に関する省令 → 1 dst laws)**: accept **0**; strictly hold **3** (`enclosing_conditional_paren` 3). **[audit-only partition: 0 confirmed / all held]**
+- **2324 (`417CO0000000202` 独立行政法人日本高速道路保有・債務返済機構法施行令 → 2 dst laws)**: accept **2**; strictly hold **0** (none).
+- **2325 (`417CO0000000342` 郵政民営化法施行令 → 1 dst laws)**: accept **0**; strictly hold **2** (`ec18_reversion_or_transitional_source` 2). **[audit-only partition: 0 confirmed / all held]**
+- **2326 (`418M60001000003` 環境省関係石綿による健康被害の救済に関する法律施行規則 → 1 dst laws)**: accept **2**; strictly hold **0** (none).
+- **2327 (`419AC0000000104` 社会保障協定の実施に伴う厚生年金保険法等の特例等に関する法律 → 1 dst laws)**: accept **0**; strictly hold **2** (`enclosing_conditional_paren` 2). **[audit-only partition: 0 confirmed / all held]**
+- **2328 (`420CO0000000389` 職員の退職管理に関する政令 → 1 dst laws)**: accept **2**; strictly hold **0** (none).
+- **2329 (`420M60000008008` 地方公共団体の財政の健全化に関する法律施行規則 → 1 dst laws)**: accept **1**; strictly hold **1** (`clause_tail_exclusion_paren` 1).
+- **2330 (`420M60000640002` 株式会社日本政策金融公庫の危機対応円滑化業務の実施に関し必要な事項を定める省令 → 1 dst laws)**: accept **2**; strictly hold **0** (none).
+- **2331 (`421CO0000000218` 不当景品類及び不当表示防止法施行令 → 1 dst laws)**: accept **2**; strictly hold **0** (none).
+- **2332 (`421M60000400022` 中小企業における経営の承継の円滑化に関する法律施行規則 → 1 dst laws)**: accept **0**; strictly hold **2** (`enclosing_conditional_paren` 2). **[audit-only partition: 0 confirmed / all held]**
+- **2333 (`422M60000002003` 前払式支払手段に関する内閣府令 → 1 dst laws)**: accept **2**; strictly hold **0** (none).
+- **2334 (`422M60000012004` 前払式支払手段発行保証金規則 → 1 dst laws)**: accept **1**; strictly hold **1** (`enclosing_conditional_paren` 1).
+- **2335 (`423M60000002065` 民間資金等の活用による公共施設等の整備等の促進に関する法律施行規則 → 1 dst laws)**: accept **2**; strictly hold **0** (none).
+- **2336 (`423M60000200066` 農林水産省関係東日本大震災復興特別区域法施行規則 → 1 dst laws)**: accept **2**; strictly hold **0** (none).
+- **2337 (`423R00000001007` 平成二十三年原子力事故による被害に係る緊急措置に関する法律の施行に伴う会計検査の実施に関し必要な事項を定める規則 → 1 dst laws)**: accept **0**; strictly hold **2** (`ec83b_cross_law_table_col0_channel_unverified` 2). **[audit-only partition: 0 confirmed / all held]**
+- **2338 (`424AC0000000057` 使用済小型電子機器等の再資源化の促進に関する法律 → 1 dst laws)**: accept **1**; strictly hold **1** (`clause_tail_limiting_paren` 1).
+- **2339 (`424CO0000000016` 復興特別所得税に関する政令 → 2 dst laws)**: accept **1**; strictly hold **1** (`enclosing_conditional_paren` 1).
+- **2340 (`425AC0000000081` 農林漁業の健全な発展と調和のとれた再生可能エネルギー電気の発電の促進に関する法律 → 2 dst laws)**: accept **2**; strictly hold **0** (none).
+- **2341 (`425CO0000000326` 海賊多発海域における日本船舶の警備に関する特別措置法施行令 → 3 dst laws)**: accept **1**; strictly hold **2** (`clause_tail_limiting_paren` 2).
+- **2342 (`425M60001400003` 使用済小型電子機器等の再資源化の促進に関する法律施行規則 → 1 dst laws)**: accept **2**; strictly hold **0** (none).
+- **2343 (`426CO0000000193` 国と民間企業との間の人事交流に関する法律施行令 → 2 dst laws)**: accept **2**; strictly hold **0** (none).
+- **2344 (`426CO0000000213` 子ども・子育て支援法施行令 → 1 dst laws)**: accept **1**; strictly hold **1** (`enclosing_conditional_paren` 1).
+- **2345 (`426M60000002020` 国家戦略特別区域法施行規則 → 1 dst laws)**: accept **2**; strictly hold **0** (none).
+- **2346 (`427M60000100162` 女性の職業生活における活躍の推進に関する法律に基づく一般事業主行動計画等に関する省令 → 1 dst laws)**: accept **2**; strictly hold **0** (none).
+- **2347 (`428M60000002006` 不当景品類及び不当表示防止法施行規則 → 1 dst laws)**: accept **2**; strictly hold **0** (none).
+- **2348 (`429M60000180003` 公認心理師法施行規則 → 1 dst laws)**: accept **2**; strictly hold **0** (none).
+- **2349 (`429M60000400027` 株式会社日本貿易保険の会計に関する省令 → 1 dst laws)**: accept **2**; strictly hold **0** (none).
+- **2350 (`431CO0000000089` 特別法人事業税及び特別法人事業譲与税に関する法律施行令 → 1 dst laws)**: accept **0**; strictly hold **2** (`enclosing_conditional_paren` 2). **[audit-only partition: 0 confirmed / all held]**
+- **2351 (`501AC0000000057` 農林水産物及び食品の輸出の促進に関する法律 → 1 dst laws)**: accept **0**; strictly hold **2** (`ec83b_cross_law_table_col0_channel_unverified` 2). **[audit-only partition: 0 confirmed / all held]**
+- **2352 (`502AC0000000025` 新型コロナウイルス感染症等の影響に対応するための国税関係法律の臨時特例に関する法律 → 2 dst laws)**: accept **2**; strictly hold **0** (none).
+- **2353 (`502CO0000000256` 特定高度情報通信技術活用システムの開発供給及び導入の促進に関する法律施行令 → 2 dst laws)**: accept **2**; strictly hold **0** (none).
+- **2354 (`502M60000100091` 厚生労働省関係地域人口の急減に対処するための特定地域づくり事業の推進に関する法律施行規則 → 1 dst laws)**: accept **0**; strictly hold **2** (`ec83b_cross_law_table_col0_channel_unverified` 2). **[audit-only partition: 0 confirmed / all held]**
+- **2355 (`504AC0000000015` 令和九年に開催される国際園芸博覧会の準備及び運営のために必要な特別措置に関する法律 → 2 dst laws)**: accept **1**; strictly hold **1** (`enclosing_conditional_paren` 1).
+- **2356 (`504CO0000000352` 地方公共団体の議会の議員及び長の選挙期日等の臨時特例に関する法律施行令 → 1 dst laws)**: accept **3**; strictly hold **0** (none).
+- **2357 (`504M60000002001` 預託等取引に関する法律施行規則 → 1 dst laws)**: accept **2**; strictly hold **0** (none).
+- **2358 (`504M60004008001` 地方公共団体情報システムの標準化に関する法律第二条第一項に規定する標準化対象事務を定める政令に規定するデジタル庁令・総務省令で定める事務を定める命令 → 2 dst laws)**: accept **1**; strictly hold **1** (`ec79c_range_chain_final_modifier_paren` 1).
+- **2359 (`506M60000002027` 一時保護施設の設備及び運営に関する基準 → 1 dst laws)**: accept **2**; strictly hold **0** (none).
+- **2360 (`506M60000200050` 農業の生産性の向上のためのスマート農業技術の活用の促進に関する法律施行規則 → 1 dst laws)**: accept **2**; strictly hold **0** (none).
+- **2361 (`507CO0000000022` 貨物自動車運送事業法施行令 → 1 dst laws)**: accept **0**; strictly hold **2** (`enclosing_conditional_paren` 2). **[audit-only partition: 0 confirmed / all held]**
+- **2362 (`508CO0000000351` 地方公共団体の議会の議員及び長の選挙期日等の臨時特例に関する法律施行令 → 1 dst laws)**: accept **2**; strictly hold **0** (none).
+- **2363 (`508M60000200076` 重要品種の育成及びその種苗の生産の振興に関する法律施行規則 → 2 dst laws)**: accept **2**; strictly hold **0** (none).
+
+## Counts and ledger integrity
+
+- Accepted difference: **214** unique IDs (`W314-01`: 5, `W314-02`: 1, `W314-03`: 12, `W314-04`: 158, `W314-05`: 5, `W314-06`: 33; roles: `ch2_conj_chain_explicit`: 23, `ch3_same_sent_douhou`: 8, `ch3_same_sent_douhou_conj`: 1, `ch3b_same_sent_pinned_title_douhou`: 13, `ch3b_same_sent_pinned_title_douhou_conj`: 3, `ch4_same_sent_inline_abbrev_conj`: 3, `ch5_ctx_def_abbrev`: 107, `ch6_pinned_official_title_conj`: 48, `self_prose`: 3, `table_self_col0`: 5; layers: `MainProvision`: 214).
+- Audit-only partitions (0 confirmed / all held): **30** (`2209` 児童福祉法 0/1, `2216` 建設業法 0/1, `2219` 海上運送法 0/1, `2221` 通訳案内士法 0/1, `2229` 地方税法 0/2, `2231` 一般職の職員の給与に関する法律 0/2, `2235` 火薬類取締法施行令 0/3, `2236` 閉鎖機関の引当財産の管理に関する政令 0/1, `2239` 精神保健及び精神障害者福祉に関する法律施行規則 0/2, `2242` 道路運送法 0/1, `2250` モーターボート競走法施行規則 0/1, `2254` 気象業務法 0/1, `2259` 航空法 0/1, `2261` 宅地建物取引業法 0/1, `2263` 日本国とアメリカ合衆国との間の相互協力及び安全保障条約第六条に基づく施設及び区域並びに日本国における合衆国軍隊の地位に関する協定の実施に伴う土地等の使用等に関する特別措置法施行令 0/1, `2267` ガス事業法施行令 0/2, `2289` 沖縄弁護士に関する政令 0/2, `2291` 伝統的工芸品産業の振興に関する法律施行令 0/2, `2293` 船舶油濁等損害賠償保障法施行規則 0/2, `2302` 輸出差止申立て等又は輸入差止申立て等に係る損害賠償供託金に関する規則 0/2, `2319` 金融機能の強化のための特別措置に関する法律 0/2, `2323` 都市計画区域外の景観重要樹木及び景観協定に関する省令 0/3, `2325` 郵政民営化法施行令 0/2, `2327` 社会保障協定の実施に伴う厚生年金保険法等の特例等に関する法律 0/2, `2332` 中小企業における経営の承継の円滑化に関する法律施行規則 0/2, `2337` 平成二十三年原子力事故による被害に係る緊急措置に関する法律の施行に伴う会計検査の実施に関し必要な事項を定める規則 0/2, `2350` 特別法人事業税及び特別法人事業譲与税に関する法律施行令 0/2, `2351` 農林水産物及び食品の輸出の促進に関する法律 0/2, `2354` 厚生労働省関係地域人口の急減に対処するための特定地域づくり事業の推進に関する法律施行規則 0/2, `2361` 貨物自動車運送事業法施行令 0/2); 132 adopting partitions.
+- Strictly held in this wave: **76** unique IDs (`chain_final_korera_junyo_paren` 1, `clause_tail_exclusion_paren` 5, `clause_tail_limiting_paren` 6, `ec18_reversion_or_transitional_source` 4, `ec68_time_frozen_statute` 1, `ec76_conj_chain_upper_narabini_switch` 13, `ec79_chain_final_junyo_or_cond_paren` 4, `ec79c_range_chain_final_modifier_paren` 1, `ec83a_self_table_non_col0_or_inherited_channel` 2, `ec83b_cross_law_table_col0_channel_unverified` 8, `enclosing_conditional_paren` 22, `self_table_lead_in_ext_law` 2, `self_table_lead_in_not_yomikae` 2, `trailing_paren_restriction` 5), still `未確定` in `open314.bin` and `pending314.tsv`. No guesses, exclusions, or reclassifications.
+- `pending314.tsv` / `open314.bin`: **127,437** (`pending313` 127,651 minus 214).
+- `round314.bin`: **160,732** rows (`存在` 151,315 + `制定時のみ` 9,416 + `未確定` 1 [`11476`]).
+
+## Editions and verification
+
+All 294 union pinned current editions (162 source + 148 destination laws, 16 intersecting) record API XML SHA-256 and legacy `laws.zip` XML SHA-256 separately (`canonical_xml_equal = true`). Audit-only partitions: 30. The negative mutation audit rejected all 8 synthetic mutations. Lean 4.12.0 (`Lean (version 4.12.0, x86_64-w64-windows-gnu, commit dc2533473114, Release)`) verified `Round314.lean` (`16,590,236` B) twice, independently, with exit code 0 (`Run 1: 3.6667s`, `Run 2: 3.5207s`).
