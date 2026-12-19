@@ -1,0 +1,363 @@
+{
+  "round": 321,
+  "status": "formal integration; Lean 4.12.0 dual-verified; ready for S2 release publication",
+  "counts": {
+    "original_ids": 260046,
+    "pending320": 126240,
+    "accepted_new": 275,
+    "accepted_tiers": {
+      "T1": 42,
+      "T2": 233
+    },
+    "accepted_port_families": {
+      "ABBREV": 12,
+      "DOU": 10,
+      "SELF": 244,
+      "TITLE": 9
+    },
+    "accepted_roles": {
+      "ch3_same_sent_douhou": 2,
+      "ch3b_same_sent_pinned_title_douhou": 3,
+      "ch5_ctx_def_abbrev": 10,
+      "ch6_pinned_official_title_conj": 8,
+      "p3r_abbrev": 2,
+      "p3r_dou": 5,
+      "p3r_self": 225,
+      "p3r_title": 1,
+      "self_prose": 19
+    },
+    "accepted_layers": {
+      "MainProvision": 275
+    },
+    "accepted_breakdown": {
+      "W321_2850": 119,
+      "W321_2851": 156
+    },
+    "audit_only_partitions": [],
+    "held_total": 7,
+    "held_breakdown": {
+      "W321_2850": [
+        "219700",
+        "219751",
+        "219752",
+        "219755",
+        "219756",
+        "219757"
+      ],
+      "W321_2851": [
+        "313371"
+      ]
+    },
+    "held_categories": {
+      "ec29_self_title_suffix_ext_law_collision": 1,
+      "ec76_conj_chain_upper_narabini_switch": 6
+    },
+    "group_counts": {
+      "W321-01": 3,
+      "W321-03": 142,
+      "W321-04": 38,
+      "W321-05": 12,
+      "W321-06": 80
+    },
+    "pending321": 125965,
+    "round321_total": 162204,
+    "round321_present": 152787,
+    "round321_enacted_only": 9416,
+    "round321_unconfirmed": 1
+  },
+  "formal_lean": {
+    "Round321.lean": "9ff45336552a35fc5800aba4d120bfe5ec750e371fc6a0d09e57772b3b5f621c",
+    "lean_bytes": 16734202,
+    "exe_sha256": "6c452451091de622ead57bcb9e8677dcd20170716c58bee54092d268ee8bc945",
+    "lean_version": "Lean (version 4.12.0, x86_64-w64-windows-gnu, commit dc2533473114, Release)",
+    "runs": [
+      {
+        "run": 1,
+        "exit_code": 0,
+        "elapsed_s": 3.011038,
+        "stdout_bytes": 0,
+        "stderr_bytes": 0
+      },
+      {
+        "run": 2,
+        "exit_code": 0,
+        "elapsed_s": 3.039497,
+        "stdout_bytes": 0,
+        "stderr_bytes": 0
+      }
+    ],
+    "needs_counts": {
+      "house": 1027,
+      "section": 1134,
+      "structure": 40977,
+      "xml": 37842
+    },
+    "verified": true
+  },
+  "upstream_bundle": {
+    "primary_run_sha256": "8be52565a144ea10b9048e2445a5a143d6e4d5145de57c3b5058a004636f244c",
+    "independent_run_sha256": "0a4c4a9d7592d451d19acf954152b6445df294a795636327478d1d47e22e9c10",
+    "compare_runs_status": "equivalent",
+    "compare_runs_mismatched": [],
+    "wave321_preflight_manifest_sha256": "b9cdc586ff2c7304393559b6568e6bb75861f8ba1a35a78671c3cfd8823617a2",
+    "pre_integration_promotions_and_fixes": "added design2850.md..design2851.md (2 designs, 0 audit-only); added 1 new revision (+140 article probes) and extended 13 existing revisions (+59 article probes) in future_wave_preflight.py (total 2,103 revisions, all 54 S: probes preserved, 0 new S:; full-coverage guard kept); Primary & Independent = the R320 code with guard bodies and the R319 T2 stage unchanged plus a 6-way wave switch (321 production / 320, 319 sealed regressions WITH the T2 stage / 318, 317, 316 sealed regressions), the EC#10 law-limited matched=0 exemption (340CO0000000097 only; all other matched=0 revisions rejected) and the R321 hold-direction EC#29 rule (313371); T2 port manifest = R320 manifest + the select_w321.py 5-law extension; both tracks reproduce the W321 prep ledger minus the 6 EC#76 post-release holds (coordinator Option A, no EC#76 relaxation) and the prep port findings byte-for-byte; HOLD_REASON 191 codes in both tracks == hold_reason_jp_map_r321.json (R320 verbatim; KeyError 0); DUP_TITLE_PINS empty; R321 code re-run on the sealed W320, W319, W318, W317 and W316 scopes reproduces the R320 (204/1), R319 (312/1), R318 (155/0), R317 (157/0) and R316 (146/69) resolution logs and outputs byte-for-byte",
+    "hold_reason_jp_map_r321_sha256": "501cf49c1c4b7deed34372f47ab506b14c9d80e0d5104369cdacbaa988a8659c",
+    "w317_rewave43_series": {
+      "plan": "w317_rewave43_batch_plan.json",
+      "waves": "W317..W359",
+      "wave_count": 43,
+      "citations": 11380,
+      "this_wave": "W321",
+      "wave_index": 5,
+      "opening_wave": false,
+      "tier1_native_pure_waves": [
+        "W317",
+        "W318"
+      ],
+      "tier1_completed": true,
+      "tier2_opening_wave": false,
+      "tier2_wave_ordinal": 3,
+      "paren_debut": false,
+      "this_wave_tier": "T1M_native_mixed_high_density",
+      "record_tiers": {
+        "T1": 42,
+        "T2": 240
+      },
+      "prep_ledger": {
+        "confirmed": 281,
+        "held": 1
+      },
+      "production": {
+        "confirmed": 275,
+        "held": 7
+      },
+      "ec76_post_release_holds": [
+        "219700",
+        "219751",
+        "219752",
+        "219755",
+        "219756",
+        "219757"
+      ],
+      "ec29_hold_direction_rule": [
+        "313371"
+      ],
+      "coordinator_decision": "Option A (fail-closed), msg_cf32153544b6"
+    },
+    "t2_channel_stage": {
+      "primary_stage_sha256": "e50048123b7abf68344733e5df94609facd78bd316c3390848e2c57208491510",
+      "independent_stage_sha256": "af0b4a786f9dd154261916d0bc68532b66263b6b1ced3288eaa5b240866cefeb",
+      "port_findings_sha256_both_tracks": "d8410c66813480a9db46a67597d519143b8613e318c55fccd0ee16522c0a3343",
+      "routes": {
+        "t2_ported_proof": 239,
+        "t1_native+port": 42,
+        "native_hold": 1
+      },
+      "released_families": {
+        "p3r_self": 225,
+        "p3r_dou": 5,
+        "p3r_abbrev": 2,
+        "p3r_title": 1
+      },
+      "prep_port_findings_reproduced": true,
+      "manifest_extension_w321": 5,
+      "stage_code_identical_to_r320": true,
+      "paren_released": [
+        "219186",
+        "219263"
+      ]
+    },
+    "w320_regression_sha256": "f22a6d2a19791138497a8049e03cb15626e58f3d17352ca6bc089022be0c698f",
+    "w319_regression_sha256": "fdeb0300d108d93e05d49bade11ffec362f1f317964284bcf0b04d8f986da6d4",
+    "w318_regression_sha256": "6bfef7a5dab0a9ea87c084ec6bb6c182cca064d561e7feb42f7f109c3b2dcb00",
+    "w317_regression_sha256": "841f4e0bbb1a50ee35bdb4a04848c016dcb9876b043af2f53ec4af9988eb4c98",
+    "w316_regression_sha256": "2726bf39b8946e13214009773a065740f109864ef52e32fa619f53befa8cadc4",
+    "same_title_pin_guard_test_sha256": "05d2a59366b8e994813c83b002f4cf231074070b46dfb1025849de2f90f0ab4d",
+    "t2_tests_sha256": {
+      "test_t2_e2e.json": "ed76d82888d186419ad42cff750f54433b010c53e34e98b76e0136bedf4ad760",
+      "t2port/test_stage_ce_P.json": "b8962ceb6c0771c845472779747699eef9fdd0e76c07abf30ae9d4cbd3b0aed9",
+      "t2port/test_stage_ce_I.json": "0d354f4c353ecaf97ebfd4ad11adae03262e474c220c0ce54f861da62c62a82b",
+      "t2port/test_stage_ce_w320_P.json": "873c415aaf8425bab0127aafaf315d5d257e00f953575bc7e49a7fff5cfb57ed",
+      "t2port/test_stage_ce_w320_I.json": "f247c498b1156c6a11e04bcee5c5dbdaa240c042d2dc76a4076fcd0c2dab247c",
+      "t2port/test_stage_ce_w321_P.json": "67f887599a20b4f84d9a7b3eb66aa50c74e4ddc1fe469bde70549a8d7357f73d",
+      "t2port/test_stage_ce_w321_I.json": "49622fb2886cf9573f6cdac10348d3696f6a85737fb52e0477a43fc7e054521c",
+      "t2suite/counterexamples.json": "ff6a2024d337f36652eea2409f92e48f92973167401c782228498aa008e5b19b",
+      "test_ec10_exemption.json": "a7b4dbe0cc6a47e20f5e0fe8134e6fe5f2fd5b5e63b91e80472f4901d7c6f326"
+    },
+    "hold_reason_jp_keyerror_probe": {
+      "codes_checked": 191,
+      "missing": 0
+    },
+    "same_title_destination_gate_refinement": {
+      "rule": "catalog-title-unique gate relaxed only when 先番号 == pinned API XML LawNum == source-cited law number and 先/先出典 carry the exact target law ID (coordinator decision, Option A)",
+      "admitted": {},
+      "negative_tests_per_row": 8,
+      "admitted_rows": 0,
+      "synthetic_only": true,
+      "real_row_negative_tests": {},
+      "real_row_negative_tests_rejected": 0,
+      "synthetic_negative_tests_rejected": 8
+    },
+    "fullwidth_digit_destination_article_titles": {
+      "rule": "ArticleTitle in full-width Arabic digits accepted only as 第<全角数字>条(の<全角数字>)* equal to dart and Article@Num",
+      "rows": {}
+    }
+  },
+  "sha256": {
+    "ROUND321.md": "0ce6784bab116482bb4a4f8b121b5485662013e9766e3356adc65631e872e14e",
+    "Round321.lean": "9ff45336552a35fc5800aba4d120bfe5ec750e371fc6a0d09e57772b3b5f621c",
+    "open321": "c8154225b30fa387286aa93a5bcb08efdcc99344727b387d4c52db0670bab869",
+    "pending321": "e45f72fdd4f804ac74137e0e84d19f7a70b18f51be691099b7faade6be6cded8",
+    "round321": "bf45fdf0b33932d643993f8865f2c57e2301615c7c02931cfe30a8c6cd415caf",
+    "round321heads": "10f1fda2823c8d9bdf6140b7bca56b47c81cd037215213153af791fe9889e661",
+    "resolved321": "4c8f0ae841f2556f23aede5abbafa2494c69cf08c2427f5de550136ec2470e71",
+    "held321": "4f1c30884c1092e62ef55774183fd84d799a016028ea56e7d2ce7223227bc199",
+    "proof321": "6eee9069e566a0d57f2c60681dc10302955bb9ede77270f4c9932f92d0f7f65e",
+    "parent_inputs": {
+      "open320.bin": "9b5b416e4f6193b5a5c820733ee4bb31d391db6e1a67f7db66096e24b642b3b2",
+      "pending320.tsv": "ffdd1d44b2581ba8f41c12b1b97ac8fdfcd86cab0c80328500f722af75346c64",
+      "round320.bin": "4b91f80ba6ede9628bf9fec09f277fb80fdf04f68e9867c93464a94bd600aa6e",
+      "round320heads.bin": "c400c9866c03333029bda9352bc243297a24cd3cb7c96e9e7f77e173da00d0de",
+      "ROUND320.manifest.json": "e11c910720412231404b67d7128f6210135447906da5c8eeba3d823ad75e3a44",
+      "ROUND320.md": "d866846c77d950267a84c71bed0c02e2016485c3e78b149564ec1104842c7dcb"
+    }
+  },
+  "source_versions": {
+    "318AC0000000043": {
+      "api_xml_bytes": 204874,
+      "api_xml_sha256": "cb6bbd240451bf548de0ceaffd351aa59ca83f7736cbabe38aafbd97af4212ab",
+      "canonical_xml_equal": true,
+      "exact_bytes_equal": false,
+      "legacy_xml_bytes": 204930,
+      "legacy_xml_sha256": "1d09d3d052401c91308bb8901abdf33bc92482eb60a7f709ade7d959a6ad2f0e",
+      "revision": "318AC0000000043_20260812_508AC0000000064"
+    },
+    "325M50000040017": {
+      "api_xml_bytes": 426340,
+      "api_xml_sha256": "0ab9f316c6dcef66abb33e2a51d0c66ddc6b6a8e6491ba5a1dbbeb8917759294",
+      "canonical_xml_equal": true,
+      "exact_bytes_equal": false,
+      "legacy_xml_bytes": 426396,
+      "legacy_xml_sha256": "caa4d9d1a2173f683e9d0a0a359669066cf101f4dd6953c577ba0e0c77276751",
+      "revision": "325M50000040017_20260901_506M60000040016"
+    },
+    "326AC0100000198": {
+      "api_xml_bytes": 1199061,
+      "api_xml_sha256": "3059197bd68b45a7f72df04968d0cf333698453e30666f858fa5cdd8f6e5345c",
+      "canonical_xml_equal": true,
+      "exact_bytes_equal": false,
+      "legacy_xml_bytes": 1199117,
+      "legacy_xml_sha256": "74633d5d0ebc305f9f6a38d2ce908e47ed813e4d00146dfa20545bb5e3073760",
+      "revision": "326AC0100000198_20260812_508AC0000000064"
+    },
+    "329AC0000000119": {
+      "api_xml_bytes": 652749,
+      "api_xml_sha256": "14889fe8eb171387b975bb5563be28811f621c07f53f00d991f4c6985706bd57",
+      "canonical_xml_equal": true,
+      "exact_bytes_equal": false,
+      "legacy_xml_bytes": 652805,
+      "legacy_xml_sha256": "1ad7a12e04e946c096bab521eaf359030144e2691142ca1eb7255f7ad2668da3",
+      "revision": "329AC0000000119_20261124_508AC0000000023"
+    },
+    "332AC0000000026": {
+      "api_xml_bytes": 14474767,
+      "api_xml_sha256": "47bd965938169da27b968269b652337e851ec89c687223c0b4d0de501c4ccca2",
+      "canonical_xml_equal": true,
+      "exact_bytes_equal": false,
+      "legacy_xml_bytes": 14474807,
+      "legacy_xml_sha256": "bf2aec03af0a4418e6ffc40899d896e1ecaf31b0a272a0c33f7968fa8b462366",
+      "revision": "332AC0000000026_20261201_508AC0000000012"
+    },
+    "332CO0000000043": {
+      "api_xml_bytes": 13838354,
+      "api_xml_sha256": "416965412a9414fa1e4e1ecdec4e7e5d2e43f222fdfdf01c81678b31e1b47d39",
+      "canonical_xml_equal": true,
+      "exact_bytes_equal": false,
+      "legacy_xml_bytes": 13838410,
+      "legacy_xml_sha256": "76f63841541ec85232964a1b3d55f881bea98de14edb3abb1cbb36a2a3703987",
+      "revision": "332CO0000000043_20261201_508CO0000000098"
+    },
+    "332M50000040015": {
+      "api_xml_bytes": 7865590,
+      "api_xml_sha256": "bb865fc18a168c1b8fb85bd9bbe9451ac9330641416de66ffb7daf3221615e26",
+      "canonical_xml_equal": true,
+      "exact_bytes_equal": false,
+      "legacy_xml_bytes": 7865646,
+      "legacy_xml_sha256": "32219afee768ccaabbaffb6ce20a1fffb52efef103071f3b1d7a4cb2164dc7fd",
+      "revision": "332M50000040015_20261203_508M60000040021"
+    },
+    "340AC0000000033": {
+      "api_xml_bytes": 16437169,
+      "api_xml_sha256": "b321a51e43f01286bddd822f275467c4c08ff9d7203fabd823f7d7404fdd1238",
+      "canonical_xml_equal": true,
+      "exact_bytes_equal": false,
+      "legacy_xml_bytes": 16437209,
+      "legacy_xml_sha256": "d681e31665b64c09e9705e051000bfa8e14449cd89e59bc0ca9bcd3272bf295f",
+      "revision": "340AC0000000033_20261201_508AC0000000012"
+    },
+    "340CO0000000097": {
+      "api_xml_bytes": 6066145,
+      "api_xml_sha256": "9d1aaacd21566704e3fe317ae2f93e82f1cfd77653155f6d96ab0b7d5f6bf9c7",
+      "canonical_xml_equal": false,
+      "exact_bytes_equal": false,
+      "legacy_xml_bytes": 6065685,
+      "legacy_xml_sha256": "eebbed15b191a351d7ee9ba1237fecd6667d1dacb12bdedfcabce267e2e358e0",
+      "revision": "340CO0000000097_20261211_508CO0000000094",
+      "ec10_known_diff_exemption": "known_diff_only:article5+suppl_api_only=['令和八年一一月二七日政令第三六三号']"
+    },
+    "340M50000040011": {
+      "api_xml_bytes": 2347631,
+      "api_xml_sha256": "8c6946b04c1d45e4c29585e5ede0dbf7c7afa3d4ca2a45c67e80eb318f937ac0",
+      "canonical_xml_equal": true,
+      "exact_bytes_equal": false,
+      "legacy_xml_bytes": 2347687,
+      "legacy_xml_sha256": "90febfc36528c95ebf832e94d5f666038b1b21545c1771c1f2bbad7f39731b1a",
+      "revision": "340M50000040011_20261211_508M60000040017"
+    },
+    "340M50000040012": {
+      "api_xml_bytes": 2970558,
+      "api_xml_sha256": "3c4424314f99985689e05a4c149fa92eb549410c0a6e7c84ee9a104af1685969",
+      "canonical_xml_equal": true,
+      "exact_bytes_equal": false,
+      "legacy_xml_bytes": 2970614,
+      "legacy_xml_sha256": "9b3d8074535be6cefbbad8f0d7d15bb0166451ade1ef085bd71976f67f8eb5c0",
+      "revision": "340M50000040012_20261211_508M60000040018"
+    },
+    "343AC0000000100": {
+      "api_xml_bytes": 683754,
+      "api_xml_sha256": "0368835b7d377c104ff9f1f0301d6f8c1745d48ef1778bb94d35962e1daf93df",
+      "canonical_xml_equal": true,
+      "exact_bytes_equal": false,
+      "legacy_xml_bytes": 683810,
+      "legacy_xml_sha256": "3a9ead5d74dda399b3ac55cbdee55cb3c25966c3340d5790c396ce23dad93fb4",
+      "revision": "343AC0000000100_20261124_508AC0000000023"
+    },
+    "407AC0000000105": {
+      "api_xml_bytes": 3496426,
+      "api_xml_sha256": "35ea83d7d03fec342658ec32ea70e8c70a1409a9b6981803d593592145951c8b",
+      "canonical_xml_equal": true,
+      "exact_bytes_equal": false,
+      "legacy_xml_bytes": 3496482,
+      "legacy_xml_sha256": "8804653a37a69d853b4df901e78faf94a8c4c70d9764d9bf0cf7c17700b43c3b",
+      "revision": "407AC0000000105_20260812_508AC0000000064"
+    },
+    "430M60001FCA001": {
+      "api_xml_bytes": 335188,
+      "api_xml_sha256": "cff7de75d7516b6c35296662ad0a39109716ffc449438bb41fc8bf4f4bc0f770",
+      "canonical_xml_equal": true,
+      "exact_bytes_equal": false,
+      "legacy_xml_bytes": 335244,
+      "legacy_xml_sha256": "9ff53b6d333f9b37176938e6615436e86102bd1f6422dd7f6c64e36ec58b203f",
+      "revision": "430M60001FCA001_20261120_508M60001FCA007"
+    },
+    "507AC0000000067": {
+      "api_xml_bytes": 235046,
+      "api_xml_sha256": "70881f914f11e6061be2b0710bd7d218a9aa12ff78d2cb7f8208b06198098736",
+      "canonical_xml_equal": true,
+      "exact_bytes_equal": false,
+      "legacy_xml_bytes": 235086,
+      "legacy_xml_sha256": "45bd8d291b58312b204749e415a97c0144fe0eb0b8b6e5b53f177a371d297f80",
+      "revision": "507AC0000000067_20261211_000000000000000"
+    }
+  }
+}
