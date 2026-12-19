@@ -1,6 +1,6 @@
 ﻿# 法譜　第139次の再検査
 
-[第138次](ROUND138.md) ／ [累積差分](../../data/round139.bin) ／ [未確定](https://github.com/consulojichannel/-jp-houritu/blob/4982321de0f26600d75c4111671cd23cb891d070/data/open139.bin) ／ [反例検査](audit139.py)
+[第138次](ROUND138.md) ／ [累積差分](../../data/round139.bin) ／ [未確定](https://github.com/consulojichannel/-jp-houritu/blob/9d795a1fa5568af12c0fededf0b7fac4290d73f2/data/open139.bin) ／ [反例検査](audit139.py)
 
 元260,046件のうち収録版109,205件、制定時限定4,997件、未確定145,844件（別管理373件を含む）。
 

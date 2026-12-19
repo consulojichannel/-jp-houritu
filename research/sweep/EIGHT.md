@@ -1,6 +1,6 @@
 ﻿# 法譜　第8次の再検査
 
-[第7次](SEVEN.md) ／ [調査室](https://consulojichannel.github.io/-jp-houritu/research.html?sweep=1) ／ [累積差分](https://github.com/consulojichannel/-jp-houritu/blob/4982321de0f26600d75c4111671cd23cb891d070/data/eight.bin) ／ [保留・追補](https://github.com/consulojichannel/-jp-houritu/blob/4982321de0f26600d75c4111671cd23cb891d070/data/open8.bin) ／ [追加制定資料](acts8.json) ／ [反例検査](audit8.py)
+[第7次](SEVEN.md) ／ [調査室](https://consulojichannel.github.io/-jp-houritu/research.html?sweep=1) ／ [累積差分](https://github.com/consulojichannel/-jp-houritu/blob/9d795a1fa5568af12c0fededf0b7fac4290d73f2/data/eight.bin) ／ [保留・追補](https://github.com/consulojichannel/-jp-houritu/blob/9d795a1fa5568af12c0fededf0b7fac4290d73f2/data/open8.bin) ／ [追加制定資料](acts8.json) ／ [反例検査](audit8.py)
 
 2026-12-14の固定887,430行の内数、初版未解決293,419行を追跡。累計で収録先66,685（存在66,656、削除7、不存在候補11、資料・範囲保留11）。制定時のみ5,621は先IDなし。未確定221,113。収録先IDなし計226,734。
 
