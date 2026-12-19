@@ -14,4 +14,4 @@
 
 累計の内訳は収録先31,503（存在31,474、削除7、不存在候補11、資料・範囲保留11）、制定時のみ4,498、その他未確定257,418。合計293,419行。原文と前後、版・元条・位置・先条を確認。e-Gov XMLの見出し・削除・非表示・指定項号の構造を照合し、定義語のある規則では引用や表を避け、接続詞、当該、等の等を区別して指定範囲の用例を確認した。05区画は別途採取された300用例と照合、300件一致。単に文字列が長い名詞に含まれる例は自動確定しない。語境界の機械規則には過剰保留や誤一致の余地がある。
 
-[追加台帳](https://github.com/consulojichannel/-jp-houritu/blob/9045eb50a0a14f70031b107ae74ebf434c1deef3/data/fourth.bin) と [保留理由](../../data/fourthhold.bin) はgzip JSON、数値行IDがキー。[再検査](fourth.py) はプロジェクト直下で `python research/sweep/fourth.py`、次に `lean research/sweep/Fourth.lean`。Lean 4.12.0で終了0、配布表の条11,421、項号9,378、制定時424キー。生成ソースのSHA-256は 58ba8460848308482b9053d61da4f3cb91f738ced28342612350a4ccef558bf4。原文の解釈・抽出・適用版の同定は証明外。法的な誤りの認定ではない。
+[追加台帳](https://github.com/consulojichannel/-jp-houritu/blob/f5592327eb38d4526f656cd16f8e55af719cfe54/data/fourth.bin) と [保留理由](../../data/fourthhold.bin) はgzip JSON、数値行IDがキー。[再検査](fourth.py) はプロジェクト直下で `python research/sweep/fourth.py`、次に `lean research/sweep/Fourth.lean`。Lean 4.12.0で終了0、配布表の条11,421、項号9,378、制定時424キー。生成ソースのSHA-256は 58ba8460848308482b9053d61da4f3cb91f738ced28342612350a4ccef558bf4。原文の解釈・抽出・適用版の同定は証明外。法的な誤りの認定ではない。
