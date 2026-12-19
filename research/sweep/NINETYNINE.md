@@ -1,6 +1,6 @@
 ﻿# 法譜　第99次の再検査
 
-[第98次](NINETYEIGHT.md) ／ [累積差分](../../data/ninetynine.bin) ／ [未確定](https://github.com/consulojichannel/-jp-houritu/blob/0057a84f1096443f6955c9174186420802ce025c/data/open99.bin) ／ [反例検査](audit99.py)
+[第98次](NINETYEIGHT.md) ／ [累積差分](../../data/ninetynine.bin) ／ [未確定](https://github.com/consulojichannel/-jp-houritu/blob/1a5c36a72d8815b974b520d99fdeed03d7f687bf/data/open99.bin) ／ [反例検査](audit99.py)
 
 元260,046件のうち収録版104,783件、制定時限定4,997件、未確定150,266件（別管理373件を含む）。
 

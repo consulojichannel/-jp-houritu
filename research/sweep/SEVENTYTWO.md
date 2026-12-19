@@ -1,6 +1,6 @@
 ﻿# 法譜　第72次の再検査
 
-[第71次](SEVENTYONE.md) ／ [調査室](https://consulojichannel.github.io/-jp-houritu/research.html?sweep=1) ／ [累積差分](../../data/seventytwo.bin) ／ [残件と追補](https://github.com/consulojichannel/-jp-houritu/blob/0057a84f1096443f6955c9174186420802ce025c/data/open72.bin) ／ [反例検査](audit72.py)
+[第71次](SEVENTYONE.md) ／ [調査室](https://consulojichannel.github.io/-jp-houritu/research.html?sweep=1) ／ [累積差分](../../data/seventytwo.bin) ／ [残件と追補](https://github.com/consulojichannel/-jp-houritu/blob/1a5c36a72d8815b974b520d99fdeed03d7f687bf/data/open72.bin) ／ [反例検査](audit72.py)
 
 第3次から追跡した260,046件は収録版101,785件、制定時限定4,985件、未確定153,276件（通常152,903件と別枠373件）。初回293,419件は収録先130,739件（存在130,710、削除7、不存在候補11、資料・範囲保留11）、制定時限定9,404件、未確定153,276件。
 
