@@ -1,6 +1,6 @@
 ﻿# 法譜　第93次の再検査
 
-[第92次](NINETYTWO.md) ／ [累積差分](../../data/ninetythree.bin) ／ [未確定](https://github.com/consulojichannel/-jp-houritu/blob/275dc3788d832a8f0c632469c514c92141de0a5e/data/open93.bin) ／ [反例検査](audit93.py)
+[第92次](NINETYTWO.md) ／ [累積差分](../../data/ninetythree.bin) ／ [未確定](https://github.com/consulojichannel/-jp-houritu/blob/888b957815ead03b0d37f4deedef3656526ddacc/data/open93.bin) ／ [反例検査](audit93.py)
 
 元260,046件のうち収録版104,480件、制定時限定4,997件、未確定150,569件（別管理373件を含む）。
 
