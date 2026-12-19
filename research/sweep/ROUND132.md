@@ -1,6 +1,6 @@
 ﻿# 法譜　第132次の再検査
 
-[第131次](ROUND131.md) ／ [累積差分](../../data/round132.bin) ／ [未確定](https://github.com/consulojichannel/-jp-houritu/blob/3e6e8c4e8649ee17c10705a5d275a6a0045dd8c0/data/open132.bin) ／ [反例検査](audit132.py)
+[第131次](ROUND131.md) ／ [累積差分](../../data/round132.bin) ／ [未確定](https://github.com/consulojichannel/-jp-houritu/blob/4e1733a016722cdd39bf18d82fe1363d89928cd8/data/open132.bin) ／ [反例検査](audit132.py)
 
 元260,046件のうち収録版108,589件、制定時限定4,997件、未確定146,460件（別管理373件を含む）。
 
