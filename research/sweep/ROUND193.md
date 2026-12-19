@@ -1,6 +1,6 @@
 ﻿# 法譜　第193次の再検査
 
-[第192次](ROUND192.md) ／ [累積差分](https://github.com/consulojichannel/-jp-houritu/blob/f5592327eb38d4526f656cd16f8e55af719cfe54/data/round193.bin) ／ [未確定](https://github.com/consulojichannel/-jp-houritu/blob/f5592327eb38d4526f656cd16f8e55af719cfe54/data/open193.bin) ／ [反例検査](audit193.py)
+[第192次](ROUND192.md) ／ [累積差分](https://github.com/consulojichannel/-jp-houritu/blob/9104f1e52a9f58e6049e02cd79a69461ce17151c/data/round193.bin) ／ [未確定](https://github.com/consulojichannel/-jp-houritu/blob/9104f1e52a9f58e6049e02cd79a69461ce17151c/data/open193.bin) ／ [反例検査](audit193.py)
 
 元260,046件のうち収録版114,369件、制定時限定4,997件、未確定140,680件（別管理373件を含む）。
 
