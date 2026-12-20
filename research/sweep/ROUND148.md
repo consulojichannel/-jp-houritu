@@ -1,6 +1,6 @@
 ﻿# 法譜　第148次の再検査
 
-[第147次](ROUND147.md) ／ [累積差分](../../data/round148.bin) ／ [未確定](https://github.com/consulojichannel/-jp-houritu/blob/ad6cbcad8b63fff69c447d3bf7e79a94d27e92a9/data/open148.bin) ／ [反例検査](audit148.py)
+[第147次](ROUND147.md) ／ [累積差分](../../data/round148.bin) ／ [未確定](https://github.com/consulojichannel/-jp-houritu/blob/9ac332253b45cb32632ee51a2617fde66f2da98c/data/open148.bin) ／ [反例検査](audit148.py)
 
 元260,046件のうち収録版109,905件、制定時限定4,997件、未確定145,144件（別管理373件を含む）。
 
