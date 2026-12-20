@@ -10,7 +10,7 @@
 <p>番号の不一致は調査の出発点です。旧法や経過措置、機械抽出の誤りが含まれます。</p>
 <nav><a href="desk.html">ノートで比較</a><a href="?sweep=1">再照合 293,419件</a><a href="#JP261214-000674">施行法93条</a><a href="#JP261214-792280">改正前の年金法</a><a href="#JP261214-014312">枝番号の誤読</a><a href="#JP261214-000460">裁判例・相続分</a><a href="#JP261214-000489">裁判例・時効</a></nav>
 <details><summary>調査した範囲と残件</summary><div id=counts></div>
-<p>本則の「第…条」から抽出。参照先の基本附則は区別。上の数は初版。初版の不存在候補2,102件と再照合で追加した11件は別の行です。未解決293,419行を全件再照合し、収録版に172,746行、固定版（履歴XML・最高裁判所規則PDF・衆議院制定法律HTML）に313行、制定時のみ9,416行、その他未確定110,944行。制定時だけの一致は現行先未確定です。<a href="https://github.com/consulojichannel/-jp-houritu/tree/main/research/sweep">方法・留保・個別資料</a>。候補・削除・保留等2,952件と出題・裁判例関連45件に台帳があります。初版の立法資料は766法令中336法令で索引または制定法律一覧まで照合。初版で両側未確認の266件を再調査し、43件に直接資料、214件に関連資料を追加。履歴比較は参照元2,952件、先の本則2,769件。附則183件のうち過去の同番号を123件で確認、60件は未確認。<a href="https://github.com/consulojichannel/-jp-houritu/tree/91326aca11c62939c2cb0ddab4c65cffd712b83b/research/followup">追跡調査433件・訂正6件</a>。個人起草者や個別の立法理由の全件調査は未実施。裁判例確認は旧民法2条文、2件のみ。</p></details>
+<p>本則の「第…条」から抽出。参照先の基本附則は区別。上の数は初版。初版の不存在候補2,102件と再照合で追加した11件は別の行です。未解決293,419行を全件再照合し、収録版に173,685行（うちSchema v2の範囲・列挙・括弧付き複数先参照939行）、固定版（履歴XML・最高裁判所規則PDF・衆議院制定法律HTML）に313行、制定時のみ9,416行、その他未確定110,005行。制定時だけの一致は現行先未確定です。<a href="https://github.com/consulojichannel/-jp-houritu/tree/main/research/sweep">方法・留保・個別資料</a>。候補・削除・保留等2,952件と出題・裁判例関連45件に台帳があります。初版の立法資料は766法令中336法令で索引または制定法律一覧まで照合。初版で両側未確認の266件を再調査し、43件に直接資料、214件に関連資料を追加。履歴比較は参照元2,952件、先の本則2,769件。附則183件のうち過去の同番号を123件で確認、60件は未確認。<a href="https://github.com/consulojichannel/-jp-houritu/tree/91326aca11c62939c2cb0ddab4c65cffd712b83b/research/followup">追跡調査433件・訂正6件</a>。個人起草者や個別の立法理由の全件調査は未実施。裁判例確認は旧民法2条文、2件のみ。</p></details>
 <form id=form><div class=grid>
 <label>参照元の法令名・ID<input id=src placeholder="民法施行法"></label><label>元の条番号<input id=sn placeholder="93 / 12の2"></label>
 <label>参照先の法令名・ID<input id=dst placeholder="民法"></label><label>先の条番号<input id=tn placeholder="1057"></label>
@@ -90,7 +90,7 @@ async function openSnapshot(name, spec) {
 
 async function getPack(name){
  if(!cached.has(name)){
-  let p=name==='open336'?openSnapshot(name,{"n":336,"base":160,"baseSHA":"3353a42a4656c39124e99cd14a830655360fde73b9e70170eba817a0361fc559","patchSHA":"6b0bdf174e9af0861ac6432aaa072039600cbe24273b115012e6a8ca3cb4b30a","fullSHA":"774c78aa41e3a657c56262cefdae2fea4d736e6c8f529f98a4b20a6b37b8c3bd","pin":"abcdca459d78335d977ff3ca67f0bd52c37f2a9e"}):(async()=>{
+  let p=name==='open337'?openSnapshot(name,{"n":337,"base":160,"baseSHA":"3353a42a4656c39124e99cd14a830655360fde73b9e70170eba817a0361fc559","patchSHA":"9a18b5398e10da7bc5903c99083c1b1de7862a7b157a380a6bb43ca677e11ce2","fullSHA":"1961617c6ac4ec936dd32260edbcb8b9582432a78dae8eeaa228364ecf9cacc5","pin":"d517e291b9a04e45f26a898a96b7f72eaf9e3f8e"}):(async()=>{
    let resp
    for(let attempt=0;attempt<3;attempt++){
     try{resp=await fetch(new URL('data/'+name+'.bin',document.baseURI));if(resp.ok)break}
@@ -118,13 +118,23 @@ let evidence={}
 let openReasons={}
 function patched(d,z){
  const entry=d&&openReasons.未確定?.[Number(d.ID.slice(-6))]
- if(entry){const more=openReasons.追補?.[Number(d.ID.slice(-6))]?.追跡;if(more&&!entry[1].includes(more))d={...d,追加確認:'前次追補　'+more+'。 '+d.追加確認};const [test,need]=openReasons.方法と再開条件[entry[0]-1];d={...d,追加確認:'第336次の試行　'+test+' ／ 保留　'+entry[1]+' ／ 再開に必要な資料　'+need+'。 '+d.追加確認}}
+ if(entry){const more=openReasons.追補?.[Number(d.ID.slice(-6))]?.追跡;if(more&&!entry[1].includes(more))d={...d,追加確認:'前次追補　'+more+'。 '+d.追加確認};const [test,need]=openReasons.方法と再開条件[entry[0]-1];d={...d,追加確認:'第337次の試行　'+test+' ／ 保留　'+entry[1]+' ／ 再開に必要な資料　'+need+'。 '+d.追加確認}}
  const v=d&&evidence[Number(d.ID.slice(-6))];if(v&&!z)return {...d,追加確認:v.理由+'。適用時点は未確定。 '+d.追加確認,附則追跡:v};return z?{...d,...z,附則追跡:z.附則追跡||v,規則:z.方式,比較のみ:[],追加確認:(z.再構成?'初回は本則として抽出。'+z.再構成+' 起点の原文「'+(z.起点原文||z.根拠)+'」 ':'')+'確認したのは'+z.照合版+'の番号表です。適用時点や文意は未確定です。'+(z.掲載照合?' 掲載先の追跡（追加計上なし） '+z.掲載照合.理由:'')+(z.附則追跡?' ／ 個別資料の照合　'+z.附則追跡.根拠+' 個別の適用条件は未確定。':'')}:d}
 let Z,U={},inSweep=false
 function viewRow(i,detail=false){
  const original=I.rows[i-1],v=U[i]
  if(!v||!(detail||inSweep))return original
  return [original[0],original[1],v[0],original[3],S.indexOf(v[1]),v[2]]
+}
+const v2NodeLabel=n=>'第'+String(n.article).replaceAll('_','の')+'条'+(n.para?'第'+n.para+'項':'')+(n.item?'第'+String(n.item).replaceAll('_','の')+'号':'')+(n.part?' '+n.part:'')
+const v2PolLabel={exclude:'除外',limit:'限定',include:'包含',cond:'条件',heading:'見出し'}
+function renderV2Block(z,b,w){
+ const v2=z?.v2;if(!v2)return ''
+ const nodes=(v2.nodes||[]).map(n=>'<span class="v2-node">'+esc(v2NodeLabel(n))+'</span>')
+ const head=nodes.slice(0,24).join(' '),more=nodes.length>24?'<details><summary>残り'+(nodes.length-24)+'件を表示</summary>'+nodes.slice(24).join(' ')+'</details>':''
+ const sk=(v2.skipped||[]).length?'<p class="v2-skip">削除スキップ（非補間）: '+v2.skipped.map(n=>esc(v2NodeLabel(n))).join('・')+'</p>':''
+ const mods=(v2.mods||[]).length?'<ul class="v2-mods">'+v2.mods.map(m=>'<li><span class="chip">'+esc((m.polarity||[]).map(p=>v2PolLabel[p]||p).join('・'))+'</span> '+esc(m.clause_text||'')+'</li>').join('')+'</ul>':''
+ return '<section class="v2-block"><h3>複数・修飾参照（Schema v2 / '+esc(v2.cls)+'）</h3><p>展開対象 '+nodes.length+' 件: '+head+'</p>'+more+sk+mods+'</section>'
 }
 function sweepInfo(a,note,displayID){
  if(!a)return ''
@@ -140,7 +150,7 @@ function sweepInfo(a,note,displayID){
   if(a?.先API!==a?.API && a?.先API?.startsWith('https://laws.e-gov.go.jp/api/2/law_data/'))links+=' '+ext(a.先API,'参照先 e-Gov API v2 ／ '+a.先取得+' ／ SHA-256 '+a.先XML_SHA256.slice(0,12))+'\n'
  if(a.改正附則照合)links+=' '+ext(a.改正附則照合[0].版,'改正附則にも同番号あり・掲載先は別法令')
  if(a.定義出典)links+=' '+ext(a.定義出典,'略称の定義元')
- return '<section id=sweepnote><small>初版 未解決 ／ 機械再照合</small><h2>'+esc(a.規則)+'</h2><p>'+esc(a.根拠)+'</p><p>第'+esc(a.項)+'項付近・本文'+a.行+'行目'+(a.表列?'・表の物理'+a.表列+'列目':'')+' ／ '+esc(a.周辺標識.join('・'))+'</p><p>'+esc(a.追加確認)+'</p>'+a.比較のみ.map(([id,k,s])=>'<p>比較のみ　'+esc(C.laws[k].title)+' ／ '+s+(id?'　'+stable(id):'')+'</p>').join('')+'<p>'+links+'</p>'+amendmentProof(a,displayID)+(note?'<blockquote>'+esc(note[0])+ext(note[1],'公的資料の該当箇所')+'</blockquote>':'')+ext(hub+'/tree/'+revision+'/research/sweep','方法・集計・限界')+'<a href="desk.html#'+a.ID+'">ノートで開く</a></section>'
+ return '<section id=sweepnote><small>初版 未解決 ／ 機械再照合</small><h2>'+esc(a.規則)+'</h2><p>'+esc(a.根拠)+'</p><p>第'+esc(a.項)+'項付近・本文'+a.行+'行目'+(a.表列?'・表の物理'+a.表列+'列目':'')+' ／ '+esc(a.周辺標識.join('・'))+'</p><p>'+esc(a.追加確認)+'</p>'+a.比較のみ.map(([id,k,s])=>'<p>比較のみ　'+esc(C.laws[k].title)+' ／ '+s+(id?'　'+stable(id):'')+'</p>').join('')+'<p>'+links+'</p>'+renderV2Block(a,a.先,a.附則)+amendmentProof(a,displayID)+(note?'<blockquote>'+esc(note[0])+ext(note[1],'公的資料の該当箇所')+'</blockquote>':'')+ext(hub+'/tree/'+revision+'/research/sweep','方法・集計・限界')+'<a href="desk.html#'+a.ID+'">ノートで開く</a></section>'
 }
 let C,I,F,K,S,rows=[],page=0,mode=false,serial=0
 const title=i=>C.laws[K[i]]?.title||'未特定',fn=x=>x.toLocaleString('ja'),norm=x=>x.trim().normalize('NFKC').replace(/第|条|\s/g,'').replace(/[のノ-]/g,'_')
@@ -270,12 +280,12 @@ async function route(){
  if(ticket!==serial)return
  const detail=patched(extra[i],Z[i])
  const court=!w&&F.cases[b+'/'+t]
- panel.innerHTML=back+'<h1>事件ファイル　'+key+'<br><span class=num>'+state+'</span></h1><p>基準日・機械照合日 2026-12-14 ／ '+(detail?'再照合台帳':r?'調査台帳 v1':'個別史料未調査')+'</p><h2>'+nm(x,s)+' → '+(w?'附則 ':'')+(v===8?esc(Z[i].先名称)+' '+numLabel(t):nm(y,t))+'</h2><blockquote>'+esc(detail?.前後||row[4])+'</blockquote><p>機械抽出　'+esc(detail?'初版 '+row[7]:row[7])+' ／ '+esc(row[8])+'</p><p>'+esc(r?.finding||'個別の解釈は未調査。')+'</p><p>'+esc(r?.proof||(v===8?'Lean 4 制定時の番号表のみ・現行未確定':v===0||detail&&[2,3].includes(v)?'Lean 4 native_decide 番号表のみ':'Lean 判定対象外'))+'。抽出、法令や版の推定、解釈は証明外です。不一致は法的誤りを意味しません。</p>'+sweepInfo(detail,notes[i],i)+railway(i)+renderFollow(i)+events(i,r)+reports(i,a,s,b,t,title(x),v===8?Z[i].先名称:title(y),Z[i]?'data/round336.bin':detail?'data/sweep'+Math.floor(i/10000)+'.bin':r?.file,w?'附則':'本則')+left+right+(courtLinks(court)||'<p>個別の裁判例は未調査です。</p>')+'<p>原案執筆者・個別の立法理由　'+(a==='131AC0000000011'&&['90','93','95'].includes(s)?'確認した資料からは特定できません。':'未調査')+'</p>'+back
+ panel.innerHTML=back+'<h1>事件ファイル　'+key+'<br><span class=num>'+state+'</span></h1><p>基準日・機械照合日 2026-12-14 ／ '+(detail?'再照合台帳':r?'調査台帳 v1':'個別史料未調査')+'</p><h2>'+nm(x,s)+' → '+(w?'附則 ':'')+(v===8?esc(Z[i].先名称)+' '+numLabel(t):nm(y,t))+'</h2><blockquote>'+esc(detail?.前後||row[4])+'</blockquote><p>機械抽出　'+esc(detail?'初版 '+row[7]:row[7])+' ／ '+esc(row[8])+'</p><p>'+esc(r?.finding||'個別の解釈は未調査。')+'</p><p>'+esc(r?.proof||(v===8?'Lean 4 制定時の番号表のみ・現行未確定':v===0||detail&&[2,3].includes(v)?'Lean 4 native_decide 番号表のみ':'Lean 判定対象外'))+'。抽出、法令や版の推定、解釈は証明外です。不一致は法的誤りを意味しません。</p>'+sweepInfo(detail,notes[i],i)+railway(i)+renderFollow(i)+events(i,r)+reports(i,a,s,b,t,title(x),v===8?Z[i].先名称:title(y),Z[i]?'data/round337.bin':detail?'data/sweep'+Math.floor(i/10000)+'.bin':r?.file,w?'附則':'本則')+left+right+(courtLinks(court)||'<p>個別の裁判例は未調査です。</p>')+'<p>原案執筆者・個別の立法理由　'+(a==='131AC0000000011'&&['90','93','95'].includes(s)?'確認した資料からは特定できません。':'未調査')+'</p>'+back
  panel.focus();scrollTo(0,0)
 }
 function fail(){$('status').textContent='読込失敗。通信を確認し再読み込みしてください。'}
 window.addEventListener('unhandledrejection',fail)
-Promise.all(['catalog','register','findings','sweepindex','round336web','notices','open336'].map(getPack).concat(getPack('blockamendb').then(rows=>{amendmentRows=rows}).catch(e=>console.warn('改正附則の補証を表示できません',e)))).then(data=>{
+Promise.all(['catalog','register','findings','sweepindex','round337web','notices','open337'].map(getPack).concat(getPack('blockamendb').then(rows=>{amendmentRows=rows}).catch(e=>console.warn('改正附則の補証を表示できません',e)))).then(data=>{
  [C,I,F,U,Z,evidence,openReasons]=data;K=I.keys;applyFurther(U,Z,K);S=Object.keys(I.states)
  S.forEach(k=>$('state').add(new Option(k,k)));$('state').value='不存在候補'
  $('counts').textContent=S.map(k=>k+' '+fn(I.states[k])).join(' ／ ')
