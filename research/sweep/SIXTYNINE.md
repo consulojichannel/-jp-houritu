@@ -1,6 +1,6 @@
 ﻿# 法譜　第69次の再検査
 
-[第68次](SIXTYEIGHT.md) ／ [調査室](https://consulojichannel.github.io/-jp-houritu/research.html?sweep=1) ／ [累積差分](../../data/sixtynine.bin) ／ [残件と追補](https://github.com/consulojichannel/-jp-houritu/blob/e8e6864cc7aed86dfc45859af93c25406d75d97b/data/open69.bin) ／ [反例検査](audit69.py)
+[第68次](SIXTYEIGHT.md) ／ [調査室](https://consulojichannel.github.io/-jp-houritu/research.html?sweep=1) ／ [累積差分](../../data/sixtynine.bin) ／ [残件と追補](https://github.com/consulojichannel/-jp-houritu/blob/40f200225abb12fba7a5775fdcf44b79be0213ea/data/open69.bin) ／ [反例検査](audit69.py)
 
 第3次から追跡した260,046件のうち、収録版101,361件、制定時限定4,972件、未確定153,713件（通常153,340件と別枠373件）。初回293,419件では収録先130,315件（存在130,286、削除7、不存在候補11、資料・範囲保留11）、制定時限定9,391件、未確定153,713件。
 
