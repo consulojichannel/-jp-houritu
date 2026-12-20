@@ -14,6 +14,16 @@ function amendmentProof(d,displayID){
 }
 const ext=(u,n)=>'<a href="'+esc(u)+'" target="_blank" rel="noopener noreferrer">'+esc(n)+' ↗</a>'
 const id=i=>'JP261214-'+String(i).padStart(6,'0'),num=n=>(n.startsWith('S')?'附則 ':'')+'第'+n.replace(/^S/,'').replaceAll('_','の')+'条'
+const v2NodeLabel=n=>'第'+String(n.article).replaceAll('_','の')+'条'+(n.para?'第'+n.para+'項':'')+(n.item?'第'+String(n.item).replaceAll('_','の')+'号':'')+(n.part?' '+n.part:'')
+const v2PolLabel={exclude:'除外',limit:'限定',include:'包含',cond:'条件',heading:'見出し'}
+function renderV2Block(z,b,w){
+ const v2=z?.v2;if(!v2)return ''
+ const nodes=(v2.nodes||[]).map(n=>'<span class="v2-node">'+(b?link(key(b,(w?'S':'')+n.article),v2NodeLabel(n)):esc(v2NodeLabel(n)))+'</span>')
+ const head=nodes.slice(0,24).join(' '),more=nodes.length>24?'<details><summary>残り'+(nodes.length-24)+'件を表示</summary>'+nodes.slice(24).join(' ')+'</details>':''
+ const sk=(v2.skipped||[]).length?'<p class="v2-skip">削除スキップ（非補間）: '+v2.skipped.map(n=>esc(v2NodeLabel(n))).join('・')+'</p>':''
+ const mods=(v2.mods||[]).length?'<ul class="v2-mods">'+v2.mods.map(m=>'<li><span class="chip">'+esc((m.polarity||[]).map(p=>v2PolLabel[p]||p).join('・'))+'</span> '+esc(m.clause_text||'')+'</li>').join('')+'</ul>':''
+ return '<section class="v2-block"><h3>複数・修飾参照（Schema v2 / '+esc(v2.cls)+'）</h3><p>展開対象 '+nodes.length+' 件: '+head+'</p>'+more+sk+mods+'</section>'
+}
 const cache=new Map()
 function load(n){
  if(!cache.has(n)){
@@ -35,7 +45,7 @@ let evidence={}
 let openReasons={}
 function patched(d,z){
  const entry=d&&openReasons.未確定?.[Number(d.ID.slice(-6))]
- if(entry){const more=openReasons.追補?.[Number(d.ID.slice(-6))]?.追跡;if(more&&!entry[1].includes(more))d={...d,追加確認:'前次追補　'+more+'。 '+d.追加確認};const [test,need]=openReasons.方法と再開条件[entry[0]-1];d={...d,追加確認:'第336次の試行　'+test+' ／ 保留　'+entry[1]+' ／ 再開に必要な資料　'+need+'。 '+d.追加確認}}
+ if(entry){const more=openReasons.追補?.[Number(d.ID.slice(-6))]?.追跡;if(more&&!entry[1].includes(more))d={...d,追加確認:'前次追補　'+more+'。 '+d.追加確認};const [test,need]=openReasons.方法と再開条件[entry[0]-1];d={...d,追加確認:'第337次の試行　'+test+' ／ 保留　'+entry[1]+' ／ 再開に必要な資料　'+need+'。 '+d.追加確認}}
  const v=d&&evidence[Number(d.ID.slice(-6))];if(v&&!z)return {...d,追加確認:v.理由+'。適用時点は未確定。 '+d.追加確認,附則追跡:v};return z?{...d,...z,附則追跡:z.附則追跡||v,規則:z.方式,比較のみ:[],追加確認:(z.再構成?'初回は本則として抽出。'+z.再構成+' 起点の原文「'+(z.起点原文||z.根拠)+'」 ':'')+'確認したのは'+z.照合版+'の番号表です。適用時点や文意は未確定です。'+(z.掲載照合?' 掲載先の追跡（追加計上なし） '+z.掲載照合.理由:'')+(z.附則追跡?' ／ 個別資料の照合　'+z.附則追跡.根拠+' 個別の適用条件は未確定。':'')}:d}
 let Z,C,I,F,U,N,K,S,active,prior,tag='',tabs=[],saved=[],compare=false,serial=0
 const title=k=>C[k]?.title||'未特定',short=(s,n=20)=>s.length>n?s.slice(0,n)+'…':s
@@ -121,6 +131,7 @@ async function note(v){
   text+='<span class=chip>'+st+'</span> '+(d?'初版未解決・再照合':'初版の機械判定')+(st==='不存在候補'?'<p class=warning>収録版の番号表に一致なし。旧法の参照などがあり、法的な誤りとは限りません。</p>':'')+'<h2>参照元 → 参照先</h2>'+link(art)+' → '+(b?link(target):'法令未確定 '+num(t))
   text+='<div class=doc>'+esc(d?.前後||r[4])+'</div><h2>照合の根拠</h2><p>'+esc(d?d.規則+' ／ '+d.根拠:r[7]+' ／ '+(r[8]||F.notes[i]?.finding||''))+'</p>'
   if(d)text+='<p>'+esc(d.追加確認)+'</p>'
+  text+=renderV2Block(Z[i],b,U[i]?U[i][2]:0)
   text+=amendmentProof(d,i)
   for(const u of openReasons.追補?.[i]?.資料||[])text+=ext(u,'保留の追補資料')
   if(Z[i]?.別作用域出典?.startsWith('https://github.com/consulojichannel/'))text+=ext(Z[i].別作用域出典,'旧版の比較資料')
@@ -183,7 +194,7 @@ async function openNote(){
 }
 function fail(){$('notice').textContent='読込に失敗しました。接続とIDを確認し再読み込みしてください。'}
 window.addEventListener('unhandledrejection',fail)
-Promise.all(['catalog','register','findings','sweepindex','sweepnotes','round336web','notices','open336'].map(load).concat(load('blockamendb').then(rows=>{amendmentRows=rows}).catch(e=>console.warn('改正附則の補証を表示できません',e)))).then(([c,i,f,u,n,z,ev,why])=>{evidence=ev;openReasons=why;
+Promise.all(['catalog','register','findings','sweepindex','sweepnotes','round337web','notices','open337'].map(load).concat(load('blockamendb').then(rows=>{amendmentRows=rows}).catch(e=>console.warn('改正附則の補証を表示できません',e)))).then(([c,i,f,u,n,z,ev,why])=>{evidence=ev;openReasons=why;
  C=c.laws;I=i;F=f;U=u;N=n;K=i.keys;Z=z;applyFurther(U,Z,K);S=Object.keys(i.states);tabs=[id(674),id(535)]
  try{saved=JSON.parse(localStorage.getItem('law-notes1')||'[]').filter(valid)}catch{}
  $('special').innerHTML=[id(674),id(535),id(64617),...Object.keys(F.cases).map(k=>'case-'+k)].map(k=>link(k)).join('')
