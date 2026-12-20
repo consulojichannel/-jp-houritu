@@ -1,6 +1,6 @@
 ﻿# 法譜　第6次の再照合
 
-[前段](WAVE5.md) ／ [調査室](https://consulojichannel.github.io/-jp-houritu/research.html?sweep=1) ／ [累積差分 gzip JSON](https://github.com/consulojichannel/-jp-houritu/blob/e17f83acbc8d8c60ef43cfdb2e17745a5a874f73/data/six.bin) ／ [版別索引](https://github.com/consulojichannel/-jp-houritu/blob/e17f83acbc8d8c60ef43cfdb2e17745a5a874f73/data/sixheads.bin)
+[前段](WAVE5.md) ／ [調査室](https://consulojichannel.github.io/-jp-houritu/research.html?sweep=1) ／ [累積差分 gzip JSON](https://github.com/consulojichannel/-jp-houritu/blob/ad6cbcad8b63fff69c447d3bf7e79a94d27e92a9/data/six.bin) ／ [版別索引](https://github.com/consulojichannel/-jp-houritu/blob/ad6cbcad8b63fff69c447d3bf7e79a94d27e92a9/data/sixheads.bin)
 
 2026-12-14の固定した887,430行中、初版未解決293,419行を追跡。収録先52,656（存在52,627、削除7、不存在候補11、資料・範囲保留11）。制定時のみ4,602は先IDを空欄に維持。未確定236,161。収録先IDなし計240,763。
 
