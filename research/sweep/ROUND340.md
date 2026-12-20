@@ -1,0 +1,197 @@
+# Round 340 formal integration
+
+[前次の未確定スナップショット](../../data/open339.bin) ／ [累積差分](../../data/round340.bin) ／ [今回の未確定スナップショット](../../data/open340.bin)
+
+Formal Lean 4.12.0 proof verified (`Round340.lean` SHA-256 `84105546915dc6336bad9f056fde1b9cfaf85a35650f8310bdcc4f5d921cde9b`, `round340.bin` SHA-256 `8b4ce7f238c12897b9506b755bbdde33609d96173898788e426e36ec4b639e4e`, `open340.bin` SHA-256 `ccaffd3629a43b729bd062fae77f2ec05b1083d789e580608a39b9040a4fbeb5`, `round340heads.bin` SHA-256 `3cd305e7709d28aecbc83f368d472d3e23f1bb640a74f220a2828bba30718fcb`, independent 2-run exit code 0). Parent inputs match R339 published state (`pending339.tsv` `70c9bfe9ee3b53b952d391b8cd993cf523ed65eeb6261ad0c44fc85b49b7c1f8`, `open339.bin` `cbcbbe680a8e65f5ee58cf2b7a71e2d25426b7a4ac2ee8f2d7ae641b3d752708`, `round339.bin` `200ebfaec68dfdfe4c498a8006573a18b1981eab6faeda1858ceefe35ea7b0be`). Round 340 -- the **50th consecutive release** -- integrates the fourth wave **`V2M04`** of the 7-wave Schema v2 master plan (`schema_v2_6598_master_plan.json`; wave groups W1_0135 334, W2_0215 395, W3_0315 210): **939** unconditional primary-source confirmed citations whose destination is a range / list / parenthesised multi-node expression, expanded to **3,734 target nodes** (4 rows skip 4 deleted articles on 2 coordinates -- `329M50000100037` Art. 64 (already proved absent in R339) and `344AC0000000064` Art. 42-7 (new) -- never interpolated; 319 modifiers), from 177 source laws to 256 destination laws on 289 catalogue current revisions (568 same-law + 371 cross-law; MainProvision 939, original SupplProvision 0), reducing remaining unconfirmed to **107,188 -- below 108,000** and lifting the cumulative round ledger to **180,981 rows**. Structure classes (9): 230 `S1_article_range`, 172 `S6_subunit_list`, 158 `S4_kakugo`, 91 `S8_node_limitation_paren`, 89 `S9_node_inclusion_paren`, 66 `S13_range_with_modifier`, 60 `S2_para_range`, 39 `S3_item_range`, 34 `S7_node_exclusion_paren`. Each row is published as an ordinary `存在` row on its anchor article plus `schema_version = 2` and the compact `v2` payload; every row of `round339.bin` (177,225 Schema v1 + 939 V2M01 + 939 V2M02 + 939 V2M03 Schema v2) is byte-unchanged (re-serialising `round340.bin` without the 939 V2M04 rows reproduces `round339.bin` byte-for-byte). `round340heads.bin` registers the paragraph / item structure of every target-node article, and `Round340.lean` proves all V2M01 + V2M02 + V2M03 + V2M04 node coordinates (`vnode`) next to the v1 groups, that all 8 skipped deleted article coordinates are absent, and that none of the 6 deleted item coordinates is a required node. Both tracks of the unchanged Schema v2 stage (`v2_engine/`, engine_sig `ae5837d60f7e2a99`; Track P `sources.sqlite` + regex, Track I `laws.zip` + no-`re` code-point tokenizer; owner modes 19, eval modes `full_auto_ec1_182` 710, `proved_owner_ec119_182` 229) re-derive the destination law, anchor and every node from the pinned XML under the unified EC#1..EC#182 guard suite; strictly held: **0** -- exactly as the V2M04 prep predicted (939/0, zero divergence). Resolution logs are byte-identical to each other and to the sealed prep replica (`935d1ad5ba400dfd…`), all 708 run outputs are byte-identical, and the R340 code reproduces the sealed R339 V2M03 (939/0), R338 V2M02 (939/0), R337 V2M01 (939/0), R336 H01–H05 (532/0), R335 (1,084/0), R334 (1,085/0), R333 (1,085/0), R332 (1,085/0), R331 (1,376/11), R330 (1,103/8), R329 (1,094/5), R328 (1,071/25), R327 (1,033/20), R326 (1,111/6), R325 (1,083/17), R324 (1,065/11), R323 (1,000/12), W322 (214/3), W321 (275/7), W320 (204/1), W319 (312/1), W318 (155/0), W317 (157/0) and W316 (146/69) bundles byte-for-byte. No destination title is catalogue-shared (`DUP_EXPECTED = {}`); no literal-only divergence (`SPEC_LITERAL_ONLY_OK = {}`). The Japanese hold-reason map is the R339 302-code map byte-for-byte (0 new codes, KeyError 0). `egov_v2/future_wave_preflight.py` keeps its 3,149 registered revisions, 57 `S:` probes, the `OS:9` probe, the `H:/P:/D:` projection and the V2M01–V2M03 probes byte-unchanged, registers 9 new revisions (+33 article probes) and extends 203 existing revisions (+1,093 probes), 3,158 revisions in total, and verifies the SHA-256 signed `v2m04_preflight_meta.json` (manifest binding + detached signature + payload hash); the resolver now fails closed when a manifest-registered meta file is missing (`v2_meta_file_missing`, no silent v1 downgrade), proved by 5 non-tautological in-preflight tamper tests that call the real resolver (all rejected). Live Wave 340 preflight `preflight_ready` (289 current pins, 1,846 v2 probes verified, 16/16 invalid inputs rejected). Formal designs: `design6133.md`..`design6309.md` (177).
+
+## Decisions
+
+- **6133 (`211M10000040031` 国債規則 → 1 dst)**: accept **4** (20 target nodes); strictly hold **0** (none).
+- **6134 (`212M10000808001` 軌道建設規程 → 1 dst)**: accept **6** (8 target nodes); strictly hold **0** (none).
+- **6135 (`215M10000008036` 健康保険法施行規則 → 2 dst)**: accept **5** (17 target nodes); strictly hold **0** (none).
+- **6136 (`306AC0000000015` 抵当証券法 → 2 dst)**: accept **5** (34 target nodes); strictly hold **0** (none).
+- **6137 (`308AC0000000011` 船舶安全法 → 1 dst)**: accept **5** (49 target nodes); strictly hold **0** (none).
+- **6138 (`313M10000808001` 陸上交通事業調整法施行規則 → 1 dst)**: accept **4** (14 target nodes); strictly hold **0** (none).
+- **6139 (`315M10000100005` 船員保険法施行規則 → 3 dst)**: accept **6** (12 target nodes); strictly hold **0** (none).
+- **6140 (`322AC0000000050` 労働者災害補償保険法 → 1 dst)**: accept **4** (12 target nodes); strictly hold **0** (none).
+- **6141 (`322AC0000000164` 児童福祉法 → 3 dst)**: accept **4** (6 target nodes); strictly hold **0** (none).
+- **6142 (`322AC0000000185` 農業保険法 → 2 dst)**: accept **5** (14 target nodes); strictly hold **0** (none).
+- **6143 (`322AC1000000136` 最高裁判所裁判官国民審査法 → 1 dst)**: accept **4** (10 target nodes); strictly hold **0** (none).
+- **6144 (`322CO0000000016` 地方自治法施行令 → 3 dst)**: accept **5** (29 target nodes); strictly hold **0** (none).
+- **6145 (`322M40000040094` 支出官事務規程 → 3 dst)**: accept **5** (10 target nodes); strictly hold **0** (none).
+- **6146 (`322M40000800023` 船員法施行規則 → 1 dst)**: accept **4** (11 target nodes); strictly hold **0** (none).
+- **6147 (`323AC0000000122` 風俗営業等の規制及び業務の適正化等に関する法律 → 3 dst)**: accept **5** (13 target nodes); strictly hold **0** (none).
+- **6148 (`323AC0000000193` 損害保険料率算出団体に関する法律 → 2 dst)**: accept **5** (21 target nodes); strictly hold **0** (none).
+- **6149 (`323CO0000000354` 検察審査会法施行令 → 2 dst)**: accept **5** (18 target nodes); strictly hold **0** (none).
+- **6150 (`323M40000800032` 船員職業安定法施行規則 → 2 dst)**: accept **5** (47 target nodes); strictly hold **0** (none).
+- **6151 (`324AC1000000205` 弁護士法 → 1 dst)**: accept **5** (5 target nodes); strictly hold **0** (none).
+- **6152 (`325AC0000000073` 相続税法 → 2 dst)**: accept **4** (13 target nodes); strictly hold **0** (none).
+- **6153 (`325AC0000000177` 船主相互保険組合法 → 3 dst)**: accept **6** (18 target nodes); strictly hold **0** (none).
+- **6154 (`325AC1000000137` 漁港及び漁場の整備等に関する法律 → 2 dst)**: accept **6** (18 target nodes); strictly hold **0** (none).
+- **6155 (`325AC1000000197` 司法書士法 → 2 dst)**: accept **6** (10 target nodes); strictly hold **0** (none).
+- **6156 (`325AC1000000202` 建築士法 → 2 dst)**: accept **5** (9 target nodes); strictly hold **0** (none).
+- **6157 (`325M50000040017` 相続税法施行規則 → 1 dst)**: accept **4** (16 target nodes); strictly hold **0** (none).
+- **6158 (`325M50000040037` 資産再評価法施行規則 → 2 dst)**: accept **4** (25 target nodes); strictly hold **0** (none).
+- **6159 (`325M50000080012` 私立学校法施行規則 → 1 dst)**: accept **4** (17 target nodes); strictly hold **0** (none).
+- **6160 (`325M50000800042` 造船法施行規則 → 1 dst)**: accept **4** (11 target nodes); strictly hold **0** (none).
+- **6161 (`325M50080000010` 放送法施行規則 → 2 dst)**: accept **5** (20 target nodes); strictly hold **0** (none).
+- **6162 (`325M50080000018` 無線設備規則 → 1 dst)**: accept **4** (12 target nodes); strictly hold **0** (none).
+- **6163 (`326AC0100000219` 土地収用法 → 2 dst)**: accept **4** (7 target nodes); strictly hold **0** (none).
+- **6164 (`326AC1000000004` 行政書士法 → 1 dst)**: accept **6** (6 target nodes); strictly hold **0** (none).
+- **6165 (`326AC1000000193` 公営住宅法 → 1 dst)**: accept **5** (10 target nodes); strictly hold **0** (none).
+- **6166 (`326AC1000000237` 税理士法 → 1 dst)**: accept **5** (5 target nodes); strictly hold **0** (none).
+- **6167 (`326CO0000000006` 連合国財産の返還等に関する政令 → 2 dst)**: accept **4** (12 target nodes); strictly hold **0** (none).
+- **6168 (`326CO0000000319` 出入国管理及び難民認定法 → 5 dst)**: accept **6** (7 target nodes); strictly hold **0** (none).
+- **6169 (`327AC0000000231` 航空法 → 1 dst)**: accept **5** (15 target nodes); strictly hold **0** (none).
+- **6170 (`327CO0000000368` 防衛省の職員の給与等に関する法律施行令 → 2 dst)**: accept **5** (13 target nodes); strictly hold **0** (none).
+- **6171 (`327M50000040141` 歳入徴収官事務規程 → 1 dst)**: accept **4** (15 target nodes); strictly hold **0** (none).
+- **6172 (`327M50010000079` 農地法施行規則 → 2 dst)**: accept **4** (8 target nodes); strictly hold **0** (none).
+- **6173 (`327R00000001003` 計算証明規則 → 3 dst)**: accept **4** (21 target nodes); strictly hold **0** (none).
+- **6174 (`328CO0000000242` 職業安定法施行令 → 2 dst)**: accept **4** (5 target nodes); strictly hold **0** (none).
+- **6175 (`328M50000080028` 私立学校教職員共済法施行規則 → 2 dst)**: accept **6** (83 target nodes); strictly hold **0** (none).
+- **6176 (`329AC0000000061` 関税法 → 2 dst)**: accept **5** (16 target nodes); strictly hold **0** (none).
+- **6177 (`329AC0000000119` 土地区画整理法 → 1 dst)**: accept **4** (14 target nodes); strictly hold **0** (none).
+- **6178 (`329CO0000000051` 国税収納金整理資金に関する法律施行令 → 4 dst)**: accept **4** (10 target nodes); strictly hold **0** (none).
+- **6179 (`329CO0000000068` ガス事業法施行令 → 1 dst)**: accept **4** (12 target nodes); strictly hold **0** (none).
+- **6180 (`329CO0000000305` 建設機械登記令 → 2 dst)**: accept **4** (16 target nodes); strictly hold **0** (none).
+- **6181 (`329M50000042001` 元南西諸島官公署職員に係る国家公務員共済組合法の規定による年金等の請求手続等の特例に関する命令 → 1 dst)**: accept **4** (32 target nodes); strictly hold **0** (none).
+- **6182 (`329M50000100037` 厚生年金保険法施行規則 → 1 dst)**: accept **4** (18 target nodes); strictly hold **0** (none).
+- **6183 (`331CO0000000273` 建設業法施行令 → 3 dst)**: accept **6** (10 target nodes); strictly hold **0** (none).
+- **6184 (`332AC0000000079` 高速自動車国道法 → 1 dst)**: accept **4** (9 target nodes); strictly hold **0** (none).
+- **6185 (`332CO0000000205` 高速自動車国道法施行令 → 2 dst)**: accept **6** (20 target nodes); strictly hold **0** (none).
+- **6186 (`332M50000100041` 自然公園法施行規則 → 1 dst)**: accept **6** (25 target nodes); strictly hold **0** (none).
+- **6187 (`333AC0000000192` 国民健康保険法 → 1 dst)**: accept **5** (17 target nodes); strictly hold **0** (none).
+- **6188 (`333M50000100046` 調理師法施行規則 → 1 dst)**: accept **4** (17 target nodes); strictly hold **0** (none).
+- **6189 (`333M50000100053` 国民健康保険法施行規則 → 2 dst)**: accept **5** (14 target nodes); strictly hold **0** (none).
+- **6190 (`334AC0000000123` 実用新案法 → 1 dst)**: accept **5** (30 target nodes); strictly hold **0** (none).
+- **6191 (`334AC0000000135` 接収貴金属等の処理に関する法律 → 1 dst)**: accept **6** (12 target nodes); strictly hold **0** (none).
+- **6192 (`334AC0000000141` 国民年金法 → 1 dst)**: accept **4** (9 target nodes); strictly hold **0** (none).
+- **6193 (`334AC0000000147` 国税徴収法 → 1 dst)**: accept **6** (19 target nodes); strictly hold **0** (none).
+- **6194 (`334CO0000000147` 下水道法施行令 → 1 dst)**: accept **5** (43 target nodes); strictly hold **0** (none).
+- **6195 (`334CO0000000184` 国民年金法施行令 → 3 dst)**: accept **4** (9 target nodes); strictly hold **0** (none).
+- **6196 (`335AC0000000105` 道路交通法 → 2 dst)**: accept **6** (11 target nodes); strictly hold **0** (none).
+- **6197 (`335CO0000000292` 障害者の雇用の促進等に関する法律施行令 → 3 dst)**: accept **5** (13 target nodes); strictly hold **0** (none).
+- **6198 (`335M50000002056` 放射性同位元素等の規制に関する法律施行規則 → 1 dst)**: accept **6** (19 target nodes); strictly hold **0** (none).
+- **6199 (`335M50000100012` 国民年金法施行規則 → 1 dst)**: accept **5** (25 target nodes); strictly hold **0** (none).
+- **6200 (`336CO0000000037` 消防法施行令 → 1 dst)**: accept **4** (36 target nodes); strictly hold **0** (none).
+- **6201 (`336M50000008006` 消防法施行規則 → 1 dst)**: accept **4** (16 target nodes); strictly hold **0** (none).
+- **6202 (`337AC0000000066` 国税通則法 → 1 dst)**: accept **4** (14 target nodes); strictly hold **0** (none).
+- **6203 (`337CO0000000097` 酒税法施行令 → 2 dst)**: accept **4** (9 target nodes); strictly hold **0** (none).
+- **6204 (`337CO0000000321` 商店街振興組合法施行令 → 1 dst)**: accept **5** (12 target nodes); strictly hold **0** (none).
+- **6205 (`337M50000008017` 普通交付税に関する省令 → 3 dst)**: accept **5** (9 target nodes); strictly hold **0** (none).
+- **6206 (`338M50000100028` 老人福祉法施行規則 → 1 dst)**: accept **4** (12 target nodes); strictly hold **0** (none).
+- **6207 (`339AC0000000158` 漁業災害補償法 → 2 dst)**: accept **5** (67 target nodes); strictly hold **0** (none).
+- **6208 (`339AC0000000170` 電気事業法 → 4 dst)**: accept **6** (28 target nodes); strictly hold **0** (none).
+- **6209 (`339CO0000000029` 組合等登記令 → 1 dst)**: accept **5** (25 target nodes); strictly hold **0** (none).
+- **6210 (`339CO0000000224` 母子及び父子並びに寡婦福祉法施行令 → 2 dst)**: accept **4** (22 target nodes); strictly hold **0** (none).
+- **6211 (`342AC0000000081` 住民基本台帳法 → 1 dst)**: accept **6** (16 target nodes); strictly hold **0** (none).
+- **6212 (`343AC0000000086` 金融機関の合併及び転換に関する法律 → 2 dst)**: accept **6** (14 target nodes); strictly hold **0** (none).
+- **6213 (`343AC0000000100` 都市計画法 → 4 dst)**: accept **6** (16 target nodes); strictly hold **0** (none).
+- **6214 (`343AC1000000089` 社会保険労務士法 → 1 dst)**: accept **6** (6 target nodes); strictly hold **0** (none).
+- **6215 (`344AC0000000064` 職業能力開発促進法 → 1 dst)**: accept **6** (26 target nodes); strictly hold **0** (none).
+- **6216 (`345AC0000000048` 著作権法 → 1 dst)**: accept **5** (12 target nodes); strictly hold **0** (none).
+- **6217 (`345AC0000000136` 海洋汚染等及び海上災害の防止に関する法律 → 2 dst)**: accept **5** (11 target nodes); strictly hold **0** (none).
+- **6218 (`346CO0000000111` 預金保険法施行令 → 3 dst)**: accept **5** (22 target nodes); strictly hold **0** (none).
+- **6219 (`347AC0000000115` 海上交通安全法 → 2 dst)**: accept **5** (9 target nodes); strictly hold **0** (none).
+- **6220 (`347M50002000034` クレーン等安全規則 → 1 dst)**: accept **5** (45 target nodes); strictly hold **0** (none).
+- **6221 (`347M50002000041` 電離放射線障害防止規則 → 3 dst)**: accept **5** (10 target nodes); strictly hold **0** (none).
+- **6222 (`348M50000800049` 船舶安全法の規定に基づく事業場の認定に関する規則 → 1 dst)**: accept **5** (54 target nodes); strictly hold **0** (none).
+- **6223 (`349M50000080028` 大学院設置基準 → 1 dst)**: accept **6** (15 target nodes); strictly hold **0** (none).
+- **6224 (`351M50000008017` 石油コンビナート等における特定防災施設等及び防災組織等に関する省令 → 1 dst)**: accept **6** (32 target nodes); strictly hold **0** (none).
+- **6225 (`351M50004000013` 河川管理施設等構造令施行規則 → 1 dst)**: accept **5** (16 target nodes); strictly hold **0** (none).
+- **6226 (`354AC0000000004` 民事執行法 → 2 dst)**: accept **5** (17 target nodes); strictly hold **0** (none).
+- **6227 (`356M50000800047` 船舶のトン数の測度に関する法律施行規則 → 1 dst)**: accept **6** (18 target nodes); strictly hold **0** (none).
+- **6228 (`356M50001000037` 特定無線設備の技術基準適合証明等に関する規則 → 1 dst)**: accept **5** (10 target nodes); strictly hold **0** (none).
+- **6229 (`357M50000040016` 金融機関の信託業務の兼営等に関する法律施行規則 → 3 dst)**: accept **5** (41 target nodes); strictly hold **0** (none).
+- **6230 (`360M50001000025` 電気通信事業法施行規則 → 1 dst)**: accept **6** (20 target nodes); strictly hold **0** (none).
+- **6231 (`362M50000800006` 鉄道事業法施行規則 → 1 dst)**: accept **5** (11 target nodes); strictly hold **0** (none).
+- **6232 (`402CO0000000057` 平成二年度以後における国家公務員等共済組合法の年金の額の改定に関する政令 → 1 dst)**: accept **6** (36 target nodes); strictly hold **0** (none).
+- **6233 (`402CO0000000083` 平成二年度以後における地方公務員等共済組合法の年金の額の改定に関する政令 → 1 dst)**: accept **6** (30 target nodes); strictly hold **0** (none).
+- **6234 (`402M50000100058` 国民年金基金規則 → 1 dst)**: accept **7** (33 target nodes); strictly hold **0** (none).
+- **6235 (`402M50000800021` 貨物自動車運送事業法施行規則 → 1 dst)**: accept **5** (13 target nodes); strictly hold **0** (none).
+- **6236 (`403M50400000004` 暴力団員による不当な行為の防止等に関する法律施行規則 → 4 dst)**: accept **5** (23 target nodes); strictly hold **0** (none).
+- **6237 (`405AC0000000044` 協同組織金融機関の優先出資に関する法律 → 1 dst)**: accept **7** (15 target nodes); strictly hold **0** (none).
+- **6238 (`405M50000002009` 絶滅のおそれのある野生動植物の種の保存に関する法律施行規則 → 1 dst)**: accept **5** (20 target nodes); strictly hold **0** (none).
+- **6239 (`405M50000040010` 協同組合による金融事業に関する法律施行規則 → 2 dst)**: accept **6** (20 target nodes); strictly hold **0** (none).
+- **6240 (`405M50000400070` 特定計量器検定検査規則 → 1 dst)**: accept **7** (36 target nodes); strictly hold **0** (none).
+- **6241 (`409AC0000000049` 密集市街地における防災街区の整備の促進に関する法律 → 2 dst)**: accept **6** (13 target nodes); strictly hold **0** (none).
+- **6242 (`409AC0000000081` 環境影響評価法 → 1 dst)**: accept **5** (93 target nodes); strictly hold **0** (none).
+- **6243 (`409AC0000000123` 介護保険法 → 1 dst)**: accept **5** (27 target nodes); strictly hold **0** (none).
+- **6244 (`409CO0000000363` 内国税の適正な課税の確保を図るための国外送金等に係る調書の提出等に関する法律施行令 → 1 dst)**: accept **6** (22 target nodes); strictly hold **0** (none).
+- **6245 (`409M50004000015` 密集市街地における防災街区の整備の促進に関する法律施行規則 → 1 dst)**: accept **7** (26 target nodes); strictly hold **0** (none).
+- **6246 (`410M50000100099` 感染症の予防及び感染症の患者に対する医療に関する法律施行規則 → 1 dst)**: accept **5** (11 target nodes); strictly hold **0** (none).
+- **6247 (`411AC0000000018` 中小企業等経営強化法 → 2 dst)**: accept **7** (27 target nodes); strictly hold **0** (none).
+- **6248 (`411AC0000000081` 住宅の品質確保の促進等に関する法律 → 1 dst)**: accept **5** (13 target nodes); strictly hold **0** (none).
+- **6249 (`411AC0100000105` ダイオキシン類対策特別措置法 → 1 dst)**: accept **6** (38 target nodes); strictly hold **0** (none).
+- **6250 (`411M50000100036` 介護保険法施行規則 → 1 dst)**: accept **6** (53 target nodes); strictly hold **0** (none).
+- **6251 (`412AC0000000049` 弁理士法 → 1 dst)**: accept **7** (7 target nodes); strictly hold **0** (none).
+- **6252 (`412AC0000000075` 犯罪被害者等の権利利益の保護を図るための刑事手続に付随する措置に関する法律 → 3 dst)**: accept **5** (17 target nodes); strictly hold **0** (none).
+- **6253 (`412CO0000000415` アルコール事業法施行令 → 1 dst)**: accept **6** (7 target nodes); strictly hold **0** (none).
+- **6254 (`412M50000002129` 投資信託及び投資法人に関する法律施行規則 → 2 dst)**: accept **6** (32 target nodes); strictly hold **0** (none).
+- **6255 (`412M50000400111` ガス工作物の技術上の基準を定める省令 → 1 dst)**: accept **5** (11 target nodes); strictly hold **0** (none).
+- **6256 (`413AC0000000093` 農林中央金庫法 → 3 dst)**: accept **6** (20 target nodes); strictly hold **0** (none).
+- **6257 (`413M60000100175` 確定拠出年金法施行規則 → 2 dst)**: accept **7** (31 target nodes); strictly hold **0** (none).
+- **6258 (`414AC0000000066` 国際受刑者移送法 → 2 dst)**: accept **5** (24 target nodes); strictly hold **0** (none).
+- **6259 (`414AC0000000127` 独立行政法人農業者年金基金法 → 2 dst)**: accept **6** (18 target nodes); strictly hold **0** (none).
+- **6260 (`414AC0000000154` 会社更生法 → 2 dst)**: accept **5** (16 target nodes); strictly hold **0** (none).
+- **6261 (`414CO0000000190` 都市再生特別措置法施行令 → 3 dst)**: accept **7** (17 target nodes); strictly hold **0** (none).
+- **6262 (`414M60000008064` 第一号基礎的電気通信役務の提供に係る第一種交付金及び第一種負担金算定等規則 → 2 dst)**: accept **5** (7 target nodes); strictly hold **0** (none).
+- **6263 (`414M60000012005` 社債、株式等の振替に関する命令 → 2 dst)**: accept **5** (19 target nodes); strictly hold **0** (none).
+- **6264 (`414M60000800116` マンションの再生等の円滑化に関する法律施行規則 → 1 dst)**: accept **6** (20 target nodes); strictly hold **0** (none).
+- **6265 (`415AC0000000118` 地方独立行政法人法 → 2 dst)**: accept **6** (13 target nodes); strictly hold **0** (none).
+- **6266 (`415CO0000000408` 電子署名等に係る地方公共団体情報システム機構の認証業務に関する法律施行令 → 2 dst)**: accept **5** (7 target nodes); strictly hold **0** (none).
+- **6267 (`415CO0000000478` 国立大学法人法施行令 → 5 dst)**: accept **6** (19 target nodes); strictly hold **0** (none).
+- **6268 (`415CO0000000516` 独立行政法人国立病院機構法施行令 → 3 dst)**: accept **6** (7 target nodes); strictly hold **0** (none).
+- **6269 (`416AC0000000117` 武力攻撃事態及び存立危機事態における捕虜等の取扱いに関する法律 → 4 dst)**: accept **5** (16 target nodes); strictly hold **0** (none).
+- **6270 (`416AC0000000128` 金融機能の強化のための特別措置に関する法律 → 1 dst)**: accept **7** (15 target nodes); strictly hold **0** (none).
+- **6271 (`416M60000400096` 鉱山保安法施行規則 → 1 dst)**: accept **5** (62 target nodes); strictly hold **0** (none).
+- **6272 (`416M60400000023` 確認事務の委託の手続等に関する規則 → 4 dst)**: accept **6** (17 target nodes); strictly hold **0** (none).
+- **6273 (`417M60000200027` 農業協同組合法施行規則 → 1 dst)**: accept **5** (32 target nodes); strictly hold **0** (none).
+- **6274 (`417M60000600003` 商品先物取引法施行規則 → 2 dst)**: accept **7** (29 target nodes); strictly hold **0** (none).
+- **6275 (`418AC0000000091` 高齢者、障害者等の移動等の円滑化の促進に関する法律 → 2 dst)**: accept **7** (18 target nodes); strictly hold **0** (none).
+- **6276 (`418CO0000000010` 障害者の日常生活及び社会生活を総合的に支援するための法律施行令 → 2 dst)**: accept **6** (23 target nodes); strictly hold **0** (none).
+- **6277 (`418M60000010012` 会社法施行規則 → 2 dst)**: accept **5** (19 target nodes); strictly hold **0** (none).
+- **6278 (`418M60000010057` 刑事施設及び被収容者の処遇に関する規則 → 3 dst)**: accept **5** (9 target nodes); strictly hold **0** (none).
+- **6279 (`418M60000100019` 障害者の日常生活及び社会生活を総合的に支援するための法律施行規則 → 2 dst)**: accept **7** (46 target nodes); strictly hold **0** (none).
+- **6280 (`418M60000100171` 障害者の日常生活及び社会生活を総合的に支援するための法律に基づく指定障害福祉サービスの事業等の人員、設備及び運営に関する基準 → 1 dst)**: accept **5** (66 target nodes); strictly hold **0** (none).
+- **6281 (`419AC0000000022` 犯罪による収益の移転防止に関する法律 → 1 dst)**: accept **6** (77 target nodes); strictly hold **0** (none).
+- **6282 (`419AC0000000037` 国際刑事裁判所に対する協力等に関する法律 → 2 dst)**: accept **5** (20 target nodes); strictly hold **0** (none).
+- **6283 (`419AC0000000040` 地域経済牽引事業の促進による地域の成長発展の基盤強化に関する法律 → 2 dst)**: accept **5** (24 target nodes); strictly hold **0** (none).
+- **6284 (`419AC0000000059` 地域公共交通の活性化及び再生に関する法律 → 4 dst)**: accept **7** (19 target nodes); strictly hold **0** (none).
+- **6285 (`419AC0000000088` 更生保護法 → 1 dst)**: accept **5** (27 target nodes); strictly hold **0** (none).
+- **6286 (`419M60000002054` 金融商品取引所等に関する内閣府令 → 3 dst)**: accept **6** (14 target nodes); strictly hold **0** (none).
+- **6287 (`420AC0000000033` 中小企業における経営の承継の円滑化に関する法律 → 1 dst)**: accept **6** (26 target nodes); strictly hold **0** (none).
+- **6288 (`420M60000200010` 水産業協同組合法施行規則 → 2 dst)**: accept **6** (16 target nodes); strictly hold **0** (none).
+- **6289 (`420M60000800037` 建築士法に基づく中央指定登録機関等に関する省令 → 1 dst)**: accept **5** (22 target nodes); strictly hold **0** (none).
+- **6290 (`421AC0000000059` 資金決済に関する法律 → 1 dst)**: accept **6** (43 target nodes); strictly hold **0** (none).
+- **6291 (`421CO0000000158` 技術研究組合法施行令 → 1 dst)**: accept **5** (12 target nodes); strictly hold **0** (none).
+- **6292 (`423AC0000000052` 家事事件手続法 → 2 dst)**: accept **5** (14 target nodes); strictly hold **0** (none).
+- **6293 (`423CO0000000112` 東日本大震災の被災者等に係る国税関係法律の臨時特例に関する法律施行令 → 2 dst)**: accept **7** (49 target nodes); strictly hold **0** (none).
+- **6294 (`423CO0000000244` 平成二十二年四月以降において発生が確認された口蹄疫に起因して生じた事態に対処するための手当金等についての健康保険法施行令等の臨時特例に関する政令 → 1 dst)**: accept **7** (7 target nodes); strictly hold **0** (none).
+- **6295 (`423M60000002039` 総合特別区域法施行規則 → 3 dst)**: accept **6** (18 target nodes); strictly hold **0** (none).
+- **6296 (`424M60000400046` 再生可能エネルギー電気の利用の促進に関する特別措置法施行規則 → 1 dst)**: accept **5** (16 target nodes); strictly hold **0** (none).
+- **6297 (`425AC0000000027` 行政手続における特定の個人を識別するための番号の利用等に関する法律 → 2 dst)**: accept **7** (16 target nodes); strictly hold **0** (none).
+- **6298 (`425AC0000000055` 大規模災害からの復興に関する法律 → 3 dst)**: accept **5** (14 target nodes); strictly hold **0** (none).
+- **6299 (`426CO0000000336` 特定秘密の保護に関する法律施行令 → 1 dst)**: accept **5** (36 target nodes); strictly hold **0** (none).
+- **6300 (`428AC0000000089` 外国人の技能実習の適正な実施及び技能実習生の保護に関する法律 → 5 dst)**: accept **7** (12 target nodes); strictly hold **0** (none).
+- **6301 (`428M60000800005` 建築物のエネルギー消費性能の向上等に関する法律施行規則 → 1 dst)**: accept **7** (54 target nodes); strictly hold **0** (none).
+- **6302 (`428M60020000003` 個人情報の保護に関する法律施行規則 → 1 dst)**: accept **5** (21 target nodes); strictly hold **0** (none).
+- **6303 (`429M60000200063` 農業保険法施行規則 → 2 dst)**: accept **7** (27 target nodes); strictly hold **0** (none).
+- **6304 (`429M60000400019` 旧一般ガスみなしガス小売事業者指定旧供給区域等小売供給約款料金算定規則 → 1 dst)**: accept **5** (48 target nodes); strictly hold **0** (none).
+- **6305 (`431M60000010005` 特定技能雇用契約及び一号特定技能外国人支援計画の基準等を定める省令 → 2 dst)**: accept **5** (5 target nodes); strictly hold **0** (none).
+- **6306 (`501M60001F8A002` 役務に係る日本産業規格への適合性の認証に関する命令 → 2 dst)**: accept **5** (20 target nodes); strictly hold **0** (none).
+- **6307 (`503CO0000000137` 過疎地域の持続的発展の支援に関する特別措置法施行令 → 1 dst)**: accept **7** (15 target nodes); strictly hold **0** (none).
+- **6308 (`505AC0000000069` 我が国の防衛力の抜本的な強化等のために必要な財源の確保に関する特別措置法 → 4 dst)**: accept **5** (18 target nodes); strictly hold **0** (none).
+- **6309 (`507CO0000000026` 重要経済安保情報の保護及び活用に関する法律施行令 → 1 dst)**: accept **5** (34 target nodes); strictly hold **0** (none).
+
+## Counts and ledger integrity
+
+- Accepted difference: **939** unique IDs (`W340-01`: 116, `W340-02`: 3, `W340-03`: 388, `W340-04`: 284, `W340-05`: 23, `W340-06`: 123, `W340-07`: 2; structure classes: `S1_article_range`: 230, `S6_subunit_list`: 172, `S4_kakugo`: 158, `S8_node_limitation_paren`: 91, `S9_node_inclusion_paren`: 89, `S13_range_with_modifier`: 66, `S2_para_range`: 60, `S3_item_range`: 39, `S7_node_exclusion_paren`: 34; layers: `MainProvision`: 939).
+- Schema v2 target nodes: **3,734** (article 1568 / paragraph 644 / item 1522); deleted skips 4 (article 4 / item 0); modifiers 319.
+- Audit-only partitions: **0**; 177 adopting partitions. Strictly held in this round: **0**. No guesses, exclusions, or reclassifications.
+- `pending340.tsv` / `open340.bin`: **107,188** (`pending339` 108,127 minus 939).
+- `round340.bin`: **180,981** rows (`存在` 171,564 + `制定時のみ` 9,416 + `未確定` 1 [`11476`]); Schema v2 rows 3,756 (V2M01 939 + V2M02 939 + V2M03 939 + V2M04 939), Schema v1 rows 177,225 (byte-unchanged).
+
+## Editions and verification
+
+All 289 union pinned current editions record API XML SHA-256 and legacy `laws.zip` XML SHA-256 separately (`canonical_xml_equal = true` for all 289; EC#10 unused). Every anchor and node article is read from both the API and the legacy XML and must agree; each skipped article is a deleted article in both. Lean 4.12.0 (`Lean (version 4.12.0, x86_64-w64-windows-gnu, commit dc2533473114, Release)`) verified `Round340.lean` (`23,185,437` B; theorems `house` 1, `section` 1, `structure` 43, `vnode` 6, `vnode_skipped_absent` 6, `vnode_skipped_item_not_needed` 2, `xml` 8) twice, independently, with exit code 0 (`Run 1: 5.2350s`, `Run 2: 4.5028s`).
