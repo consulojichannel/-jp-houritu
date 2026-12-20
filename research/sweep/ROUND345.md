@@ -1,0 +1,190 @@
+# Round 345 formal integration
+
+[前次の未確定スナップショット](../../data/open344.bin) ／ [累積差分](../../data/round345.bin) ／ [今回の未確定スナップショット](../../data/open345.bin)
+
+Formal Lean 4.12.0 proof verified (`Round345.lean` SHA-256 `028692fba9ae4b80b2c642ded0409d060698f1ec6c0da201e6a44ecf8ddeb117`, `round345.bin` SHA-256 `13a06451048a579e8c70239c7e57e5d27d40d415c58c5e66750cda5a4ea15a0a`, `open345.bin` SHA-256 `91653cac90d025786b396b0351ec3d8dff1ceead0af34acad0139ce52a34d55c`, `round345heads.bin` SHA-256 `6316d5215b98a93c5b9b3ce46b8e9b9be36584694fbb00d0a06a157414b129fe`, independent 2-run exit code 0). Parent inputs match R344 published state (`pending344.tsv` `c8f05a81c195b17f3d17fee828cabe538d941df0d471af4b42613ada8f88103f`, `open344.bin` `6a5bcbb868c4498f17724e0ada84f0351d4a8d1fee5fa4437288371c1bd86f72`, `round344.bin` `c765345753e841b6e98dd4d951ee6703071dbc6fea59f93bcfa2de1505ac94e1`). Round 345 -- the **55th consecutive release** -- publishes the second wave **`P6M02`** of **Phase 6A** (the 12-wave mega plan `p6a_mega_batch_plan.json`, 12,459 rows): **1,048** unconditional primary-source confirmed Schema v1 citations from 170 source laws to 201 destination laws on 233 catalogue current revisions (816 same-law + 232 cross-law; MainProvision 1,046 + original SupplProvision 2; 121 rows rescued from the former off ≥ 400 long-sentence limit), reducing remaining unconfirmed to **102,275 -- below 103,000** and lifting the cumulative round ledger to **185,894 rows**. Pockets: 433 `P6_K4a_PAREN_V1`, 360 `P6_K4b_PROSE_AND_LONG_V1`, 92 `P6_K2b_TABLE_NONYOMI_V1`, 80 `P6_K1_INLAW_ABBREV_V1`, 57 `P6_K2a_TABLE_YOMI_V1`, 24 `P6_K3_BUNGO_V1`, 2 `P6_K6_ORIG_SUPPL`; 21 new roles `P6M02_<pocket>_<owner_mode>` (14 owner modes). Each row is an ordinary Schema v1 `存在` row on its anchor article; every row of `round344.bin` (178,274 Schema v1 incl. the 1,049 P6M01 rows + 6,572 Schema v2 rows of V2M01..V2M07) is byte-unchanged (re-serialising `round345.bin` without the 1,048 P6M02 rows reproduces `round344.bin` byte-for-byte), and all 6,572 Schema v2 rows stay valid against `round345heads.bin`. Two rows cite an **original supplementary provision** Article 17 (`JP261214-855667` 民間の能力を活用した国管理空港等の運営等に関する法律 附則第17条第1項, named with its law number and reached through 「第十二条第一項及び附則」 / `JP261214-864543` 国立健康危機管理研究機構法 附則第17条第1項 through 「附則第十二条第二項及び」); each is read from the unique original `SupplProvision` of both XMLs (no amendment supplementary provision of either law has an Article 17, so the preflight probe is `S:17`). Three rows of 保険業法施行令 第37条の4の5 (`JP261214-508033` / `508069` → 第145条の9, `JP261214-508070` → 第177条第1項第3号) cite the EC#10 known matched=0 law `340CO0000000097` 法人税法施行令; its API/legacy difference is confined to Article 5 (disjoint from both anchors, whose bodies are equal in both XMLs). No shared-title destination occurs; the carried R343 / R344 law-number pins (`361CO0000000054`, `504AC0000000084`) keep their published rows valid. Both tracks of the Phase 6A stage (`p6a_engine/`, engine_sig `327ccec2a3484850`; Track P `sources.sqlite` + regex, Track I `laws.zip` + no-`re` code-point scanner) re-derive the destination law and article from the pinned XML under the unified EC#1..EC#191 guard suite; strictly held: **0** -- exactly as the P6M02 prep predicted (1,048/0, zero divergence). Resolution logs are byte-identical to each other and to the sealed prep replica (`99c11fb9f4a4fe13…`), all 680 run outputs are byte-identical, and the R345 code reproduces the sealed R344 P6M01 (1,049/0), R343 V2M07 (938/0), R342 V2M06 (939/0), R341 V2M05 (939/0), R340 V2M04 (939/0), R339 V2M03 (939/0), R338 V2M02 (939/0), R337 V2M01 (939/0), R336 H01–H05 (532/0), R335 (1,084/0), R334 (1,085/0), R333 (1,085/0), R332 (1,085/0), R331 (1,376/11), R330 (1,103/8), R329 (1,094/5), R328 (1,071/25), R327 (1,033/20), R326 (1,111/6), R325 (1,083/17), R324 (1,065/11), R323 (1,000/12), W322 (214/3), W321 (275/7), W320 (204/1), W319 (312/1), W318 (155/0), W317 (157/0) and W316 (146/69) bundles byte-for-byte. The Japanese hold-reason map is the R344 314-code map byte-for-byte (0 added, KeyError 0). `egov_v2/future_wave_preflight.py` keeps its 3,422 registered revisions, 59 `S:` / 6 `OS:` probes, the `H:/P:/D:` projection, the V2M01–V2M07 and P6M01 probes and `_resolve_v2_meta` byte-unchanged, registers 31 new revisions (+72 article probes) and extends 145 existing revisions (+597 probes; new `S:17` of 505AC0000000046, no new `OS:`), 3,453 revisions in total. Live Wave 345 preflight `preflight_ready` (233 current pins, 6,112 probes verified, 16/16 invalid inputs rejected). Formal designs: `design7353.md`..`design7522.md` (170).
+
+## Decisions
+
+- **7353 (`132AC0000000048` 商法 → 1 dst)**: accept **1**; strictly hold **0** (none).
+- **7354 (`138AC0000000052` 担保付社債信託法 → 2 dst)**: accept **3**; strictly hold **0** (none).
+- **7355 (`138AC0000000053` 鉄道抵当法 → 1 dst)**: accept **12**; strictly hold **0** (none).
+- **7356 (`211AC0000000070` 健康保険法 → 1 dst)**: accept **23**; strictly hold **0** (none).
+- **7357 (`308AC0000000011` 船舶安全法 → 1 dst)**: accept **6**; strictly hold **0** (none).
+- **7358 (`309M10011000001` 漁船特殊規程 → 2 dst)**: accept **2**; strictly hold **0** (none).
+- **7359 (`314AC0000000073` 船員保険法 → 1 dst)**: accept **4**; strictly hold **0** (none).
+- **7360 (`321AC0000000039` 金融機関再建整備法 → 1 dst)**: accept **10**; strictly hold **0** (none).
+- **7361 (`321M30000640001` 金融機関再建整備法施行規則 → 1 dst)**: accept **3**; strictly hold **0** (none).
+- **7362 (`321M30004000001` 昭和二十一年二復省令第一号（死亡ニ関スル諸手続ヲ完了シタル海軍軍人及軍属生還シタル場合ニ於ケル届出等ニ関スル件） → 1 dst)**: accept **1**; strictly hold **0** (none).
+- **7363 (`322AC0000000164` 児童福祉法 → 1 dst)**: accept **8**; strictly hold **0** (none).
+- **7364 (`323AC0000000158` 競馬法 → 1 dst)**: accept **1**; strictly hold **0** (none).
+- **7365 (`323AC0000000200` 消費生活協同組合法 → 2 dst)**: accept **11**; strictly hold **0** (none).
+- **7366 (`324AC0000000001` 教育公務員特例法 → 1 dst)**: accept **2**; strictly hold **0** (none).
+- **7367 (`324M50000800049` 海上運送法施行規則 → 3 dst)**: accept **14**; strictly hold **0** (none).
+- **7368 (`325AC0000000067` 貿易保険法 → 1 dst)**: accept **1**; strictly hold **0** (none).
+- **7369 (`325AC0000000144` 生活保護法 → 1 dst)**: accept **3**; strictly hold **0** (none).
+- **7370 (`325AC1000000095` 一般職の職員の給与に関する法律 → 1 dst)**: accept **4**; strictly hold **0** (none).
+- **7371 (`325CO0000000350` 中小企業信用保険法施行令 → 1 dst)**: accept **1**; strictly hold **0** (none).
+- **7372 (`325M50010000064` 肥料の品質の確保等に関する法律施行規則 → 2 dst)**: accept **2**; strictly hold **0** (none).
+- **7373 (`325M50080000017` 無線局運用規則 → 1 dst)**: accept **6**; strictly hold **0** (none).
+- **7374 (`326CO0000000319` 出入国管理及び難民認定法 → 1 dst)**: accept **7**; strictly hold **0** (none).
+- **7375 (`326M50000001029` 連合国財産の返還等に関する登記取扱手続 → 1 dst)**: accept **1**; strictly hold **0** (none).
+- **7376 (`326M50000100028` 社会福祉法施行規則 → 1 dst)**: accept **3**; strictly hold **0** (none).
+- **7377 (`327AC0000000231` 航空法 → 1 dst)**: accept **5**; strictly hold **0** (none).
+- **7378 (`327AC0100000239` 旅行業法 → 1 dst)**: accept **1**; strictly hold **0** (none).
+- **7379 (`327M50000040018` 支出負担行為等取扱規則 → 1 dst)**: accept **2**; strictly hold **0** (none).
+- **7380 (`327RJNJ11004000` 人事院規則一一―四（職員の身分保障） → 1 dst)**: accept **1**; strictly hold **0** (none).
+- **7381 (`328M50000080028` 私立学校教職員共済法施行規則 → 5 dst)**: accept **16**; strictly hold **0** (none).
+- **7382 (`329CO0000000178` 防衛省組織令 → 1 dst)**: accept **1**; strictly hold **0** (none).
+- **7383 (`329M50000400015` ガス事業会計規則 → 1 dst)**: accept **2**; strictly hold **0** (none).
+- **7384 (`331CO0000000290` 都市公園法施行令 → 1 dst)**: accept **1**; strictly hold **0** (none).
+- **7385 (`331M50000800059` 倉庫業法施行規則 → 1 dst)**: accept **8**; strictly hold **0** (none).
+- **7386 (`332AC0000000177` 水道法 → 1 dst)**: accept **3**; strictly hold **0** (none).
+- **7387 (`332AC1000000163` 美容師法 → 1 dst)**: accept **2**; strictly hold **0** (none).
+- **7388 (`332CO0000000135` 準備預金制度に関する法律施行令 → 1 dst)**: accept **1**; strictly hold **0** (none).
+- **7389 (`332M50000100016` 保険薬局及び保険薬剤師療養担当規則 → 2 dst)**: accept **15**; strictly hold **0** (none).
+- **7390 (`332M50000410001` 鉱害賠償供託金配当令施行規則 → 1 dst)**: accept **4**; strictly hold **0** (none).
+- **7391 (`333M50000002057` 地方公務員給与実態調査規則 → 1 dst)**: accept **1**; strictly hold **0** (none).
+- **7392 (`333M50000040054` 国家公務員共済組合法施行規則 → 7 dst)**: accept **37**; strictly hold **0** (none).
+- **7393 (`334AC0000000147` 国税徴収法 → 1 dst)**: accept **6**; strictly hold **0** (none).
+- **7394 (`335M50000400010` 特許法施行規則 → 2 dst)**: accept **12**; strictly hold **0** (none).
+- **7395 (`335M50000400012` 意匠法施行規則 → 1 dst)**: accept **1**; strictly hold **0** (none).
+- **7396 (`336AC0000000150` 公共用地の取得に関する特別措置法 → 1 dst)**: accept **2**; strictly hold **0** (none).
+- **7397 (`336AC0000000159` 割賦販売法 → 1 dst)**: accept **5**; strictly hold **0** (none).
+- **7398 (`336AC0000000191` 宅地造成及び特定盛土等規制法 → 1 dst)**: accept **3**; strictly hold **0** (none).
+- **7399 (`336M50000400095` 割賦販売法施行規則 → 2 dst)**: accept **52**; strictly hold **0** (none).
+- **7400 (`337M50000400014` 中小企業信用保険法施行規則 → 1 dst)**: accept **1**; strictly hold **0** (none).
+- **7401 (`339AC0000000158` 漁業災害補償法 → 1 dst)**: accept **1**; strictly hold **0** (none).
+- **7402 (`339M50000040022` 国の会計機関の使用する公印に関する規則 → 1 dst)**: accept **2**; strictly hold **0** (none).
+- **7403 (`340CO0000000206` 電気事業法施行令 → 1 dst)**: accept **11**; strictly hold **0** (none).
+- **7404 (`340M50000400052` 電気事業法の規定に基づく主任技術者の資格等に関する省令 → 1 dst)**: accept **6**; strictly hold **0** (none).
+- **7405 (`341CO0000000312` 防衛省職員の災害補償に関する政令 → 1 dst)**: accept **1**; strictly hold **0** (none).
+- **7406 (`341M50000002037` 核燃料物質の加工の事業に関する規則 → 2 dst)**: accept **10**; strictly hold **0** (none).
+- **7407 (`341M50000400051` 冷凍保安規則 → 1 dst)**: accept **19**; strictly hold **0** (none).
+- **7408 (`342CO0000000317` 昭和四十二年度以後における地方公務員等共済組合法の年金の額の改定等に関する法律施行令 → 1 dst)**: accept **1**; strictly hold **0** (none).
+- **7409 (`343CO0000000014` 液化石油ガスの保安の確保及び取引の適正化に関する法律施行令 → 1 dst)**: accept **3**; strictly hold **0** (none).
+- **7410 (`345AC0000000048` 著作権法 → 1 dst)**: accept **7**; strictly hold **0** (none).
+- **7411 (`345CO0000000028` 成田国際空港周辺整備のための国の財政上の特別措置に関する法律施行令 → 1 dst)**: accept **2**; strictly hold **0** (none).
+- **7412 (`345CO0000000207` 情報処理の促進に関する法律施行令 → 1 dst)**: accept **1**; strictly hold **0** (none).
+- **7413 (`347AC0000000066` 公有地の拡大の推進に関する法律 → 1 dst)**: accept **2**; strictly hold **0** (none).
+- **7414 (`347M50000040026` 外国債等の発行者の内容等の開示に関する内閣府令 → 1 dst)**: accept **3**; strictly hold **0** (none).
+- **7415 (`347M50002000008` 労働保険の保険料の徴収等に関する法律施行規則 → 1 dst)**: accept **1**; strictly hold **0** (none).
+- **7416 (`347M50002000034` クレーン等安全規則 → 1 dst)**: accept **4**; strictly hold **0** (none).
+- **7417 (`349AC0000000078` 発電用施設周辺地域整備法 → 1 dst)**: accept **1**; strictly hold **0** (none).
+- **7418 (`349M50000080028` 大学院設置基準 → 1 dst)**: accept **5**; strictly hold **0** (none).
+- **7419 (`350M50000002014` 失業者の退職手当支給規則 → 1 dst)**: accept **1**; strictly hold **0** (none).
+- **7420 (`351AC0000000033` 建設労働者の雇用の改善等に関する法律 → 1 dst)**: accept **2**; strictly hold **0** (none).
+- **7421 (`353AC0000000030` 特許協力条約に基づく国際出願等に関する法律 → 1 dst)**: accept **1**; strictly hold **0** (none).
+- **7422 (`353M50000400077` 実用発電用原子炉の設置、運転等に関する規則 → 2 dst)**: accept **13**; strictly hold **0** (none).
+- **7423 (`353M50000800072` 核燃料物質等車両運搬規則 → 2 dst)**: accept **3**; strictly hold **0** (none).
+- **7424 (`355AC0000000069` 国際捜査共助等に関する法律 → 1 dst)**: accept **2**; strictly hold **0** (none).
+- **7425 (`355M50000040044` 外国為替に関する省令 → 2 dst)**: accept **9**; strictly hold **0** (none).
+- **7426 (`356M50000080033` 大学通信教育設置基準 → 1 dst)**: accept **1**; strictly hold **0** (none).
+- **7427 (`357AC0000000080` 高齢者の医療の確保に関する法律 → 2 dst)**: accept **8**; strictly hold **0** (none).
+- **7428 (`357M50000040015` 信用金庫法施行規則 → 3 dst)**: accept **34**; strictly hold **0** (none).
+- **7429 (`359AC0000000085` 日本電信電話株式会社等に関する法律 → 1 dst)**: accept **4**; strictly hold **0** (none).
+- **7430 (`359M50000002005` 技術士法施行規則 → 1 dst)**: accept **2**; strictly hold **0** (none).
+- **7431 (`359M50000400015` エネルギー管理士の試験及び免状の交付に関する規則 → 1 dst)**: accept **6**; strictly hold **0** (none).
+- **7432 (`361AC0000000062` 預託等取引に関する法律 → 1 dst)**: accept **1**; strictly hold **0** (none).
+- **7433 (`362M50004000019` 民間都市開発の推進に関する特別措置法施行規則 → 1 dst)**: accept **1**; strictly hold **0** (none).
+- **7434 (`363AC0000000108` 消費税法 → 2 dst)**: accept **16**; strictly hold **0** (none).
+- **7435 (`363M50002000035` 港湾労働法施行規則 → 1 dst)**: accept **5**; strictly hold **0** (none).
+- **7436 (`402M50001000018` 無線従事者規則 → 1 dst)**: accept **1**; strictly hold **0** (none).
+- **7437 (`403M50000800036` 船員に関する育児休業、介護休業等育児又は家族介護を行う労働者の福祉に関する法律施行規則 → 2 dst)**: accept **2**; strictly hold **0** (none).
+- **7438 (`404M50000400022` 商品投資顧問業者の業務に関する省令 → 1 dst)**: accept **1**; strictly hold **0** (none).
+- **7439 (`405CO0000000328` 水産業協同組合法施行令 → 2 dst)**: accept **12**; strictly hold **0** (none).
+- **7440 (`405M50000008020` 地方拠点都市地域の整備及び産業業務施設の再配置の促進に関する法律第十二条及び第三十六条の地方公共団体等を定める省令 → 1 dst)**: accept **3**; strictly hold **0** (none).
+- **7441 (`406M50400000004` 運転免許に係る講習等に関する規則 → 1 dst)**: accept **1**; strictly hold **0** (none).
+- **7442 (`407CO0000000425` 保険業法施行令 → 4 dst)**: accept **20**; strictly hold **0** (none).
+- **7443 (`408AC0000000047` 木材の安定供給の確保に関する特別措置法 → 1 dst)**: accept **2**; strictly hold **0** (none).
+- **7444 (`409CO0000000020` 高圧ガス保安法施行令 → 1 dst)**: accept **1**; strictly hold **0** (none).
+- **7445 (`410AC0000000097` 特定家庭用機器再商品化法 → 1 dst)**: accept **4**; strictly hold **0** (none).
+- **7446 (`410M50000010047` 投資事業有限責任組合契約及び有限責任事業組合契約登記規則 → 1 dst)**: accept **3**; strictly hold **0** (none).
+- **7447 (`410M50000040124` 保険契約者等の保護のための特別の措置等に関する命令 → 3 dst)**: accept **5**; strictly hold **0** (none).
+- **7448 (`410M50000200083` 種苗法施行規則 → 1 dst)**: accept **1**; strictly hold **0** (none).
+- **7449 (`410M50000800035` 鉄道の建設及び改良の事業に係る環境影響評価の項目並びに当該項目に係る調査、予測及び評価を合理的に行うための手法を選定するための指針、環境の保全のための措置に関する指針等を定める省令 → 1 dst)**: accept **17**; strictly hold **0** (none).
+- **7450 (`410M50004000016` 新都市基盤整備事業に係る環境影響評価の項目並びに当該項目に係る調査、予測及び評価を合理的に行うための手法を選定するための指針、環境の保全のための措置に関する指針等を定める省令 → 1 dst)**: accept **17**; strictly hold **0** (none).
+- **7451 (`411AC0000000060` 重要影響事態に際して我が国の平和及び安全を確保するための措置に関する法律 → 1 dst)**: accept **2**; strictly hold **0** (none).
+- **7452 (`411AC1000000117` 民間資金等の活用による公共施設等の整備等の促進に関する法律 → 1 dst)**: accept **6**; strictly hold **0** (none).
+- **7453 (`411M50000008035` 住民基本台帳法施行規則 → 3 dst)**: accept **7**; strictly hold **0** (none).
+- **7454 (`412AC0000000050` 公益的法人等への一般職の地方公務員の派遣等に関する法律 → 1 dst)**: accept **1**; strictly hold **0** (none).
+- **7455 (`412M50000002129` 投資信託及び投資法人に関する法律施行規則 → 3 dst)**: accept **26**; strictly hold **0** (none).
+- **7456 (`412M50000002130` 資産対応証券の募集等又はその取扱いを行う特定目的会社及び特定譲渡人に係る行為規制等に関する内閣府令 → 1 dst)**: accept **1**; strictly hold **0** (none).
+- **7457 (`412M50000008005` 地方公共団体の手数料の標準に関する政令に規定する総務省令で定める金額等を定める省令 → 1 dst)**: accept **2**; strictly hold **0** (none).
+- **7458 (`413AC0000000075` 社債、株式等の振替に関する法律 → 4 dst)**: accept **165**; strictly hold **0** (none).
+- **7459 (`413AC0000000088` 確定拠出年金法 → 1 dst)**: accept **1**; strictly hold **0** (none).
+- **7460 (`413M60000100193` 地域雇用開発促進法施行規則 → 1 dst)**: accept **1**; strictly hold **0** (none).
+- **7461 (`413M60000400146` 伝統的工芸品産業の振興に関する法律施行規則 → 1 dst)**: accept **4**; strictly hold **0** (none).
+- **7462 (`413M60000800115` 高齢者の居住の安定確保に関する法律施行規則 → 1 dst)**: accept **3**; strictly hold **0** (none).
+- **7463 (`414AC0000000042` 貨幣回収準備資金に関する法律 → 1 dst)**: accept **2**; strictly hold **0** (none).
+- **7464 (`414AC0000000158` 国立研究開発法人科学技術振興機構法 → 1 dst)**: accept **1**; strictly hold **0** (none).
+- **7465 (`414M60000800017` 特定建設資材に係る分別解体等に関する省令 → 1 dst)**: accept **2**; strictly hold **0** (none).
+- **7466 (`414M60001000023` 土壌汚染対策法に基づく指定調査機関及び指定支援法人に関する省令 → 1 dst)**: accept **1**; strictly hold **0** (none).
+- **7467 (`415CO0000000524` 密集市街地における防災街区の整備の促進に関する法律による不動産登記に関する政令 → 1 dst)**: accept **1**; strictly hold **0** (none).
+- **7468 (`415M60000240003` 国立研究開発法人農業・食品産業技術総合研究機構の基礎的研究業務に係る財務及び会計に関する省令 → 1 dst)**: accept **1**; strictly hold **0** (none).
+- **7469 (`415M60000800025` 国土交通省の所管する法令に係る情報通信技術を活用した行政の推進等に関する法律施行規則 → 1 dst)**: accept **3**; strictly hold **0** (none).
+- **7470 (`416AC0000000122` 公益通報者保護法 → 1 dst)**: accept **1**; strictly hold **0** (none).
+- **7471 (`416M60000002019` 内閣府の所管する内閣府本府関係法令に係る情報通信技術を活用した行政の推進等に関する法律施行規則 → 1 dst)**: accept **1**; strictly hold **0** (none).
+- **7472 (`416M60000100171` 医薬品の製造販売後の調査及び試験の実施の基準に関する省令 → 1 dst)**: accept **2**; strictly hold **0** (none).
+- **7473 (`416M60000400072` 独立行政法人中小企業基盤整備機構が行う宅地の造成の事業に係る環境影響評価の項目並びに当該項目に係る調査、予測及び評価を合理的に行うための手法を選定するための指針、環境の保全のための措置に関する指針等を定める省令 → 1 dst)**: accept **7**; strictly hold **0** (none).
+- **7474 (`416M60000400074` 独立行政法人中小企業基盤整備機構の産業基盤整備業務を除く業務に係る業務運営、財務及び会計並びに人事管理に関する省令 → 1 dst)**: accept **5**; strictly hold **0** (none).
+- **7475 (`416M60000400096` 鉱山保安法施行規則 → 1 dst)**: accept **6**; strictly hold **0** (none).
+- **7476 (`416M60400000023` 確認事務の委託の手続等に関する規則 → 2 dst)**: accept **8**; strictly hold **0** (none).
+- **7477 (`417AC0000000085` 物資の流通の効率化に関する法律 → 1 dst)**: accept **1**; strictly hold **0** (none).
+- **7478 (`417AC0000000123` 障害者の日常生活及び社会生活を総合的に支援するための法律 → 1 dst)**: accept **4**; strictly hold **0** (none).
+- **7479 (`417M60000100036` 医療機器の臨床試験の実施の基準に関する省令 → 2 dst)**: accept **23**; strictly hold **0** (none).
+- **7480 (`417M60000200040` 動物用医薬品等手数料規則 → 1 dst)**: accept **10**; strictly hold **0** (none).
+- **7481 (`417M60001200002` 特定外来生物による生態系等に係る被害の防止に関する法律施行規則 → 1 dst)**: accept **2**; strictly hold **0** (none).
+- **7482 (`418AC0000000091` 高齢者、障害者等の移動等の円滑化の促進に関する法律 → 1 dst)**: accept **3**; strictly hold **0** (none).
+- **7483 (`418M60000002047` 投資法人の計算に関する規則 → 1 dst)**: accept **1**; strictly hold **0** (none).
+- **7484 (`418R00000001004` 会計検査院懲戒処分要求及び検定規則 → 1 dst)**: accept **1**; strictly hold **0** (none).
+- **7485 (`419AC0000000059` 地域公共交通の活性化及び再生に関する法律 → 2 dst)**: accept **2**; strictly hold **0** (none).
+- **7486 (`419CO0000000347` 社会保障協定の実施に伴う厚生年金保険法等の特例等に関する政令 → 2 dst)**: accept **30**; strictly hold **0** (none).
+- **7487 (`419M60000010042` 信託計算規則 → 1 dst)**: accept **1**; strictly hold **0** (none).
+- **7488 (`419M60000800080` 地域公共交通の活性化及び再生に関する法律施行規則 → 1 dst)**: accept **2**; strictly hold **0** (none).
+- **7489 (`419M60400000006` 遺失物法施行規則 → 2 dst)**: accept **4**; strictly hold **0** (none).
+- **7490 (`420AC0000000093` 高度専門医療に関する研究等を行う国立研究開発法人に関する法律 → 1 dst)**: accept **1**; strictly hold **0** (none).
+- **7491 (`420M60000200024` 森林法施行令別表第三林道の開設に要する費用の項第六号等に規定する林道網の枢要部分となるべき林道の開設又は拡張の事業に係る環境影響評価の項目並びに当該項目に係る調査、予測及び評価を合理的に行うための手法を選定するための指針、環境の保全のための措置に関する指針等を定める省令 → 1 dst)**: accept **3**; strictly hold **0** (none).
+- **7492 (`420M60001F42001` 中小企業等協同組合法施行規則 → 4 dst)**: accept **9**; strictly hold **0** (none).
+- **7493 (`421M60000002003` 人事評価の基準、方法等に関する内閣官房令 → 1 dst)**: accept **1**; strictly hold **0** (none).
+- **7494 (`421M60000400022` 中小企業における経営の承継の円滑化に関する法律施行規則 → 2 dst)**: accept **14**; strictly hold **0** (none).
+- **7495 (`422M60000012005` 資金移動業履行保証金規則 → 1 dst)**: accept **1**; strictly hold **0** (none).
+- **7496 (`422M60000080024` ＰＴＡ・青少年教育団体共済法施行規則 → 1 dst)**: accept **2**; strictly hold **0** (none).
+- **7497 (`423AC0000000081` 総合特別区域法 → 2 dst)**: accept **5**; strictly hold **0** (none).
+- **7498 (`423AC0000000117` 東日本大震災からの復興のための施策を実施するために必要な財源の確保に関する特別措置法 → 1 dst)**: accept **19**; strictly hold **0** (none).
+- **7499 (`423M60000008086` 超短波放送に関する送信の標準方式 → 1 dst)**: accept **1**; strictly hold **0** (none).
+- **7500 (`425AC0000000101` 農地中間管理事業の推進に関する法律 → 1 dst)**: accept **2**; strictly hold **0** (none).
+- **7501 (`425AC0000000107` 国家戦略特別区域法 → 2 dst)**: accept **4**; strictly hold **0** (none).
+- **7502 (`425AC1000000088` 首都直下地震対策特別措置法 → 1 dst)**: accept **1**; strictly hold **0** (none).
+- **7503 (`426M60000002020` 国家戦略特別区域法施行規則 → 1 dst)**: accept **2**; strictly hold **0** (none).
+- **7504 (`426M60000040022` 地方法人税法施行規則 → 1 dst)**: accept **7**; strictly hold **0** (none).
+- **7505 (`426M60000182002` 就学前の子どもに関する教育、保育等の総合的な提供の推進に関する法律施行規則 → 1 dst)**: accept **3**; strictly hold **0** (none).
+- **7506 (`426M60000400024` 経済産業省関係産業競争力強化法第十一条の規定に基づく省令の特例に関する措置を定める省令 → 1 dst)**: accept **1**; strictly hold **0** (none).
+- **7507 (`427M60000010040` 法務省関係国家戦略特別区域法施行規則 → 1 dst)**: accept **1**; strictly hold **0** (none).
+- **7508 (`428M60000400101` 電気事業法等の一部を改正する等の法律附則第三条第一項の規定に基づき一般送配電事業者が定める託送供給等約款で設定する託送供給等約款料金の算定に関する省令 → 1 dst)**: accept **2**; strictly hold **0** (none).
+- **7509 (`428M60000800041` 国土交通省関係重要施設の周辺地域の上空における小型無人機等の飛行の禁止に関する法律施行規則 → 1 dst)**: accept **1**; strictly hold **0** (none).
+- **7510 (`429M60000100111` 国民健康保険保険給付費等交付金、国民健康保険事業費納付金、財政安定化基金及び標準保険料率に関する省令 → 1 dst)**: accept **4**; strictly hold **0** (none).
+- **7511 (`430CO0000000336` 地方公共団体の議会の議員及び長の任期満了による選挙等の期日等の臨時特例に関する法律施行令 → 2 dst)**: accept **2**; strictly hold **0** (none).
+- **7512 (`430M60000100017` 臨床研究法施行規則 → 1 dst)**: accept **8**; strictly hold **0** (none).
+- **7513 (`430M60000582001` 医療分野の研究開発に資するための匿名加工医療情報及び仮名加工医療情報に関する法律施行規則 → 1 dst)**: accept **1**; strictly hold **0** (none).
+- **7514 (`502AC0000000018` 文化観光拠点施設を中核とした地域における文化観光の推進に関する法律 → 2 dst)**: accept **3**; strictly hold **0** (none).
+- **7515 (`502M60000008011` 地域人口の急減に対処するための特定地域づくり事業の推進に関する法律施行規則 → 1 dst)**: accept **1**; strictly hold **0** (none).
+- **7516 (`503M60000800068` 国土交通省の所管する法律の規定に基づく立入検査等の際に携帯する職員の身分を示す証明書の様式に関する省令 → 3 dst)**: accept **6**; strictly hold **0** (none).
+- **7517 (`504AC0000000105` 法人等による寄附の不当な勧誘の防止等に関する法律 → 1 dst)**: accept **1**; strictly hold **0** (none).
+- **7518 (`505AC0000000046` 国立健康危機管理研究機構法 → 1 dst)**: accept **3**; strictly hold **0** (none).
+- **7519 (`505M60000042003` 為替取引分析業者に関する命令 → 1 dst)**: accept **1**; strictly hold **0** (none).
+- **7520 (`505M60000800094` 空家等対策の推進に関する特別措置法第七条第六項に規定する敷地特例適用要件に関する基準を定める省令 → 1 dst)**: accept **2**; strictly hold **0** (none).
+- **7521 (`506M60000002015` 内閣府の所管する法令に係る情報通信技術を利用する方法による国の歳入等の納付に関する法律施行規則 → 1 dst)**: accept **1**; strictly hold **0** (none).
+- **7522 (`507M60000100003` 国立健康危機管理研究機構の業務運営、財務及び会計並びに人事管理に関する省令 → 1 dst)**: accept **1**; strictly hold **0** (none).
+
+## Counts and ledger integrity
+
+- Accepted difference: **1,048** unique IDs (`W345-01`: 143, `W345-02`: 8, `W345-03`: 437, `W345-04`: 343, `W345-05`: 12, `W345-06`: 105; pockets: `P6_K4a_PAREN_V1`: 433, `P6_K4b_PROSE_AND_LONG_V1`: 360, `P6_K2b_TABLE_NONYOMI_V1`: 92, `P6_K1_INLAW_ABBREV_V1`: 80, `P6_K2a_TABLE_YOMI_V1`: 57, `P6_K3_BUNGO_V1`: 24, `P6_K6_ORIG_SUPPL`: 2; layers: `MainProvision`: 1,046, original `SupplProvision`: 2).
+- Table cells: 149 table-pocket rows + 0 prose-pocket rows inside a table cell (located from the pinned XML).
+- Audit-only partitions: **0**; 170 adopting partitions. Strictly held in this round: **0**. No guesses, exclusions, or reclassifications.
+- `pending345.tsv` / `open345.bin`: **102,275** (`pending344` 103,323 minus 1,048).
+- `round345.bin`: **185,894** rows (`存在` 176,477 + `制定時のみ` 9,416 + `未確定` 1 [`11476`]); Schema v1 rows 179,322 (178,274 byte-unchanged + 1,048 P6M02), Schema v2 rows 6,572 (byte-unchanged).
+
+## Editions and verification
+
+All 233 union pinned current editions record API XML SHA-256 and legacy `laws.zip` XML SHA-256 separately (`canonical_xml_equal = true` for 232; the EC#10 revision `340CO0000000097_20261211_508CO0000000094` differs only in Article 5 and API-only supplementary provisions, and the two anchors used here are equal in both XMLs). Every source and anchor article is read from both the API and the legacy XML and must agree. Lean 4.12.0 (`Lean (version 4.12.0, x86_64-w64-windows-gnu, commit dc2533473114, Release)`) verified `Round345.lean` (`27,036,766` B; theorems `house` 1, `section` 1, `structure` 45, `vnode` 11, `vnode_skipped_absent` 11, `vnode_skipped_item_not_needed` 3, `xml` 8) twice, independently, with exit code 0 (`Run 1: 5.1840s`, `Run 2: 5.2359s`).
