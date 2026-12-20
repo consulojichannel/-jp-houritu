@@ -1,6 +1,6 @@
 # 法譜　第24次の再検査
 
-[第23次](TWENTYTHREE.md) ／ [調査室](https://consulojichannel.github.io/-jp-houritu/research.html?sweep=1) ／ [累積差分](https://github.com/consulojichannel/-jp-houritu/blob/e6e1043891641788c4c5d91817b27dbb90c19081/data/twentyfour.bin) ／ [残件と追補](https://github.com/consulojichannel/-jp-houritu/blob/e6e1043891641788c4c5d91817b27dbb90c19081/data/open24.bin) ／ [反例検査](audit24.py)
+[第23次](TWENTYTHREE.md) ／ [調査室](https://consulojichannel.github.io/-jp-houritu/research.html?sweep=1) ／ [累積差分](https://github.com/consulojichannel/-jp-houritu/blob/abcdca459d78335d977ff3ca67f0bd52c37f2a9e/data/twentyfour.bin) ／ [残件と追補](https://github.com/consulojichannel/-jp-houritu/blob/abcdca459d78335d977ff3ca67f0bd52c37f2a9e/data/open24.bin) ／ [反例検査](audit24.py)
 
 2026-12-14固定887,430行のうち初回未解決293,419行を追跡。収録先87,000（存在86,971、削除7、不存在候補11、資料・範囲保留11）、制定時のみ7,227、未確定199,192。後二者の収録先IDは空。前次200,170から区画順に508、207、69、102、72、20、0の計978を分離。収録版921と制定時57を区別した。
 
