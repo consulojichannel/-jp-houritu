@@ -1,6 +1,6 @@
 # 法譜　第263次の再検査
 
-[第262次](ROUND262.md) ／ [累積差分](https://github.com/consulojichannel/-jp-houritu/blob/85c0f580d894e3178b48a8ccd044cbb5e00129e1/data/round263.bin) ／ [未確定](https://github.com/consulojichannel/-jp-houritu/blob/85c0f580d894e3178b48a8ccd044cbb5e00129e1/data/open263.bin) ／ [反例検査](audit263.py)
+[第262次](ROUND262.md) ／ [累積差分](https://github.com/consulojichannel/-jp-houritu/blob/96974c5f5a7bf07fbfa66736ff3c1277e86149f8/data/round263.bin) ／ [未確定](https://github.com/consulojichannel/-jp-houritu/blob/96974c5f5a7bf07fbfa66736ff3c1277e86149f8/data/open263.bin) ／ [反例検査](audit263.py)
 
 元260,046件のうち収録版119,453件、制定時限定4,997件、未確定135,596件（別管理373件を含む）。前回の152,513行を維持した。個別適用は未判定。
 
