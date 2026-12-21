@@ -1,6 +1,6 @@
 ﻿# 法譜　第33次の再検査
 
-[第32次](THIRTYTWO.md) ／ [調査室](https://consulojichannel.github.io/-jp-houritu/research.html?sweep=1) ／ [累積差分](../../data/thirtythree.bin) ／ [残件と追補](https://github.com/consulojichannel/-jp-houritu/blob/fe225c5470c2ca415bd6ee5b3d522a505b6ad6ca/data/open33.bin) ／ [反例検査](audit33.py)
+[第32次](THIRTYTWO.md) ／ [調査室](https://consulojichannel.github.io/-jp-houritu/research.html?sweep=1) ／ [累積差分](../../data/thirtythree.bin) ／ [残件と追補](https://github.com/consulojichannel/-jp-houritu/blob/85c0f580d894e3178b48a8ccd044cbb5e00129e1/data/open33.bin) ／ [反例検査](audit33.py)
 
 2026-12-14固定887,430行のうち初回未解決293,419行を追跡。収録先107,131（存在107,102、削除7、不存在候補11、資料・範囲保留11）、制定時のみ8,205、未確定178,083。後二者の収録先IDは空。前次179,194から区画順に121、680、28、164、75、43、0の計1,111を分離。収録版1,040と制定時71を区別した。
 
