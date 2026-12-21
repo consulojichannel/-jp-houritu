@@ -1,6 +1,6 @@
 ﻿# 法譜　第97次の再検査
 
-[第96次](NINETYSIX.md) ／ [累積差分](../../data/ninetyseven.bin) ／ [未確定](https://github.com/consulojichannel/-jp-houritu/blob/83d7157bad220bedd6ebe53692e3fa7d6659eee4/data/open97.bin) ／ [反例検査](audit97.py)
+[第96次](NINETYSIX.md) ／ [累積差分](../../data/ninetyseven.bin) ／ [未確定](https://github.com/consulojichannel/-jp-houritu/blob/008a5f5f8341f3a962fb17cb1789c74fea5e4bf1/data/open97.bin) ／ [反例検査](audit97.py)
 
 元260,046件のうち収録版104,657件、制定時限定4,997件、未確定150,392件（別管理373件を含む）。
 
