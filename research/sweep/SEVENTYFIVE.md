@@ -1,6 +1,6 @@
 ﻿# 法譜　第75次の再検査
 
-[第74次](SEVENTYFOUR.md) ／ [累積差分](../../data/seventyfive.bin) ／ [未確定](https://github.com/consulojichannel/-jp-houritu/blob/24ea67e9df504a4864e818755261f6109e5fc8b6/data/open75.bin) ／ [反例検査](audit75.py)
+[第74次](SEVENTYFOUR.md) ／ [累積差分](../../data/seventyfive.bin) ／ [未確定](https://github.com/consulojichannel/-jp-houritu/blob/39b8cc0ff5248c1ad37796f8a4b5e1accb0afeeb/data/open75.bin) ／ [反例検査](audit75.py)
 
 元260,046件のうち収録版102,072件、制定時限定4,997件、未確定152,977件（別管理373件含む）。今回は収録版99件と制定時限定6件を確認。個別適用は未判定。
 

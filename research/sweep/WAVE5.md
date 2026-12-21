@@ -1,6 +1,6 @@
 ﻿# 法譜　第5次の16区画と別置ID再検査
 
-[前段](FOLLOW.md) ／ [調査室](https://consulojichannel.github.io/-jp-houritu/research.html?sweep=1) ／ [差分JSON・gzip](https://github.com/consulojichannel/-jp-houritu/blob/24ea67e9df504a4864e818755261f6109e5fc8b6/data/wavefive.bin) ／ [別記資料](../../data/notices.bin)
+[前段](FOLLOW.md) ／ [調査室](https://consulojichannel.github.io/-jp-houritu/research.html?sweep=1) ／ [差分JSON・gzip](https://github.com/consulojichannel/-jp-houritu/blob/39b8cc0ff5248c1ad37796f8a4b5e1accb0afeeb/data/wavefive.bin) ／ [別記資料](../../data/notices.bin)
 
 2026-12-14の同じ887,430行のうち、初版未解決293,419行。累計で収録先42,921（存在42,892、削除7、不存在候補11、資料・範囲保留11）。制定時のみ4,551。残る245,947は不明・留保。後二者を合わせた収録先IDなし250,498。推定による適用時点の認定はしない。
 
