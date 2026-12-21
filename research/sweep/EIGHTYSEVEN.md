@@ -1,6 +1,6 @@
 ﻿# 法譜　第87次の再検査
 
-[第86次](EIGHTYSIX.md) ／ [累積差分](../../data/eightyseven.bin) ／ [未確定](https://github.com/consulojichannel/-jp-houritu/blob/96974c5f5a7bf07fbfa66736ff3c1277e86149f8/data/open87.bin) ／ [反例検査](audit87.py)
+[第86次](EIGHTYSIX.md) ／ [累積差分](../../data/eightyseven.bin) ／ [未確定](https://github.com/consulojichannel/-jp-houritu/blob/4109e21e7eeb9e8078880b1980a97f2961e949e3/data/open87.bin) ／ [反例検査](audit87.py)
 
 元260,046件のうち収録版103,933件、制定時限定4,997件、未確定151,116件（別管理373件を含む）。今回の260件は収録版の参照先を確認した。個別の適用時点は未判定。
 

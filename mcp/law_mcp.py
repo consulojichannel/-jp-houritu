@@ -60,7 +60,7 @@ def unpack_data(rev,key):
 shared_data=functools.lru_cache(6)(unpack_data)
 shard_data=functools.lru_cache(6)(unpack_data)
 def packed(rev,key):
- shared=key in ('register','catalog','findings','notices') or key.startswith(('open','eighty','round354'))
+ shared=key in ('register','catalog','findings','notices') or key.startswith(('open','eighty','round355'))
  return (shared_data if shared else shard_data)(rev,key)
 def get(key):return packed(choose(),key)
 def fixed(file):return GH+'/blob/'+choose()+'/'+file
@@ -97,18 +97,18 @@ def detail(id,accept_schema='1'):
   key='sweep'+str(i//10000)
   data=get(key)[j]
   if data['ID']!=id:raise ValueError('再照合IDの不一致')
-  reasons=get('open354')
+  reasons=get('open355')
   if j in reasons['未確定']:
    group,reason=reasons['未確定'][j]
    method,need=reasons['方法と再開条件'][group-1]
-   data={**data,'第354次':dict(追補=reasons.get("追補",{}).get(j),試行=method,理由=reason,再開条件=need,記録=fixed('data/open354.bin'))}
+   data={**data,'第355次':dict(追補=reasons.get("追補",{}).get(j),試行=method,理由=reason,再開条件=need,記録=fixed('data/open355.bin'))}
   notice=get('notices').get(j)
   if notice:data={**data,'追跡':notice,'追加確認':notice['理由']+'。'+data['追加確認']}
-  later=get('round354').get(j)
+  later=get('round355').get(j)
   if later:
    later_clean={k:v for k,v in later.items() if k not in ('v2','schema_version')} if accept_schema!='2' else later
    data={**data,**later_clean,'規則':later['方式'],'比較のみ':[],'追加確認':'制定時は現在の法令IDと分離。適用時期、文意、項号は未証明。'}
-   key='round354'
+   key='round355'
   note={"104937": "表の物理4列目は結合を反映すると論理6列目。", "104949": "表の物理4列目は結合を反映すると論理6列目。", "104961": "表の物理4列目は結合を反映すると論理6列目。", "105021": "表の物理4列目は結合を反映すると論理6列目。", "105371": "表の物理4列目は結合を反映すると論理6列目。", "105527": "表の物理3列目は結合を反映すると論理6列目。", "748269": "末尾の第3セルの縦結合が表を越えるため版面は未確認。参照位置は第1セル。", "748271": "末尾の第3セルの縦結合が表を越えるため版面は未確認。参照位置は第1セル。"}.get(str(j))
   if note:data={**data,'列注記':note}
   if not later and j in reasons['未確定'] and j in {'452539','452540','452541','452542','452543','452544','452545','452546','452547','452552','452553','452554','452555','452556','452557','494171','494183','494187','494193','494194','494196','494197','494202','494212','494213','494217','494218','494225','494226','494230','494231','494234','494241','494252','494288','494295','494296','494305','494308','494316','494320','494328','494329','494331','494332','494337','494349','494350','494354','494355','494362','494363','494367','494368','494371','494379','494392','494409','494432','494439','531198','531199','531200','531209','531212','531213','531221','531222','531223','531225'} and not data['先'] and data['結果']=='未確定':
@@ -119,7 +119,7 @@ def detail(id,accept_schema='1'):
     if proof['ID']!=id or proof['元条']!=data['元条'] or proof['位置']!=int(data['位置']):raise ValueError('改正附則の元位置が不一致')
     data={**data,'改正附則補証':proof}
   target=data['先']
-  out=dict(ID=id,初版='未解決',状態=data['結果'],参照元=entry(a,s),参照先=dict(時点=later['照合版'],照合時点=later.get('照合時点'),版=later['固定版'],番号=later['先番号'],名称=later['先名称'],出典=later['先出典'],条=data['先条'],区分='附則' if data['附則'] else '本則',現行法令=entry(target) if target else '収録版なし（廃止法令・外部資料）',注記='参照先は固定版（履歴XML・最高裁判所規則PDF・衆議院制定法律HTML）で照合。現行本文とは異なる場合があります。') if later and later.get('固定版') else entry(target,t,data['附則']) if target else (dict(時点='制定時のみ',番号=later['先番号'],名称=later['先名称'],出典=later['先出典']) if later and later['結果']=='制定時のみ' else '未確定'),再照合=data,公文書=get('sweepnotes').get(j,'個別精査未確認'),証明='制定時番号表のみ・現行未確定' if data['結果']=='制定時のみ' else '番号表のみ' if data['結果'] in ('存在','削除','不存在候補') else '判定外',記録=fixed('data/'+key+'.bin'),手順=fixed('research/sweep/ROUND354.md'))
+  out=dict(ID=id,初版='未解決',状態=data['結果'],参照元=entry(a,s),参照先=dict(時点=later['照合版'],照合時点=later.get('照合時点'),版=later['固定版'],番号=later['先番号'],名称=later['先名称'],出典=later['先出典'],条=data['先条'],区分='附則' if data['附則'] else '本則',現行法令=entry(target) if target else '収録版なし（廃止法令・外部資料）',注記='参照先は固定版（履歴XML・最高裁判所規則PDF・衆議院制定法律HTML）で照合。現行本文とは異なる場合があります。') if later and later.get('固定版') else entry(target,t,data['附則']) if target else (dict(時点='制定時のみ',番号=later['先番号'],名称=later['先名称'],出典=later['先出典']) if later and later['結果']=='制定時のみ' else '未確定'),再照合=data,公文書=get('sweepnotes').get(j,'個別精査未確認'),証明='制定時番号表のみ・現行未確定' if data['結果']=='制定時のみ' else '番号表のみ' if data['結果'] in ('存在','削除','不存在候補') else '判定外',記録=fixed('data/'+key+'.bin'),手順=fixed('research/sweep/ROUND355.md'))
   if accept_schema=='2' and later and 'v2' in later:
    out['schema_version']=2;out['v2']=later['v2']
   return out
@@ -158,7 +158,7 @@ def search(scope='法令',query='',law='',article='',target='',target_article=''
    r=get('register');keys=r['keys'];states=list(r['states'])
    notes=get('findings')['notes'] if scope=='調査' else {}
    sweep=get('sweepindex') if scope=='再照合' else None
-   later=get('round354') if sweep is not None else {}
+   later=get('round355') if sweep is not None else {}
    for i,(x,s,y,t,v,w) in enumerate(r['rows'],1):
     st=states[v];a=keys[x];b=keys[y] if y>=0 else ''
     if sweep is not None:
@@ -173,7 +173,7 @@ def search(scope='法令',query='',law='',article='',target='',target_article=''
     f=notes.get(str(i))
     if sweep is not None:
      if query and query not in ident(i)+a+b+c[a]['title']+c.get(b,{}).get('title','')+method+st+historical:continue
-     item_out=dict(ID=ident(i),元=c[a]['title'],元ID=a,元条=s,先=historical or c.get(b,{}).get('title','未確定'),先ID=b,先条=t,状態=st,区分='附則' if w else '本則',規則=method,記録=fixed('data/round354.bin' if z else 'data/sweep'+str(i//10000)+'.bin'))
+     item_out=dict(ID=ident(i),元=c[a]['title'],元ID=a,元条=s,先=historical or c.get(b,{}).get('title','未確定'),先ID=b,先条=t,状態=st,区分='附則' if w else '本則',規則=method,記録=fixed('data/round355.bin' if z else 'data/sweep'+str(i//10000)+'.bin'))
      if accept_schema=='2' and z and 'v2' in z:item_out.update(v2構造=z['v2']['cls'],v2ノード数=len(z['v2']['nodes']))
      yield item_out
      continue
