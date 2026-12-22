@@ -1,6 +1,6 @@
 # 第363次　Phase 6B 最終波 P6B_V2_01（Schema v2）の正式統合 ― 確定が 200,000 件を超え、Phase 6B が完走
 
-[前次の未確定スナップショット](../../data/open362.bin) ／ [累積差分](https://github.com/consulojichannel/-jp-houritu/blob/b73f84ee543c64df97fe3e352ed38e819dfdff56/data/round363.bin) ／ [今回の未確定スナップショット](https://github.com/consulojichannel/-jp-houritu/blob/b73f84ee543c64df97fe3e352ed38e819dfdff56/data/open363.bin)
+[前次の未確定スナップショット](../../data/open362.bin) ／ [累積差分](https://github.com/consulojichannel/-jp-houritu/blob/d942dc11ab7d690c6f68d8783bb6f7dfc6286867/data/round363.bin) ／ [今回の未確定スナップショット](https://github.com/consulojichannel/-jp-houritu/blob/d942dc11ab7d690c6f68d8783bb6f7dfc6286867/data/open363.bin)
 
 Phase 6B の第4波（最終波）`P6B_V2_01` を公開する。範囲（条・項・号）、各号・各項、項や号の列挙、括弧書きの除外・限定・包含など、1つの参照が複数の条項を指すものを Schema v2（展開ノード）で **930 件**確定した（ターゲットノード 2,319 個）。参照元 354 法令 → 参照先 236 法令、509 の現行固定版（同一法令 106 件・他法令 824 件、すべて本則）。設計書は design10158〜design10519。第362次までの行は1バイトも変えていない。確定は **200,222 件**となって初めて 200,000 件を超え、未確定は **87,947 件**で初めて 88,000 件を下回った。Phase 6B（`P6B_M01`・`P6B_M02`・`P6B_M03`・`P6B_V2_01` の4波）はこれで完走した。73回連続のリリースとなる。
 

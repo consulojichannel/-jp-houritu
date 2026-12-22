@@ -1,6 +1,6 @@
 # 第351次　公開済み16件の撤回（訂正専用）
 
-[前次の未確定スナップショット](../../data/open350.bin) ／ [累積差分](https://github.com/consulojichannel/-jp-houritu/blob/b73f84ee543c64df97fe3e352ed38e819dfdff56/data/round351.bin) ／ [今回の未確定スナップショット](https://github.com/consulojichannel/-jp-houritu/blob/b73f84ee543c64df97fe3e352ed38e819dfdff56/data/open351.bin) ／ [訂正台帳](erratum351.json)
+[前次の未確定スナップショット](../../data/open350.bin) ／ [累積差分](https://github.com/consulojichannel/-jp-houritu/blob/d942dc11ab7d690c6f68d8783bb6f7dfc6286867/data/round351.bin) ／ [今回の未確定スナップショット](https://github.com/consulojichannel/-jp-houritu/blob/d942dc11ab7d690c6f68d8783bb6f7dfc6286867/data/open351.bin) ／ [訂正台帳](erratum351.json)
 
 新規の確定は0件。これまで「存在」として公開していた16件の参照先が誤り、または現行の本文と一致しないと判明したため撤回し、未確定へ戻した。正しい参照先への付替えはしていない。過去の回のファイルは変更していない。
 

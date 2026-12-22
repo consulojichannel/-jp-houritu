@@ -1,6 +1,6 @@
 # 第359次　Phase 6A 最終波 P6V2_01（Schema v2）の正式統合
 
-[前次の未確定スナップショット](../../data/open358.bin) ／ [累積差分](https://github.com/consulojichannel/-jp-houritu/blob/b73f84ee543c64df97fe3e352ed38e819dfdff56/data/round359.bin) ／ [今回の未確定スナップショット](https://github.com/consulojichannel/-jp-houritu/blob/b73f84ee543c64df97fe3e352ed38e819dfdff56/data/open359.bin)
+[前次の未確定スナップショット](../../data/open358.bin) ／ [累積差分](https://github.com/consulojichannel/-jp-houritu/blob/d942dc11ab7d690c6f68d8783bb6f7dfc6286867/data/round359.bin) ／ [今回の未確定スナップショット](https://github.com/consulojichannel/-jp-houritu/blob/d942dc11ab7d690c6f68d8783bb6f7dfc6286867/data/open359.bin)
 
 Phase 6A の第12波（最終波）`P6V2_01` を公開する。範囲・列挙・括弧書きで複数の条項を指す参照 **920 件**（展開ターゲットノード **4,166** 件）を Schema v2 として確定した。参照元 347 法令 → 参照先 321 法令、409 の現行固定版（同一法令 657 件・他法令 263 件、本則 915 件・原始附則 5 件）。これで Phase 6A の12波（P6M01〜P6M11 と P6V2_01）はすべて公開済みになった。第358次までの行は1バイトも変えていない。
 

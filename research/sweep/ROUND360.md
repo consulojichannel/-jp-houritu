@@ -1,6 +1,6 @@
 # 第360次　Phase 6B 開幕波 P6B_M01（Schema v1）の正式統合
 
-[前次の未確定スナップショット](../../data/open359.bin) ／ [累積差分](https://github.com/consulojichannel/-jp-houritu/blob/b73f84ee543c64df97fe3e352ed38e819dfdff56/data/round360.bin) ／ [今回の未確定スナップショット](https://github.com/consulojichannel/-jp-houritu/blob/b73f84ee543c64df97fe3e352ed38e819dfdff56/data/open360.bin)
+[前次の未確定スナップショット](../../data/open359.bin) ／ [累積差分](https://github.com/consulojichannel/-jp-houritu/blob/d942dc11ab7d690c6f68d8783bb6f7dfc6286867/data/round360.bin) ／ [今回の未確定スナップショット](https://github.com/consulojichannel/-jp-houritu/blob/d942dc11ab7d690c6f68d8783bb6f7dfc6286867/data/open360.bin)
 
 Phase 6B の第1波 `P6B_M01` を公開する。読替規定・読替字句・読替表・準用括弧付き列挙・「並びに」列挙・同法／法令内略称の参照 **1,065 件**を Schema v1（単一ノード）として確定した。参照元 244 法令 → 参照先 218 法令、400 の現行固定版（同一法令 132 件・他法令 933 件、本則 1,064 件・原始附則 1 件）。第359次までの行は1バイトも変えていない。これで70回連続のリリースとなる。
 
