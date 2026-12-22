@@ -1,6 +1,6 @@
 ﻿# 法譜　第92次の再検査
 
-[第91次](NINETYONE.md) ／ [累積差分](../../data/ninetytwo.bin) ／ [未確定](https://github.com/consulojichannel/-jp-houritu/blob/b0d2fd49c11638047fc58c595e15fd2f1b56258c/data/open92.bin) ／ [反例検査](audit92.py)
+[第91次](NINETYONE.md) ／ [累積差分](../../data/ninetytwo.bin) ／ [未確定](https://github.com/consulojichannel/-jp-houritu/blob/e13018760e085290f074f22832496ab6616a4520/data/open92.bin) ／ [反例検査](audit92.py)
 
 元260,046件のうち収録版104,203件、制定時限定4,997件、未確定150,846件（別管理373件を含む）。
 
