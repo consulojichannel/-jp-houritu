@@ -1,6 +1,6 @@
 ﻿# 法譜　第12次の再検査
 
-[第11次](ELEVEN.md) ／ [調査室](https://consulojichannel.github.io/-jp-houritu/research.html?sweep=1) ／ [累積差分](https://github.com/consulojichannel/-jp-houritu/blob/ee766d8da72d85f7c5f02877444371cc51c37444/data/twelve.bin) ／ [残件・追補](https://github.com/consulojichannel/-jp-houritu/blob/ee766d8da72d85f7c5f02877444371cc51c37444/data/open12.bin) ／ [制定資料](acts12.json) ／ [反例検査](audit12.py)
+[第11次](ELEVEN.md) ／ [調査室](https://consulojichannel.github.io/-jp-houritu/research.html?sweep=1) ／ [累積差分](https://github.com/consulojichannel/-jp-houritu/blob/748d8d79f3fcf59de9761633f7b0e250cf34b0f0/data/twelve.bin) ／ [残件・追補](https://github.com/consulojichannel/-jp-houritu/blob/748d8d79f3fcf59de9761633f7b0e250cf34b0f0/data/open12.bin) ／ [制定資料](acts12.json) ／ [反例検査](audit12.py)
 
 2026-12-14の固定887,430行中、初回未解決293,419行を同一IDで追跡。累計で収録先72,359（存在72,330、削除7、不存在候補11、資料・範囲保留11）、制定時のみ6,322、未確定214,738。後二者の221,060行は収録先IDなし。第11次216,692行から区画順に877、170、221、55、57、574、0を追加。計1,954のうち収録1,886、制定時68（衆議院11資料35箇所）。
 
