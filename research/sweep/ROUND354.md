@@ -1,6 +1,6 @@
 # Round 354 formal integration
 
-[前次の未確定スナップショット](../../data/open353.bin) ／ [累積差分](https://github.com/consulojichannel/-jp-houritu/blob/b85ae5b181aa8f1f428fadf4bd35c8e6d032befa/data/round354.bin) ／ [今回の未確定スナップショット](https://github.com/consulojichannel/-jp-houritu/blob/b85ae5b181aa8f1f428fadf4bd35c8e6d032befa/data/open354.bin)
+[前次の未確定スナップショット](../../data/open353.bin) ／ [累積差分](https://github.com/consulojichannel/-jp-houritu/blob/a22a9973a358e9539a50acce9dcdc5ba49ea117e/data/round354.bin) ／ [今回の未確定スナップショット](https://github.com/consulojichannel/-jp-houritu/blob/a22a9973a358e9539a50acce9dcdc5ba49ea117e/data/open354.bin)
 
 Formal Lean 4.12.0 proof verified (`Round354.lean` SHA-256 `28c75aaf846be3a19c6986e169aaab45ac1b1baaff5a4afacfa1c0196136d49c`, `round354.bin` SHA-256 `bdfe638464389710da6e59dc792519db91f0ada17e72dfa69c3d4eb597218509`, `open354.bin` SHA-256 `d3ad59a6eb14b72fa82c10870f3cfb7822e9c37458882a220438646794fd44c3`, `round354heads.bin` SHA-256 `ebabb0cbb8624ba30cd2b6503b192fc1ddbb3dc15beb0c05381951767a9abedb`, two independent runs, exit code 0). Parent inputs match the published R353 state (`pending353.tsv` `f1f67e263862d86f2387bacee4f3c7e5a5b0717935964516121faddef4e98bea`, `open353.bin` `bde8cbc9260d7296657ac9c098bd34753fa2e5d22883e10b627e089c278b11ab`, `round353.bin` `3759100b69de971801679e5433feff17261f1243979585464593afb60b6535d4`).
 
