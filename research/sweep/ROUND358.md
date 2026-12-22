@@ -1,6 +1,6 @@
 # 第358次　公開済み1件の撤回（訂正専用）
 
-[前次の未確定スナップショット](../../data/open357.bin) ／ [累積差分](https://github.com/consulojichannel/-jp-houritu/blob/2a2466966f20cfa927bc128937be44536fc1866f/data/round358.bin) ／ [今回の未確定スナップショット](https://github.com/consulojichannel/-jp-houritu/blob/2a2466966f20cfa927bc128937be44536fc1866f/data/open358.bin) ／ [訂正台帳](erratum358.json)
+[前次の未確定スナップショット](../../data/open357.bin) ／ [累積差分](https://github.com/consulojichannel/-jp-houritu/blob/ea0b37a56470a8f136c9718f299029f65df7defd/data/round358.bin) ／ [今回の未確定スナップショット](https://github.com/consulojichannel/-jp-houritu/blob/ea0b37a56470a8f136c9718f299029f65df7defd/data/open358.bin) ／ [訂正台帳](erratum358.json)
 
 新規の確定は0件。第347次で公開した1件を、条ズレ（「において同じ」の用語が引用先の条に無く、条の繰下げ後の番号の条にある）と確認して撤回し、未確定へ戻した。正しい参照先への付替えはしていない。過去の回のファイルは変更していない。
 

@@ -1,6 +1,6 @@
 # 第361次　Phase 6B 第2波 P6B_M02（Schema v1）の正式統合 ― 未確定が初めて 90,000 件を下回る
 
-[前次の未確定スナップショット](../../data/open360.bin) ／ [累積差分](https://github.com/consulojichannel/-jp-houritu/blob/2a2466966f20cfa927bc128937be44536fc1866f/data/round361.bin) ／ [今回の未確定スナップショット](https://github.com/consulojichannel/-jp-houritu/blob/2a2466966f20cfa927bc128937be44536fc1866f/data/open361.bin)
+[前次の未確定スナップショット](../../data/open360.bin) ／ [累積差分](https://github.com/consulojichannel/-jp-houritu/blob/ea0b37a56470a8f136c9718f299029f65df7defd/data/round361.bin) ／ [今回の未確定スナップショット](https://github.com/consulojichannel/-jp-houritu/blob/ea0b37a56470a8f136c9718f299029f65df7defd/data/open361.bin)
 
 Phase 6B の第2波 `P6B_M02` を公開する。読替規定・読替字句・読替表・準用括弧付き列挙・「並びに」列挙・同法／法令内略称の参照 **1,047 件**を Schema v1（単一ノード）として確定した。参照元 246 法令 → 参照先 236 法令、401 の現行固定版（同一法令 164 件・他法令 883 件、本則 1,045 件・原始附則 2 件）。第360次までの行は1バイトも変えていない。未確定は **89,947 件**となり、初めて 90,000 件を下回った。これで71回連続のリリースとなる。
 
