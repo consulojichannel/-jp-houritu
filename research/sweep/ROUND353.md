@@ -1,6 +1,6 @@
 # 第353次　公開済み29件の撤回（訂正専用）
 
-[前次の未確定スナップショット](../../data/open352.bin) ／ [累積差分](https://github.com/consulojichannel/-jp-houritu/blob/a22a9973a358e9539a50acce9dcdc5ba49ea117e/data/round353.bin) ／ [今回の未確定スナップショット](https://github.com/consulojichannel/-jp-houritu/blob/a22a9973a358e9539a50acce9dcdc5ba49ea117e/data/open353.bin) ／ [訂正台帳](erratum353.json)
+[前次の未確定スナップショット](../../data/open352.bin) ／ [累積差分](https://github.com/consulojichannel/-jp-houritu/blob/b0d2fd49c11638047fc58c595e15fd2f1b56258c/data/round353.bin) ／ [今回の未確定スナップショット](https://github.com/consulojichannel/-jp-houritu/blob/b0d2fd49c11638047fc58c595e15fd2f1b56258c/data/open353.bin) ／ [訂正台帳](erratum353.json)
 
 新規の確定は0件。これまで「存在」として公開していた29件を撤回し、未確定へ戻した。8件は参照先の条または法令が誤りで、21件は参照先の条項は合うが、読替表が置き換える字句が現行の本文と一致しない。正しい参照先への付替えはしていない。過去の回のファイルは変更していない。
 
