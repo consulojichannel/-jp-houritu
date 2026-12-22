@@ -1,0 +1,1931 @@
+{
+  "round": 358,
+  "kind": "erratum (retraction only)",
+  "status": "formal erratum integration; Lean 4.12.0 dual-verified",
+  "counts": {
+    "original_ids": 260046,
+    "accepted_new": 0,
+    "retracted_count": 1,
+    "retracted_guard": {
+      "EC#206x": 1
+    },
+    "retracted_defect_class": {
+      "article_shift": 1
+    },
+    "reviewed_kept": 2,
+    "pending357": 92978,
+    "pending358": 92979,
+    "round357_total": 195191,
+    "round358_total": 195190,
+    "round358_present": 185773,
+    "round358_enacted_only": 9416,
+    "round358_unconfirmed": 1,
+    "round358_schema_v1_rows": 188618,
+    "round358_schema_v2_rows": 6572,
+    "conservation_total": 288169,
+    "must_stay_open": 136,
+    "open_outside_cohort": [
+      "523505"
+    ]
+  },
+  "retracted_ids": [
+    "687280"
+  ],
+  "reviewed_kept_ids": [
+    "362961",
+    "112207"
+  ],
+  "retracted_proof": {
+    "687280": {
+      "published_round": 347,
+      "guard": "EC#206x",
+      "defect_class": "article_shift",
+      "resolution": null,
+      "source_api_sha256": "3bb9560dfe2a96f787967726d969a9028d71d843df3e37e537f0189e410dae10",
+      "source_legacy_sha256": "adf239745ff31de1228ef08398fe36c044e5162501ad79caedaaf631642af6a8"
+    }
+  },
+  "carried": {
+    "strict_holds": [
+      "873927",
+      "456766",
+      "456788",
+      "456810"
+    ],
+    "r351_retracted": [
+      "239734",
+      "274046",
+      "340439",
+      "377752",
+      "377754",
+      "377755",
+      "377757",
+      "377762",
+      "377767",
+      "385176",
+      "385188",
+      "559906",
+      "559907",
+      "676223",
+      "680060",
+      "713705"
+    ],
+    "r353_retracted": [
+      "156590",
+      "271062",
+      "271102",
+      "271135",
+      "273399",
+      "377778",
+      "377792",
+      "377794",
+      "454592",
+      "568453",
+      "568455",
+      "568463",
+      "577467",
+      "588516",
+      "658478",
+      "658479",
+      "658521",
+      "679639",
+      "679860",
+      "744775",
+      "765546",
+      "768942",
+      "811645",
+      "821662",
+      "821663",
+      "821668",
+      "844324",
+      "844332",
+      "844345"
+    ],
+    "r355_retracted": [
+      "85096",
+      "85578",
+      "91914",
+      "132318",
+      "345056",
+      "434738",
+      "485988",
+      "498382",
+      "498384",
+      "523505",
+      "551324",
+      "554737",
+      "554886",
+      "556093",
+      "556242",
+      "574037",
+      "602088",
+      "637769",
+      "642713",
+      "687258",
+      "687266",
+      "687271",
+      "687313",
+      "747896",
+      "756776",
+      "823709"
+    ],
+    "r358_retracted": [
+      "687280"
+    ],
+    "r352_held": [
+      "316026",
+      "342252",
+      "360512",
+      "360718",
+      "360794",
+      "422166",
+      "422168",
+      "422169",
+      "422170",
+      "422171",
+      "516977",
+      "517136",
+      "634009",
+      "634011",
+      "772706",
+      "772707"
+    ],
+    "r354_held": [
+      "407769",
+      "407770",
+      "699280",
+      "699281",
+      "699327",
+      "699328",
+      "699335",
+      "699336",
+      "699373",
+      "699374",
+      "795537",
+      "477573",
+      "768732",
+      "768735",
+      "768738",
+      "768739",
+      "768741",
+      "768743",
+      "768745",
+      "773331",
+      "365464",
+      "365466",
+      "522629",
+      "602034",
+      "602086",
+      "698367",
+      "698368"
+    ],
+    "r356_held": [
+      "94616",
+      "423298",
+      "423303",
+      "423406",
+      "602109"
+    ],
+    "r357_held": [
+      "745003",
+      "745009",
+      "98920",
+      "637190",
+      "644514",
+      "644515",
+      "744839",
+      "744983",
+      "745065",
+      "329561",
+      "329562",
+      "853996"
+    ],
+    "must_stay_open_136": [
+      "85096",
+      "85578",
+      "91914",
+      "94616",
+      "98920",
+      "132318",
+      "156590",
+      "239734",
+      "271062",
+      "271102",
+      "271135",
+      "273399",
+      "274046",
+      "316026",
+      "329561",
+      "329562",
+      "340439",
+      "342252",
+      "345056",
+      "360512",
+      "360718",
+      "360794",
+      "365464",
+      "365466",
+      "377752",
+      "377754",
+      "377755",
+      "377757",
+      "377762",
+      "377767",
+      "377778",
+      "377792",
+      "377794",
+      "385176",
+      "385188",
+      "407769",
+      "407770",
+      "422166",
+      "422168",
+      "422169",
+      "422170",
+      "422171",
+      "423298",
+      "423303",
+      "423406",
+      "434738",
+      "454592",
+      "456766",
+      "456788",
+      "456810",
+      "477573",
+      "485988",
+      "498382",
+      "498384",
+      "516977",
+      "517136",
+      "522629",
+      "523505",
+      "551324",
+      "554737",
+      "554886",
+      "556093",
+      "556242",
+      "559906",
+      "559907",
+      "568453",
+      "568455",
+      "568463",
+      "574037",
+      "577467",
+      "588516",
+      "602034",
+      "602086",
+      "602088",
+      "602109",
+      "634009",
+      "634011",
+      "637190",
+      "637769",
+      "642713",
+      "644514",
+      "644515",
+      "658478",
+      "658479",
+      "658521",
+      "676223",
+      "679639",
+      "679860",
+      "680060",
+      "687258",
+      "687266",
+      "687271",
+      "687280",
+      "687313",
+      "698367",
+      "698368",
+      "699280",
+      "699281",
+      "699327",
+      "699328",
+      "699335",
+      "699336",
+      "699373",
+      "699374",
+      "713705",
+      "744775",
+      "744839",
+      "744983",
+      "745003",
+      "745009",
+      "745065",
+      "747896",
+      "756776",
+      "765546",
+      "768732",
+      "768735",
+      "768738",
+      "768739",
+      "768741",
+      "768743",
+      "768745",
+      "768942",
+      "772706",
+      "772707",
+      "773331",
+      "795537",
+      "811645",
+      "821662",
+      "821663",
+      "821668",
+      "823709",
+      "844324",
+      "844332",
+      "844345",
+      "853996",
+      "873927"
+    ],
+    "v1_orig_suppl_rows": [
+      "399811",
+      "594354",
+      "597123",
+      "855667",
+      "864543",
+      "355108",
+      "13423",
+      "530873",
+      "530874",
+      "804482",
+      "804493",
+      "356400",
+      "356401",
+      "422810",
+      "422811",
+      "405445",
+      "803189",
+      "803253",
+      "288277",
+      "544136",
+      "597007",
+      "709038",
+      "709039",
+      "751452",
+      "597059"
+    ],
+    "ec10_rows": [
+      "508033",
+      "508069",
+      "508070",
+      "200743",
+      "200750",
+      "200762",
+      "200767",
+      "200899",
+      "200906",
+      "200925",
+      "200930",
+      "200969",
+      "200976",
+      "200995",
+      "201000",
+      "201042",
+      "201049",
+      "201069",
+      "201074",
+      "201120",
+      "201127",
+      "201147",
+      "201152",
+      "210163",
+      "321864",
+      "323434",
+      "676219"
+    ],
+    "same_title_destination_pins": {
+      "448026": "361CO0000000054",
+      "859986": "504AC0000000084",
+      "884095": "508AC0000000083"
+    }
+  },
+  "formal_lean": {
+    "Round358.lean": "834e3f3980c8227ce0b537ee4363e48d11f6ad830015093703dbd2d6dbb8f038",
+    "lean_bytes": 31955552,
+    "lean_version": "Lean (version 4.12.0, x86_64-w64-windows-gnu, commit dc2533473114, Release)",
+    "exe_sha256": "6c452451091de622ead57bcb9e8677dcd20170716c58bee54092d268ee8bc945",
+    "runs": [
+      {
+        "run": 1,
+        "exit_code": 0,
+        "elapsed_s": 20.646,
+        "stdout_bytes": 0,
+        "stderr_bytes": 0
+      },
+      {
+        "run": 2,
+        "exit_code": 0,
+        "elapsed_s": 19.931,
+        "stdout_bytes": 0,
+        "stderr_bytes": 0
+      }
+    ],
+    "theorems": {
+      "house": 1,
+      "section": 1,
+      "structure": 48,
+      "vnode": 11,
+      "xml": 8,
+      "vnode_skipped_absent": 11,
+      "vnode_skipped_item_not_needed": 3,
+      "ledger": 5
+    },
+    "needs_counts": {
+      "house": 1027,
+      "section": 1134,
+      "structure": 50052,
+      "vnode": 16297,
+      "xml": 47552
+    },
+    "vnode_needs_rows": 28211,
+    "skipped_deleted_coordinates_proved_absent": [
+      "138AC0000000053_20260521_505AC0000000053/54",
+      "138AC0000000054_20250601_504AC0000000068/35",
+      "211M10000040007_20210101_502M60000040076/9",
+      "212IO0000000369_20261001_508CO0000000282/10_3",
+      "321M30000F40001_19510630_326M50014D41001/11",
+      "322AC0000000120_20261102_508AC0000000062/108_4",
+      "329M50000002023_20261211_508M60000008044/16_11",
+      "329M50000100037_20261001_508M60000100138/64",
+      "332M50000002071_20240628_506M60000800073/80",
+      "335M50000400033_20260521_508M60000400043/49",
+      "336M50000100001_20261116_508M60000100156/44",
+      "336M50000100001_20261116_508M60000100156/58",
+      "337M5000008A001_20261001_508M6000008A005/157",
+      "337M5000008A001_20261001_508M6000008A005/158",
+      "340AC0000000034_20261001_508AC0000000012/51",
+      "344AC0000000064_20250601_504AC0000000068/42_7",
+      "425M60080000002_20260710_508M60080000006/11",
+      "426M60000100110_20251120_507M60000100103/24",
+      "426M60000100110_20251120_507M60000100103/26_10",
+      "426M60000100110_20251120_507M60000100103/26_11",
+      "426M60000100110_20251120_507M60000100103/26_5",
+      "426M60000100110_20251120_507M60000100103/26_6",
+      "426M60000100110_20251120_507M60000100103/26_7",
+      "426M60000100110_20251120_507M60000100103/26_8",
+      "426M60000100110_20251120_507M60000100103/26_9"
+    ],
+    "skipped_deleted_item_coordinates_proved_not_needed": [
+      "324M50004000014_20261001_508M60000800082/4/1/2",
+      "325AC0000000226_20261124_508AC0000000002/72_2/10/4",
+      "341M50000400053_20251001_507M60000400065/6/1/34",
+      "357M50000040013_20250829_507M60000002079/4_5/2/25",
+      "420CO0000000389_20261102_508CO0000000305/2/1/30",
+      "420CO0000000389_20261102_508CO0000000305/2/1/35",
+      "420CO0000000389_20261102_508CO0000000305/2/1/52",
+      "420CO0000000389_20261102_508CO0000000305/2/1/64"
+    ],
+    "verified": true
+  },
+  "negative_tests_rejected": [
+    "dropped_from_open:687280",
+    "dropped_from_pending:687280",
+    "duplicate_pending_line",
+    "earlier_hold_republished:342252",
+    "earlier_hold_republished:523505",
+    "earlier_hold_republished:602109",
+    "earlier_hold_republished:644514",
+    "earlier_hold_republished:679639",
+    "earlier_hold_republished:687258",
+    "earlier_hold_republished:713705",
+    "earlier_hold_republished:768732",
+    "earlier_hold_republished:873927",
+    "erratum_row_missing",
+    "extra_row_retracted",
+    "kept_record_missing",
+    "kept_row_mutated:112207",
+    "kept_row_mutated:362961",
+    "kept_row_withdrawn:112207",
+    "kept_row_withdrawn:362961",
+    "left_published:687280",
+    "old_open_entry_mutated",
+    "open_group_out_of_range",
+    "outside_cohort_523505_dropped",
+    "resolution_not_null",
+    "restored_entry_group_changed",
+    "surviving_record_mutated"
+  ],
+  "heads_no_longer_used": [],
+  "heads_pack_unchanged_from_r357": true,
+  "backward_compat": {
+    "surviving_rows_unchanged": true,
+    "round358_plus_1_equals_round357_bin": true,
+    "open358_minus_1_equals_open357_bin": true,
+    "pending358_minus_1_equals_pending357_tsv": true
+  },
+  "upstream_bundle": {
+    "primary_run_sha256": "7bd4311c143fcceca1a728b7b208b276b49cb15bbd167bf1d2d55f7c88936cbc",
+    "independent_run_sha256": "245f8eeea69868d38650fb6aa7676512704ff33df283f1ca3aad4af06eb90eda",
+    "compare_runs_status": "equivalent",
+    "compare_runs_mismatched": [],
+    "wave357_preflight_manifest_sha256": "0e99ff73b8e71dcb89eee96d1d0fcdec4dfb3ed29464146686b5eb6682b61cf6",
+    "pre_integration_promotions_and_fixes": "added design8888.md..design9058.md (171 designs; no audit-only partition); future_wave_preflight.py: future_wave_preflight_p6m11.patch (3,725 registered revisions, 72 S: / 13 OS: probes; new OS:6 for 411AC0000000174; existing probes unchanged); prepare_future_wave.py unchanged; both tracks = P6M11 prep (re-based on R356) with the wave-gated guard ec205x_adjacent_sibling_para_shift (WAVE >= 357 only; waves 316..356 reproduce byte-for-byte)",
+    "hold_reason_jp_map_r357_sha256": "d8ab1af9383c625802efd3b667f64b16a58e841707871fb46b02acda2dedae4d",
+    "held_proof": {
+      "98920": {
+        "hold_code": "ec192b_yomikae_phrase_absent_in_article",
+        "hold_codes": [
+          "ec192b_yomikae_phrase_absent_in_article"
+        ],
+        "source": "325CO0000000280/10",
+        "token": "第八百七十四条第一号",
+        "proposed_target": "417AC0000000086/874/1",
+        "api_equals_legacy": true,
+        "table_row": [
+          "第八百七十四条第一号",
+          "一時取締役、会計参与、監査役、代表取締役、委員、執行役若しくは代表執行役の職務を行うべき者、清算人、代表清算人、清算持分会社を代表する清算人、同号に規定する一時清算人若しくは代表清算人の職務を行うべき者、検査役、第五百一条第一項（第八百二十二条第三項において準用する場合を含む。）若しくは第六百六十二条第一項の鑑定人、第五百八条第二項（第八百二十二条第三項において準用する場合を含む。）若しくは第六百七十二条第三項の帳簿資料の保存をする者、社債管理者の特別代理人又は第七百十四条第三項の事務を承継する社債管理者",
+          "一時自主規制委員の職務を行う者"
+        ],
+        "replaced_phrase": "一時取締役、会計参与、監査役、代表取締役、委員、執行役若しくは代表執行役の職務を行うべき者、清算人、代表清算人、清算持分会社を代表する清算人、同号に規定する一時清算人若しくは代表清算人の職務を行うべき者、検査役、第五百一条第一項（第八百二十二条第三項において準用する場合を含む。）若しくは第六百六十二条第一項の鑑定人、第五百八条第二項（第八百二十二条第三項において準用する場合を含む。）若しくは第六百",
+        "phrase_in_cited_unit": false,
+        "phrase_in_cited_article": false
+      },
+      "329561": {
+        "hold_code": "ec206x_same_meaning_term_absent_in_article",
+        "hold_codes": [
+          "ec206x_same_meaning_term_absent_in_article"
+        ],
+        "source": "341M50000400053/6",
+        "token": "第四十九条第一項第四号",
+        "proposed_target": "341M50000400053/49/1/4",
+        "api_equals_legacy": true,
+        "term_cut_by_guard": "温度四十度",
+        "term_in_cited_article": false,
+        "cited_unit": "四充塡容器等（圧縮水素運送自動車用容器を除く。）は、その温度（ガスの温度を計測できる充塡容器等にあつては、ガスの温度）を常に四十度以下に保つこと。この場合において、液化ガスの充塡容器等にあつては、温度計又は温度を適切に検知することができる装置を設けること。",
+        "review_note": "用語の切り出し「温度四十度」が粗い。引用先は「その温度…を常に四十度以下に保つ」で、実質は整合の可能性"
+      },
+      "329562": {
+        "hold_code": "ec206x_same_meaning_term_absent_in_article",
+        "hold_codes": [
+          "ec206x_same_meaning_term_absent_in_article"
+        ],
+        "source": "341M50000400053/6",
+        "token": "第五十条第一項第二号",
+        "proposed_target": "341M50000400053/50/1/2",
+        "api_equals_legacy": true,
+        "term_cut_by_guard": "温度四十度",
+        "term_in_cited_article": false,
+        "cited_unit": "二充塡容器等は、その温度（ガスの温度を計測できる充塡容器等にあつては、ガスの温度）を常に四十度以下に保つこと。",
+        "review_note": "同上"
+      },
+      "637190": {
+        "hold_code": "ec192b_yomikae_phrase_absent_in_article",
+        "hold_codes": [
+          "ec192b_yomikae_phrase_absent_in_article"
+        ],
+        "source": "415M60000008120/79",
+        "token": "第五条第二項",
+        "proposed_target": "415M60000008120/5/2",
+        "api_equals_legacy": true,
+        "table_row": [
+          "第五条第二項",
+          "対し、",
+          "対し、その者が記録されている住民基本台帳を作成した区長（総合区長を含む。以下「住所地区長」という。）を経由して、"
+        ],
+        "replaced_phrase": "対し、",
+        "phrase_in_cited_unit": false,
+        "phrase_in_cited_article": false
+      },
+      "644514": {
+        "hold_code": "ec204_foreign_chain_leaks_to_self",
+        "hold_codes": [
+          "ec204_foreign_chain_leaks_to_self"
+        ],
+        "source": "416AC0000000112/161",
+        "token": "第六十条第一項",
+        "proposed_target": "self",
+        "api_equals_legacy": true,
+        "other_law_named_in_sentence": "事態対処法第十四条第一項",
+        "text_between": "の規定により対策本部長が総合調整を行い、又は第五十六条第一項、",
+        "proposed_target_caption": "（都道府県の区域を越える避難住民の受入れのための措置に係る内閣総理大臣の是正措置",
+        "review_note": "「又は」の後は新しい節（第五十六条第一項…の規定により内閣総理大臣が指示）で、自法第60条第1項（内閣総理大臣の是正措置）は文脈上整合。ガードの安全側発火の可能性"
+      },
+      "644515": {
+        "hold_code": "ec204_foreign_chain_leaks_to_self",
+        "hold_codes": [
+          "ec204_foreign_chain_leaks_to_self"
+        ],
+        "source": "416AC0000000112/161",
+        "token": "第六十八条",
+        "proposed_target": "self",
+        "api_equals_legacy": true,
+        "other_law_named_in_sentence": "事態対処法第十四条第一項",
+        "text_between": "の規定により対策本部長が総合調整を行い、又は第五十六条第一項、第六十条第一項、",
+        "proposed_target_caption": "（避難住民の誘導に関する措置に係る内閣総理大臣の是正措置）第六十八条内閣総理大臣",
+        "review_note": "同上（自法第68条＝避難住民の誘導に関する是正措置）"
+      },
+      "744839": {
+        "hold_code": "ec204_foreign_chain_leaks_to_self",
+        "hold_codes": [
+          "ec204_foreign_chain_leaks_to_self"
+        ],
+        "source": "421AC0000000059/51_4",
+        "token": "第百条第一項",
+        "proposed_target": "self",
+        "api_equals_legacy": true,
+        "other_law_named_in_sentence": "銀行法第五十二条の八十三第一項",
+        "text_between": "の規定による紛争解決等業務の廃止の認可又は",
+        "proposed_target_caption": "（指定の取消し等）第百条内閣総理大臣は、指定紛争解決機関が次の各号のいずれかに該",
+        "review_note": "「…銀行法第五十二条の八十三第一項の規定による…廃止の認可又は第百条第一項の規定による指定の取消し」。自法第100条第1項（指定の取消し）は文脈上整合。ガードの安全側発火の可能性"
+      },
+      "744983": {
+        "hold_code": "ec204_foreign_chain_leaks_to_self",
+        "hold_codes": [
+          "ec204_foreign_chain_leaks_to_self"
+        ],
+        "source": "421AC0000000059/62_16",
+        "token": "第百条第一項",
+        "proposed_target": "self",
+        "api_equals_legacy": true,
+        "other_law_named_in_sentence": "銀行法第五十二条の八十三第一項",
+        "text_between": "の規定による紛争解決等業務の廃止の認可又は",
+        "proposed_target_caption": "（指定の取消し等）第百条内閣総理大臣は、指定紛争解決機関が次の各号のいずれかに該",
+        "review_note": "同上"
+      },
+      "745003": {
+        "hold_code": "ec193_yomi_self_foreign_law_in_lead",
+        "hold_codes": [
+          "ec193_yomi_self_foreign_law_in_lead"
+        ],
+        "source": "421AC0000000059/62_17",
+        "token": "第三十四条",
+        "proposed_target": "421AC0000000059/34",
+        "api_equals_legacy": true,
+        "table_lead_in": "次の表の上欄に掲げる金融商品取引法規定中",
+        "cell_row": [
+          "第三十四条",
+          "顧客を相手方とし、又は顧客のために金融商品取引行為（第二条第八項各号に掲げる行為をいう。以下同じ。）を行うことを内容とする契約（以下「金融商品取引契約」という",
+          "特定電子決済手段等取引契約（資金決済に関する法律第六十二条の十七第一項に規定する特定電子決済手段等取引契約をいう。以下同じ"
+        ],
+        "proposed_owner": "self (資金決済に関する法律)",
+        "lead_in_owner": "金融商品取引法",
+        "proposed_target_caption": "（登録の取消し等に伴う債務の履行の完了等）第三十四条第三者型"
+      },
+      "745009": {
+        "hold_code": "ec193_yomi_self_foreign_law_in_lead",
+        "hold_codes": [
+          "ec193_yomi_self_foreign_law_in_lead"
+        ],
+        "source": "421AC0000000059/62_17",
+        "token": "第四十条第一号",
+        "proposed_target": "421AC0000000059/40/1",
+        "api_equals_legacy": true,
+        "table_lead_in": "次の表の上欄に掲げる金融商品取引法規定中",
+        "cell_row": [
+          "第四十条第一号",
+          "金融商品取引行為",
+          "特定電子決済手段等取引契約の締結"
+        ],
+        "proposed_owner": "self (資金決済に関する法律)",
+        "lead_in_owner": "金融商品取引法",
+        "proposed_target_caption": "（登録の拒否）第四十条内閣総理大臣は、登録申請者が次の各号の"
+      },
+      "745065": {
+        "hold_code": "ec204_foreign_chain_leaks_to_self",
+        "hold_codes": [
+          "ec204_foreign_chain_leaks_to_self"
+        ],
+        "source": "421AC0000000059/63_12",
+        "token": "第百条第一項",
+        "proposed_target": "self",
+        "api_equals_legacy": true,
+        "other_law_named_in_sentence": "銀行法第五十二条の八十三第一項",
+        "text_between": "の規定による紛争解決等業務の廃止の認可又は",
+        "proposed_target_caption": "（指定の取消し等）第百条内閣総理大臣は、指定紛争解決機関が次の各号のいずれかに該",
+        "review_note": "同上"
+      },
+      "853996": {
+        "hold_code": "ec206x_same_meaning_term_absent_in_article",
+        "hold_codes": [
+          "ec206x_same_meaning_term_absent_in_article"
+        ],
+        "source": "503M60000002035/56",
+        "token": "第六十二条第一項第四号",
+        "proposed_target": "503M60000002035/62/1/4",
+        "api_equals_legacy": true,
+        "term_cut_by_guard": "他保険契約者等",
+        "term_in_cited_article": false,
+        "cited_unit": "四保険契約者若しくは被保険者又は不特定の者に対して、保険契約等（保険契約及び顧客（顧客以外の保険契約者等を含む。）のために保険契約の締結の媒介を行うことを内容とする契約をいう。）に関する事項であってその判断に影響を及ぼすこととなる重要なものにつき、誤解させるおそれのあることを告げ、又は表示する行為",
+        "review_note": "用語の切り出し「他保険契約者等」が粗い（「その他保険契約者等」）。引用先第62条第1項第4号に「保険契約者等」はある。実質は整合の可能性"
+      }
+    },
+    "phase6a_plan": {
+      "plan": "p6a_mega_batch_plan.json",
+      "this_round_wave": "P6M11",
+      "prep_ledger": {
+        "confirmed": 1036,
+        "held": 12
+      },
+      "production": {
+        "confirmed": 1036,
+        "held": 12
+      },
+      "release_integration": {
+        "confirmed": 1036,
+        "held_ids": [
+          "98920",
+          "329561",
+          "329562",
+          "637190",
+          "644514",
+          "644515",
+          "744839",
+          "744983",
+          "745003",
+          "745009",
+          "745065",
+          "853996"
+        ],
+        "carried_strict_holds": [
+          "873927",
+          "456766",
+          "456788",
+          "456810"
+        ]
+      },
+      "prep_production_divergence": 0,
+      "prep_log_fields_differing_ids": 0,
+      "law_splits": 0,
+      "ec10_exemption_used": {},
+      "ec10_rows": {
+        "rows": 0,
+        "ids": [],
+        "carried_rows_retested": 27
+      },
+      "orig_suppl_rows": {
+        "597059": [
+          "411AC0000000174",
+          "411AC0000000174_20260401_507AC0000000080",
+          "6",
+          "OS:6",
+          2,
+          "附則第五条第三項及び",
+          "研究所法",
+          ""
+        ]
+      },
+      "orig_suppl_shape": {
+        "411AC0000000174/S6": {
+          "original_suppl_provisions": 1,
+          "original_article_hits": 1,
+          "amendment_suppl_same_num_hits": 2
+        }
+      },
+      "orig_suppl_chains": {
+        "597059": {
+          "chain": "附則第五条第三項及び",
+          "owner_literal": "研究所法",
+          "bridge": "",
+          "probe": "OS:6"
+        }
+      },
+      "orig_suppl_sweep_flag_corrected": {
+        "597059": {
+          "sweep_附則": 0,
+          "published_附則": 1,
+          "sweep_周辺標識": [
+            "附則"
+          ],
+          "chain": "附則第五条第三項及び"
+        }
+      },
+      "orig_suppl_layer_flip": {
+        "597059": {
+          "main_article_in_heads": false,
+          "layer_flip_rejected": true
+        }
+      },
+      "mixed_owner_mode_self_rows": [
+        "368328"
+      ],
+      "mixed_owner_mode_self_proof": {
+        "368328": {
+          "title": "海洋汚染等及び海上災害の防止に関する法律施行規則",
+          "literal_before_token": "海洋汚染等及び海上災害の防止に関する法律施行規則第十二条の三第三項、同令",
+          "token": "第十二条の三の二の八"
+        }
+      },
+      "orig_suppl_owner_abbrev_defs": {
+        "597059": "国立研究開発法人防災科学技術研究所法（平成十一年法律第百七十四号。以下「研究所法」という。）"
+      },
+      "carried_ec10_rows": {
+        "508033": "145_9",
+        "508069": "145_9",
+        "508070": "177",
+        "200743": "149",
+        "200750": "149",
+        "200762": "201_2",
+        "200767": "201_2",
+        "200899": "149",
+        "200906": "149",
+        "200925": "201_2",
+        "200930": "201_2",
+        "200969": "149",
+        "200976": "149",
+        "200995": "201_2",
+        "201000": "201_2",
+        "201042": "149",
+        "201049": "149",
+        "201069": "201_2",
+        "201074": "201_2",
+        "201120": "149",
+        "201127": "149",
+        "201147": "201_2",
+        "201152": "201_2",
+        "210163": "213",
+        "321864": "113_3",
+        "323434": "155_41",
+        "676219": "8"
+      }
+    },
+    "spec_literal_only_divergence": {},
+    "same_title_destination_pins": {
+      "rule": "catalog-title-unique gate relaxed only when 先番号 == pinned API XML LawNum (== legacy XML LawNum), self-law row (source law == destination law, same pinned revision), and 先/先出典 carry the exact target law ID + pinned revision (R313 Option A; R332 / R343 / R344 precedent; none added in R346 / R347; 508AC0000000083 added in R348; none added in R349..R357)",
+      "admitted": {
+        "504AC0000000084": {
+          "law_num": "令和四年法律第八十四号",
+          "title": "地方公共団体の議会の議員及び長の選挙期日等の臨時特例に関する法律",
+          "same_title_laws": [
+            "426AC0000000125",
+            "504AC0000000084",
+            "508AC0000000083"
+          ],
+          "ids": [
+            "859986"
+          ]
+        },
+        "508AC0000000083": {
+          "law_num": "令和八年法律第八十三号",
+          "title": "地方公共団体の議会の議員及び長の選挙期日等の臨時特例に関する法律",
+          "same_title_laws": [
+            "426AC0000000125",
+            "504AC0000000084",
+            "508AC0000000083"
+          ],
+          "ids": [
+            "884095"
+          ]
+        },
+        "361CO0000000054": {
+          "law_num": "昭和六十一年政令第五十四号",
+          "title": "国民年金法等の一部を改正する法律の施行に伴う経過措置に関する政令",
+          "same_title_laws": [
+            "361CO0000000054",
+            "401CO0000000337",
+            "406CO0000000348"
+          ],
+          "ids": [
+            "448026"
+          ]
+        }
+      },
+      "admitted_new_r357": {},
+      "admitted_rows": 3,
+      "real_row_negatives_rejected": {
+        "859986": [
+          "law_num_blank",
+          "law_num_missing",
+          "law_num_mutated",
+          "law_num_of_other_same_title_law",
+          "target_and_url_of_other_same_title_law",
+          "target_law_id_of_other_same_title_law",
+          "url_law_id_of_other_same_title_law",
+          "url_rev_mutated",
+          "pin_removed"
+        ],
+        "884095": [
+          "law_num_blank",
+          "law_num_missing",
+          "law_num_mutated",
+          "law_num_of_other_same_title_law",
+          "target_and_url_of_other_same_title_law",
+          "target_law_id_of_other_same_title_law",
+          "url_law_id_of_other_same_title_law",
+          "url_rev_mutated",
+          "pin_removed"
+        ]
+      },
+      "prior_rows_to_same_title_laws": [
+        "791657",
+        "797504",
+        "797513",
+        "797515",
+        "797522",
+        "797523",
+        "797542",
+        "797543",
+        "797547",
+        "797550",
+        "797552",
+        "859959",
+        "859986",
+        "860001",
+        "860759",
+        "860767",
+        "860769",
+        "860776",
+        "860777",
+        "860796",
+        "860797",
+        "860799",
+        "860801",
+        "884069",
+        "884095",
+        "884111",
+        "884527",
+        "884534",
+        "884536",
+        "884543",
+        "884544",
+        "884563",
+        "884564",
+        "884567"
+      ]
+    },
+    "p6a_engine": {
+      "engine_sig": "37cea869f280725c",
+      "files_sha256": {
+        "p6a_cache.py": "1be67787671a0b30d81e62a568492d710edf57cdf137b0f11fc55b5ba0cc1d09",
+        "p6a_independent.py": "a72e771427fd32407dd9d63357cf64a05a9cbcbb737811f03285e7458504f068",
+        "p6a_primary.py": "f0c7ee4447cc4144a3104f3a29b37f34fa3542caa949e6ae60e2f6fc9bffbde6",
+        "p6a_spec.py": "53c654db603dc9c94887134c81cca57ee81a149783ad2f3238cfeb3a06ece24b"
+      },
+      "identical_to_prep": true,
+      "identical_to_0200_sealed": false,
+      "table_cells": {
+        "8656": {
+          "role": "P6M11_P6_K2b_TABLE_NONYOMI_V1_auto_table_nonyomi_foreign",
+          "row": 1,
+          "column": 1
+        },
+        "8898": {
+          "role": "P6M11_P6_K2b_TABLE_NONYOMI_V1_auto_table_nonyomi_foreign",
+          "row": 2,
+          "column": 2
+        },
+        "8977": {
+          "role": "P6M11_P6_K2a_TABLE_YOMI_V1_auto_table_yomi_col1_foreign",
+          "row": 1,
+          "column": 1
+        },
+        "49323": {
+          "role": "P6M11_P6_K2a_TABLE_YOMI_V1_auto_table_yomi_col1_foreign",
+          "row": 1,
+          "column": 0
+        },
+        "49903": {
+          "role": "P6M11_P6_K2a_TABLE_YOMI_V1_auto_table_yomi_col1_foreign",
+          "row": 181,
+          "column": 0
+        },
+        "49936": {
+          "role": "P6M11_P6_K2a_TABLE_YOMI_V1_auto_table_yomi_col1_foreign",
+          "row": 186,
+          "column": 0
+        },
+        "49938": {
+          "role": "P6M11_P6_K2a_TABLE_YOMI_V1_auto_table_yomi_col1_foreign",
+          "row": 187,
+          "column": 0
+        },
+        "49949": {
+          "role": "P6M11_P6_K2a_TABLE_YOMI_V1_auto_table_yomi_col1_foreign",
+          "row": 191,
+          "column": 0
+        },
+        "49954": {
+          "role": "P6M11_P6_K2a_TABLE_YOMI_V1_auto_table_yomi_col1_foreign",
+          "row": 193,
+          "column": 0
+        },
+        "49965": {
+          "role": "P6M11_P6_K2a_TABLE_YOMI_V1_auto_table_yomi_col1_foreign",
+          "row": 197,
+          "column": 0
+        },
+        "49984": {
+          "role": "P6M11_P6_K2a_TABLE_YOMI_V1_auto_table_yomi_col1_foreign",
+          "row": 200,
+          "column": 0
+        },
+        "49985": {
+          "role": "P6M11_P6_K2a_TABLE_YOMI_V1_auto_table_yomi_col1_foreign",
+          "row": 200,
+          "column": 0
+        },
+        "77314": {
+          "role": "P6M11_P6_K2a_TABLE_YOMI_V1_auto_table_yomi_self",
+          "row": 0,
+          "column": 2
+        },
+        "77315": {
+          "role": "P6M11_P6_K2a_TABLE_YOMI_V1_auto_table_yomi_self",
+          "row": 0,
+          "column": 2
+        },
+        "77316": {
+          "role": "P6M11_P6_K2a_TABLE_YOMI_V1_auto_table_yomi_self",
+          "row": 2,
+          "column": 0
+        },
+        "99154": {
+          "role": "P6M11_P6_K2a_TABLE_YOMI_V1_auto_table_yomi_col1_foreign",
+          "row": 5,
+          "column": 0
+        },
+        "99155": {
+          "role": "P6M11_P6_K2a_TABLE_YOMI_V1_auto_table_yomi_col1_foreign",
+          "row": 6,
+          "column": 0
+        },
+        "159448": {
+          "role": "P6M11_P6_K2a_TABLE_YOMI_V1_auto_table_yomi_self",
+          "row": 1,
+          "column": 2
+        },
+        "159450": {
+          "role": "P6M11_P6_K2a_TABLE_YOMI_V1_auto_table_yomi_self",
+          "row": 4,
+          "column": 0
+        },
+        "159669": {
+          "role": "P6M11_P6_K2b_TABLE_NONYOMI_V1_auto_table_nonyomi_self",
+          "row": 0,
+          "column": 1
+        },
+        "159670": {
+          "role": "P6M11_P6_K2b_TABLE_NONYOMI_V1_auto_table_nonyomi_self",
+          "row": 0,
+          "column": 2
+        },
+        "159671": {
+          "role": "P6M11_P6_K2b_TABLE_NONYOMI_V1_auto_table_nonyomi_self",
+          "row": 1,
+          "column": 1
+        },
+        "159672": {
+          "role": "P6M11_P6_K2b_TABLE_NONYOMI_V1_auto_table_nonyomi_self",
+          "row": 1,
+          "column": 2
+        },
+        "159673": {
+          "role": "P6M11_P6_K2b_TABLE_NONYOMI_V1_auto_table_nonyomi_self",
+          "row": 2,
+          "column": 1
+        },
+        "159674": {
+          "role": "P6M11_P6_K2b_TABLE_NONYOMI_V1_auto_table_nonyomi_self",
+          "row": 2,
+          "column": 2
+        },
+        "159675": {
+          "role": "P6M11_P6_K2b_TABLE_NONYOMI_V1_auto_table_nonyomi_self",
+          "row": 3,
+          "column": 1
+        },
+        "159676": {
+          "role": "P6M11_P6_K2b_TABLE_NONYOMI_V1_auto_table_nonyomi_self",
+          "row": 3,
+          "column": 2
+        },
+        "159702": {
+          "role": "P6M11_P6_K2a_TABLE_YOMI_V1_auto_table_yomi_col1_foreign",
+          "row": 1,
+          "column": 0
+        },
+        "159708": {
+          "role": "P6M11_P6_K2a_TABLE_YOMI_V1_auto_table_yomi_col1_foreign",
+          "row": 8,
+          "column": 0
+        },
+        "159710": {
+          "role": "P6M11_P6_K2a_TABLE_YOMI_V1_auto_table_yomi_col1_foreign",
+          "row": 14,
+          "column": 0
+        },
+        "159713": {
+          "role": "P6M11_P6_K2a_TABLE_YOMI_V1_auto_table_yomi_col1_foreign",
+          "row": 18,
+          "column": 0
+        },
+        "159714": {
+          "role": "P6M11_P6_K2a_TABLE_YOMI_V1_auto_table_yomi_col1_foreign",
+          "row": 20,
+          "column": 0
+        },
+        "159716": {
+          "role": "P6M11_P6_K2a_TABLE_YOMI_V1_auto_table_yomi_col1_foreign",
+          "row": 23,
+          "column": 0
+        },
+        "246184": {
+          "role": "P6M11_P6_K2b_TABLE_NONYOMI_V1_auto_table_nonyomi_self",
+          "row": 1,
+          "column": 1
+        },
+        "246185": {
+          "role": "P6M11_P6_K2b_TABLE_NONYOMI_V1_auto_table_nonyomi_self",
+          "row": 1,
+          "column": 1
+        },
+        "246186": {
+          "role": "P6M11_P6_K2b_TABLE_NONYOMI_V1_auto_table_nonyomi_self",
+          "row": 2,
+          "column": 1
+        },
+        "246187": {
+          "role": "P6M11_P6_K2b_TABLE_NONYOMI_V1_auto_table_nonyomi_self",
+          "row": 2,
+          "column": 1
+        },
+        "246188": {
+          "role": "P6M11_P6_K2b_TABLE_NONYOMI_V1_auto_table_nonyomi_self",
+          "row": 3,
+          "column": 1
+        },
+        "246190": {
+          "role": "P6M11_P6_K2b_TABLE_NONYOMI_V1_auto_table_nonyomi_self",
+          "row": 4,
+          "column": 1
+        },
+        "246193": {
+          "role": "P6M11_P6_K2b_TABLE_NONYOMI_V1_auto_table_nonyomi_self",
+          "row": 7,
+          "column": 1
+        },
+        "246195": {
+          "role": "P6M11_P6_K2b_TABLE_NONYOMI_V1_auto_table_nonyomi_self",
+          "row": 9,
+          "column": 1
+        },
+        "246196": {
+          "role": "P6M11_P6_K2b_TABLE_NONYOMI_V1_auto_table_nonyomi_self",
+          "row": 10,
+          "column": 0
+        },
+        "261508": {
+          "role": "P6M11_P6_K2b_TABLE_NONYOMI_V1_auto_table_nonyomi_self",
+          "row": 1,
+          "column": 1
+        },
+        "261509": {
+          "role": "P6M11_P6_K2b_TABLE_NONYOMI_V1_auto_table_nonyomi_self",
+          "row": 2,
+          "column": 1
+        },
+        "284865": {
+          "role": "P6M11_P6_K2b_TABLE_NONYOMI_V1_auto_table_nonyomi_foreign",
+          "row": 9,
+          "column": 3
+        },
+        "284866": {
+          "role": "P6M11_P6_K2b_TABLE_NONYOMI_V1_auto_table_nonyomi_foreign",
+          "row": 9,
+          "column": 3
+        },
+        "329851": {
+          "role": "P6M11_P6_K2b_TABLE_NONYOMI_V1_auto_table_nonyomi_self",
+          "row": 1,
+          "column": 0
+        },
+        "329852": {
+          "role": "P6M11_P6_K2b_TABLE_NONYOMI_V1_auto_table_nonyomi_self",
+          "row": 2,
+          "column": 0
+        },
+        "331197": {
+          "role": "P6M11_P6_K2a_TABLE_YOMI_V1_auto_table_yomi_self",
+          "row": 0,
+          "column": 0
+        },
+        "331200": {
+          "role": "P6M11_P6_K2a_TABLE_YOMI_V1_auto_table_yomi_self",
+          "row": 2,
+          "column": 0
+        },
+        "331201": {
+          "role": "P6M11_P6_K2a_TABLE_YOMI_V1_auto_table_yomi_self",
+          "row": 2,
+          "column": 2
+        },
+        "331202": {
+          "role": "P6M11_P6_K2a_TABLE_YOMI_V1_auto_table_yomi_self",
+          "row": 3,
+          "column": 0
+        },
+        "331205": {
+          "role": "P6M11_P6_K2a_TABLE_YOMI_V1_auto_table_yomi_self",
+          "row": 5,
+          "column": 0
+        },
+        "331206": {
+          "role": "P6M11_P6_K2a_TABLE_YOMI_V1_auto_table_yomi_self",
+          "row": 5,
+          "column": 2
+        },
+        "331207": {
+          "role": "P6M11_P6_K2a_TABLE_YOMI_V1_auto_table_yomi_self",
+          "row": 6,
+          "column": 0
+        },
+        "331211": {
+          "role": "P6M11_P6_K2a_TABLE_YOMI_V1_auto_table_yomi_self",
+          "row": 8,
+          "column": 2
+        },
+        "331212": {
+          "role": "P6M11_P6_K2a_TABLE_YOMI_V1_auto_table_yomi_self",
+          "row": 10,
+          "column": 2
+        },
+        "331483": {
+          "role": "P6M11_P6_K2a_TABLE_YOMI_V1_auto_table_yomi_self",
+          "row": 9,
+          "column": 2
+        },
+        "367616": {
+          "role": "P6M11_P6_K2b_TABLE_NONYOMI_V1_auto_table_nonyomi_foreign",
+          "row": 2,
+          "column": 1
+        },
+        "368328": {
+          "role": "P6M11_P6_K2a_TABLE_YOMI_V1_auto_table_yomi_col3_foreign",
+          "row": 0,
+          "column": 2
+        },
+        "368859": {
+          "role": "P6M11_P6_K2a_TABLE_YOMI_V1_auto_table_yomi_col1_foreign",
+          "row": 1,
+          "column": 0
+        },
+        "368861": {
+          "role": "P6M11_P6_K2a_TABLE_YOMI_V1_auto_table_yomi_col1_foreign",
+          "row": 3,
+          "column": 0
+        },
+        "407540": {
+          "role": "P6M11_P6_K2b_TABLE_NONYOMI_V1_auto_table_nonyomi_foreign",
+          "row": 7,
+          "column": 1
+        },
+        "407541": {
+          "role": "P6M11_P6_K2b_TABLE_NONYOMI_V1_auto_table_nonyomi_foreign",
+          "row": 7,
+          "column": 1
+        },
+        "407542": {
+          "role": "P6M11_P6_K2b_TABLE_NONYOMI_V1_auto_table_nonyomi_foreign",
+          "row": 7,
+          "column": 1
+        },
+        "461417": {
+          "role": "P6M11_P6_K2b_TABLE_NONYOMI_V1_auto_table_nonyomi_self",
+          "row": 18,
+          "column": 0
+        },
+        "461426": {
+          "role": "P6M11_P6_K2b_TABLE_NONYOMI_V1_auto_table_nonyomi_self",
+          "row": 36,
+          "column": 0
+        },
+        "461427": {
+          "role": "P6M11_P6_K2b_TABLE_NONYOMI_V1_auto_table_nonyomi_self",
+          "row": 37,
+          "column": 0
+        },
+        "519489": {
+          "role": "P6M11_P6_K2a_TABLE_YOMI_V1_auto_table_yomi_col1_foreign",
+          "row": 10,
+          "column": 0
+        },
+        "519490": {
+          "role": "P6M11_P6_K2a_TABLE_YOMI_V1_auto_table_yomi_col1_foreign",
+          "row": 10,
+          "column": 0
+        },
+        "519527": {
+          "role": "P6M11_P6_K2a_TABLE_YOMI_V1_auto_table_yomi_col1_foreign",
+          "row": 10,
+          "column": 0
+        },
+        "519528": {
+          "role": "P6M11_P6_K2a_TABLE_YOMI_V1_auto_table_yomi_col1_foreign",
+          "row": 10,
+          "column": 0
+        },
+        "548086": {
+          "role": "P6M11_P6_K2a_TABLE_YOMI_V1_auto_table_yomi_col3_foreign",
+          "row": 2,
+          "column": 2
+        },
+        "548089": {
+          "role": "P6M11_P6_K2a_TABLE_YOMI_V1_auto_table_yomi_col3_foreign",
+          "row": 3,
+          "column": 2
+        },
+        "548099": {
+          "role": "P6M11_P6_K2a_TABLE_YOMI_V1_auto_table_yomi_col3_foreign",
+          "row": 2,
+          "column": 2
+        },
+        "548101": {
+          "role": "P6M11_P6_K2a_TABLE_YOMI_V1_auto_table_yomi_col3_foreign",
+          "row": 3,
+          "column": 2
+        },
+        "548103": {
+          "role": "P6M11_P6_K2a_TABLE_YOMI_V1_auto_table_yomi_col3_foreign",
+          "row": 4,
+          "column": 2
+        },
+        "548105": {
+          "role": "P6M11_P6_K2a_TABLE_YOMI_V1_auto_table_yomi_col3_foreign",
+          "row": 5,
+          "column": 2
+        },
+        "548107": {
+          "role": "P6M11_P6_K2a_TABLE_YOMI_V1_auto_table_yomi_col3_foreign",
+          "row": 6,
+          "column": 2
+        },
+        "548109": {
+          "role": "P6M11_P6_K2a_TABLE_YOMI_V1_auto_table_yomi_col3_foreign",
+          "row": 7,
+          "column": 2
+        },
+        "548112": {
+          "role": "P6M11_P6_K2a_TABLE_YOMI_V1_auto_table_yomi_col3_foreign",
+          "row": 9,
+          "column": 2
+        },
+        "548116": {
+          "role": "P6M11_P6_K2a_TABLE_YOMI_V1_auto_table_yomi_col3_foreign",
+          "row": 10,
+          "column": 2
+        },
+        "548118": {
+          "role": "P6M11_P6_K2a_TABLE_YOMI_V1_auto_table_yomi_col3_foreign",
+          "row": 11,
+          "column": 2
+        },
+        "574580": {
+          "role": "P6M11_P6_K2b_TABLE_NONYOMI_V1_auto_table_nonyomi_foreign",
+          "row": 2,
+          "column": 1
+        },
+        "574742": {
+          "role": "P6M11_P6_K2b_TABLE_NONYOMI_V1_auto_table_nonyomi_foreign",
+          "row": 1,
+          "column": 1
+        },
+        "574744": {
+          "role": "P6M11_P6_K2b_TABLE_NONYOMI_V1_auto_table_nonyomi_foreign",
+          "row": 3,
+          "column": 1
+        },
+        "606767": {
+          "role": "P6M11_P6_K2b_TABLE_NONYOMI_V1_auto_table_nonyomi_self",
+          "row": 0,
+          "column": 1
+        },
+        "606768": {
+          "role": "P6M11_P6_K2b_TABLE_NONYOMI_V1_auto_table_nonyomi_self",
+          "row": 0,
+          "column": 2
+        },
+        "626047": {
+          "role": "P6M11_P6_K2b_TABLE_NONYOMI_V1_auto_table_nonyomi_self",
+          "row": 1,
+          "column": 1
+        },
+        "626049": {
+          "role": "P6M11_P6_K2b_TABLE_NONYOMI_V1_auto_table_nonyomi_self",
+          "row": 2,
+          "column": 1
+        },
+        "626052": {
+          "role": "P6M11_P6_K2b_TABLE_NONYOMI_V1_auto_table_nonyomi_self",
+          "row": 3,
+          "column": 1
+        },
+        "634722": {
+          "role": "P6M11_P6_K2b_TABLE_NONYOMI_V1_auto_table_nonyomi_self",
+          "row": 0,
+          "column": 1
+        },
+        "634729": {
+          "role": "P6M11_P6_K2b_TABLE_NONYOMI_V1_auto_table_nonyomi_self",
+          "row": 4,
+          "column": 0
+        },
+        "634730": {
+          "role": "P6M11_P6_K2b_TABLE_NONYOMI_V1_auto_table_nonyomi_self",
+          "row": 4,
+          "column": 1
+        },
+        "634731": {
+          "role": "P6M11_P6_K2b_TABLE_NONYOMI_V1_auto_table_nonyomi_self",
+          "row": 5,
+          "column": 0
+        },
+        "634732": {
+          "role": "P6M11_P6_K2b_TABLE_NONYOMI_V1_auto_table_nonyomi_self",
+          "row": 5,
+          "column": 1
+        },
+        "634733": {
+          "role": "P6M11_P6_K2b_TABLE_NONYOMI_V1_auto_table_nonyomi_self",
+          "row": 6,
+          "column": 0
+        },
+        "634734": {
+          "role": "P6M11_P6_K2b_TABLE_NONYOMI_V1_auto_table_nonyomi_self",
+          "row": 6,
+          "column": 1
+        },
+        "634735": {
+          "role": "P6M11_P6_K2b_TABLE_NONYOMI_V1_auto_table_nonyomi_self",
+          "row": 6,
+          "column": 1
+        },
+        "634736": {
+          "role": "P6M11_P6_K2b_TABLE_NONYOMI_V1_auto_table_nonyomi_self",
+          "row": 6,
+          "column": 1
+        },
+        "635191": {
+          "role": "P6M11_P6_K2a_TABLE_YOMI_V1_auto_table_yomi_col3_foreign",
+          "row": 15,
+          "column": 2
+        },
+        "637195": {
+          "role": "P6M11_P6_K2a_TABLE_YOMI_V1_auto_table_yomi_col3_foreign",
+          "row": 2,
+          "column": 2
+        },
+        "637199": {
+          "role": "P6M11_P6_K2a_TABLE_YOMI_V1_auto_table_yomi_col3_foreign",
+          "row": 5,
+          "column": 2
+        },
+        "650148": {
+          "role": "P6M11_P6_K2a_TABLE_YOMI_V1_auto_table_yomi_col1_foreign",
+          "row": 1,
+          "column": 0
+        },
+        "650234": {
+          "role": "P6M11_P6_K2a_TABLE_YOMI_V1_auto_table_yomi_col1_foreign",
+          "row": 1,
+          "column": 0
+        },
+        "650244": {
+          "role": "P6M11_P6_K2a_TABLE_YOMI_V1_auto_table_yomi_col1_foreign",
+          "row": 8,
+          "column": 0
+        },
+        "650245": {
+          "role": "P6M11_P6_K2a_TABLE_YOMI_V1_auto_table_yomi_col1_foreign",
+          "row": 9,
+          "column": 0
+        },
+        "650254": {
+          "role": "P6M11_P6_K2a_TABLE_YOMI_V1_auto_table_yomi_col1_foreign",
+          "row": 1,
+          "column": 0
+        },
+        "650264": {
+          "role": "P6M11_P6_K2a_TABLE_YOMI_V1_auto_table_yomi_col1_foreign",
+          "row": 8,
+          "column": 0
+        },
+        "650265": {
+          "role": "P6M11_P6_K2a_TABLE_YOMI_V1_auto_table_yomi_col1_foreign",
+          "row": 9,
+          "column": 0
+        },
+        "650271": {
+          "role": "P6M11_P6_K2a_TABLE_YOMI_V1_auto_table_yomi_col1_foreign",
+          "row": 1,
+          "column": 0
+        },
+        "650281": {
+          "role": "P6M11_P6_K2a_TABLE_YOMI_V1_auto_table_yomi_col1_foreign",
+          "row": 8,
+          "column": 0
+        },
+        "650282": {
+          "role": "P6M11_P6_K2a_TABLE_YOMI_V1_auto_table_yomi_col1_foreign",
+          "row": 9,
+          "column": 0
+        },
+        "650287": {
+          "role": "P6M11_P6_K2a_TABLE_YOMI_V1_auto_table_yomi_col1_foreign",
+          "row": 11,
+          "column": 0
+        },
+        "650409": {
+          "role": "P6M11_P6_K2a_TABLE_YOMI_V1_auto_table_yomi_col1_foreign",
+          "row": 1,
+          "column": 0
+        },
+        "650434": {
+          "role": "P6M11_P6_K2a_TABLE_YOMI_V1_auto_table_yomi_col1_foreign",
+          "row": 1,
+          "column": 0
+        },
+        "650446": {
+          "role": "P6M11_P6_K2a_TABLE_YOMI_V1_auto_table_yomi_col1_foreign",
+          "row": 6,
+          "column": 0
+        },
+        "650460": {
+          "role": "P6M11_P6_K2a_TABLE_YOMI_V1_auto_table_yomi_col1_foreign",
+          "row": 11,
+          "column": 0
+        },
+        "656159": {
+          "role": "P6M11_P6_K2a_TABLE_YOMI_V1_auto_table_yomi_col3_foreign",
+          "row": 8,
+          "column": 2
+        },
+        "656160": {
+          "role": "P6M11_P6_K2a_TABLE_YOMI_V1_auto_table_yomi_col3_foreign",
+          "row": 9,
+          "column": 2
+        },
+        "717729": {
+          "role": "P6M11_P6_K2a_TABLE_YOMI_V1_auto_table_yomi_col1_foreign",
+          "row": 4,
+          "column": 0
+        },
+        "717730": {
+          "role": "P6M11_P6_K2a_TABLE_YOMI_V1_auto_table_yomi_col1_foreign",
+          "row": 4,
+          "column": 0
+        },
+        "717731": {
+          "role": "P6M11_P6_K2a_TABLE_YOMI_V1_auto_table_yomi_col1_foreign",
+          "row": 4,
+          "column": 0
+        },
+        "717732": {
+          "role": "P6M11_P6_K2a_TABLE_YOMI_V1_auto_table_yomi_col1_foreign",
+          "row": 4,
+          "column": 0
+        },
+        "772754": {
+          "role": "P6M11_P6_K2b_TABLE_NONYOMI_V1_auto_table_nonyomi_self",
+          "row": 2,
+          "column": 1
+        },
+        "772779": {
+          "role": "P6M11_P6_K2b_TABLE_NONYOMI_V1_auto_table_nonyomi_self",
+          "row": 1,
+          "column": 0
+        },
+        "772780": {
+          "role": "P6M11_P6_K2b_TABLE_NONYOMI_V1_auto_table_nonyomi_self",
+          "row": 2,
+          "column": 0
+        },
+        "772781": {
+          "role": "P6M11_P6_K2b_TABLE_NONYOMI_V1_auto_table_nonyomi_self",
+          "row": 3,
+          "column": 0
+        },
+        "772782": {
+          "role": "P6M11_P6_K2b_TABLE_NONYOMI_V1_auto_table_nonyomi_self",
+          "row": 4,
+          "column": 0
+        },
+        "772783": {
+          "role": "P6M11_P6_K2b_TABLE_NONYOMI_V1_auto_table_nonyomi_self",
+          "row": 5,
+          "column": 0
+        },
+        "777839": {
+          "role": "P6M11_P6_K2a_TABLE_YOMI_V1_auto_table_yomi_col3_foreign",
+          "row": 249,
+          "column": 3
+        },
+        "797508": {
+          "role": "P6M11_P6_K2a_TABLE_YOMI_V1_auto_table_yomi_col1_foreign",
+          "row": 2,
+          "column": 0
+        },
+        "797517": {
+          "role": "P6M11_P6_K2a_TABLE_YOMI_V1_auto_table_yomi_col1_foreign",
+          "row": 4,
+          "column": 0
+        },
+        "799510": {
+          "role": "P6M11_P6_K2a_TABLE_YOMI_V1_auto_table_yomi_col3_foreign",
+          "row": 19,
+          "column": 2
+        },
+        "799512": {
+          "role": "P6M11_P6_K2a_TABLE_YOMI_V1_auto_table_yomi_col3_foreign",
+          "row": 19,
+          "column": 2
+        },
+        "830278": {
+          "role": "P6M11_P6_K2b_TABLE_NONYOMI_V1_auto_table_nonyomi_self",
+          "row": 2,
+          "column": 0
+        },
+        "882379": {
+          "role": "P6M11_P6_K2b_TABLE_NONYOMI_V1_auto_table_nonyomi_self",
+          "row": 1,
+          "column": 0
+        },
+        "882380": {
+          "role": "P6M11_P6_K2b_TABLE_NONYOMI_V1_auto_table_nonyomi_self",
+          "row": 2,
+          "column": 0
+        },
+        "882383": {
+          "role": "P6M11_P6_K2b_TABLE_NONYOMI_V1_auto_table_nonyomi_self",
+          "row": 5,
+          "column": 0
+        },
+        "882385": {
+          "role": "P6M11_P6_K2b_TABLE_NONYOMI_V1_auto_table_nonyomi_self",
+          "row": 7,
+          "column": 0
+        }
+      },
+      "prose_rows_in_table_cells": {},
+      "spec_vs_source_text_checked": 1036
+    },
+    "v2_engine": {
+      "engine_sig": "ae5837d60f7e2a99",
+      "part_node_coords_carried_from_r355": [
+        "324AC0000000174_20260624_508AC0000000046/2#ただし書",
+        "344AC0000000038_20261124_508AC0000000023/51/1#後段",
+        "409AC0000000049_20261124_508AC0000000023/179/1#後段"
+      ],
+      "part_node_coords_all_verified": [
+        "324AC0000000174_20260624_508AC0000000046/2#ただし書",
+        "344AC0000000038_20261124_508AC0000000023/51/1#後段",
+        "409AC0000000049_20261124_508AC0000000023/179/1#後段"
+      ]
+    },
+    "w356_regression_sha256": "cad5cb01e0a5a76cff75d5216ebbe2fba3c4d709b877cef1e178f3c49f986fc5",
+    "w354_regression_sha256": "3ca746b814ced9903094bb5b6f0624e15a33659b6e3b96a8eba21ff5ff1e892d",
+    "w352_regression_sha256": "000e40796e40284c9d6a3fa43afd3e2e81a165f425a3f6f9816a6902cd4f66b4",
+    "w350_regression_sha256": "2d9d6d4261d9ad024acc0963f471b07af872f267e5724febd315c2e7a36035d7",
+    "w349_regression_sha256": "f80a6c071f7d8d9219ad1c554916248df5265396e96bca525f534abd748cd2ad",
+    "w348_regression_sha256": "3194acc692a4852f5a489145d67c478444db07c13f7d9860439c7b59ea9a24f5",
+    "w347_regression_sha256": "61552ffbaccdefe5bb750bbcc80e213391f9633619bc6d8126e3c1a1e183832f",
+    "w346_regression_sha256": "f32248dbf60e9bfcc4e31a67f332c9b2805835ef84bcacc85cd8e5402617c6f7",
+    "w345_regression_sha256": "6d71b3c0e61bdafb83f181ec7a9da9942f7127b97725039ab1c0b11ed3a1597a",
+    "w344_regression_sha256": "19c70e4b0447ec6cc27ff1c623166affe1e0eda3f1ad8ca0234ff37cd04213b5",
+    "w343_regression_sha256": "94cfcf8187283f28cebedc994495fd696d9ed1220ba330c04423a8327bd9813c",
+    "w342_regression_sha256": "94f8f286bb635555843233f10cab45cae9a48f606c2e6841dec6593d377804d5",
+    "w341_regression_sha256": "17aa7ca71ef1135656614fa91d74a72039d7171d169826dcd6e4654021d23b2a",
+    "w340_regression_sha256": "37366e20e213e91ec45e5e40bef40afb12e9059a790d70dcc3dffff4b626bcbb",
+    "w339_regression_sha256": "e4618250bc9fc71585f3766fa836b4368dceb73866b9117aed7048f5e9f21e9c",
+    "w338_regression_sha256": "f898b43536c74b08f19ec8235e8e191e11944a912645e2a2a6bc977579eab75c",
+    "w337_regression_sha256": "a1ee9cdb64cb8926470143e392070fac813ac5ebada10e509b788dcb2040e848",
+    "w336_regression_sha256": "3982c6231b815df7396a28796e583a393b1ab553054cc887202b72f5d67c4bf3",
+    "w335_regression_sha256": "64cdf2fdc0be9aeba7689749e6f7bc5190d6e7a169affd42ffbee0046d1d059c",
+    "w334_regression_sha256": "f39df7f16ba50a9a25781ecd67682b01a07a6243f51a9d43affec5f50cbe29b0",
+    "w333_regression_sha256": "3f14e92d26a55c9cded371440e411cdf986c040162e13dd18c3a72ff41ac2088",
+    "w332_regression_sha256": "633a5288ef79bd7c96c89d57a6911b48e67468b451d86b0e26a53bbd8bfe605f",
+    "w331_regression_sha256": "18ea9114b9fbc836ffe40defd6a646f86031fb152b790a96c74471c342e1edb5",
+    "w330_regression_sha256": "2a4aa54775739ad36801ef990f34af8105a648638be09b037f136af3884ec447",
+    "w329_regression_sha256": "982592ad45101ebb646979041e1681e719624539ec9c9d3b392620367783dd99",
+    "w328_regression_sha256": "57da2fbfb1a4e11361077ad6e598d0cd030654c3078629557e90141119ccda2c",
+    "w327_regression_sha256": "38c808e106d21fbe5854a20b393d992d282e212e0541537b3b42ce660b1dbc69",
+    "w326_regression_sha256": "7bf2ad674c459bd3bc4797d3ffa2e13cc3ad148a225d80bb4563d0d30d231f30",
+    "w325_regression_sha256": "16927552e84b676f9a4ed009ccef057ee6d28324cbe997d4e0aed7149c109e5f",
+    "w324_regression_sha256": "67cd4ec138e5576a5a56b1d9bc1c4b5404083c8a5d73f61eaab69560e62a0ea2",
+    "w323_regression_sha256": "1f824b1c89c65a1ccec1391c27346a3c00469c2041669903d58241d44ec1f4cf",
+    "w322_regression_sha256": "3a979d7bf1789bf06b7bb782bae23adcd0a0ccb710b3755765977f9fee7d6917",
+    "w321_regression_sha256": "b4c45da92f58bb7f2acf34c9a2dcf4cc396d9eff376b52adb2475d8b70c89292",
+    "w320_regression_sha256": "5a26f923957b34289e9247e6ccb61114c88fa4e85a7e120e5251730f49e0bd72",
+    "w319_regression_sha256": "3d73484c8a608f8b9caabb0f93fcbf3c5e63f422a6ddf598ca1f7ba902233453",
+    "w318_regression_sha256": "4c16ed8dec3c4cd737974ad34edaccb154d9560a8472146461f532f9417cd254",
+    "w317_regression_sha256": "feeb6756658f3701ac2104aa9e9671db12934067380227b3b26394ad5d7de418",
+    "w316_regression_sha256": "4a49f38a6f0600c9cea01c7eaa5db8fb6321cb4660e653d8958feb99a9401455",
+    "hold_reason_jp_keyerror_probe": {
+      "codes_checked": 329,
+      "missing": 0,
+      "unknown_codes_raise_keyerror": 3,
+      "added_p6a_codes": [
+        "ec205x_adjacent_sibling_para_shift"
+      ]
+    },
+    "negative_tests_rejected": [
+      "anchor:item",
+      "anchor:para",
+      "anchor:pinned_version_injected",
+      "anchor:shared_title_unpinned",
+      "anchor:title",
+      "anchor:url",
+      "dup_title_pin:448026:carried_pin_removed",
+      "dup_title_pin:859986:law_num_blank",
+      "dup_title_pin:859986:law_num_missing",
+      "dup_title_pin:859986:law_num_mutated",
+      "dup_title_pin:859986:law_num_of_884095",
+      "dup_title_pin:859986:law_num_of_other_pinned_law",
+      "dup_title_pin:859986:law_num_of_other_same_title_law",
+      "dup_title_pin:859986:pin_removed",
+      "dup_title_pin:859986:target_and_url_of_other_same_title_law",
+      "dup_title_pin:859986:target_law_id_of_other_same_title_law",
+      "dup_title_pin:859986:url_law_id_of_other_same_title_law",
+      "dup_title_pin:859986:url_rev_mutated",
+      "dup_title_pin:884095:law_num_blank",
+      "dup_title_pin:884095:law_num_missing",
+      "dup_title_pin:884095:law_num_mutated",
+      "dup_title_pin:884095:law_num_of_859986",
+      "dup_title_pin:884095:law_num_of_other_same_title_law",
+      "dup_title_pin:884095:pin_removed",
+      "dup_title_pin:884095:target_and_url_of_other_same_title_law",
+      "dup_title_pin:884095:target_law_id_of_other_same_title_law",
+      "dup_title_pin:884095:url_law_id_of_other_same_title_law",
+      "dup_title_pin:884095:url_rev_mutated",
+      "ec10:article5_anchor_injected",
+      "ec10:article5_node_injected",
+      "ec10_carried:200743:article5_anchor",
+      "ec10_carried:200750:article5_anchor",
+      "ec10_carried:200762:article5_anchor",
+      "ec10_carried:200767:article5_anchor",
+      "ec10_carried:200899:article5_anchor",
+      "ec10_carried:200906:article5_anchor",
+      "ec10_carried:200925:article5_anchor",
+      "ec10_carried:200930:article5_anchor",
+      "ec10_carried:200969:article5_anchor",
+      "ec10_carried:200976:article5_anchor",
+      "ec10_carried:200995:article5_anchor",
+      "ec10_carried:201000:article5_anchor",
+      "ec10_carried:201042:article5_anchor",
+      "ec10_carried:201049:article5_anchor",
+      "ec10_carried:201069:article5_anchor",
+      "ec10_carried:201074:article5_anchor",
+      "ec10_carried:201120:article5_anchor",
+      "ec10_carried:201127:article5_anchor",
+      "ec10_carried:201147:article5_anchor",
+      "ec10_carried:201152:article5_anchor",
+      "ec10_carried:210163:article5_anchor",
+      "ec10_carried:321864:article5_anchor",
+      "ec10_carried:323434:article5_anchor",
+      "ec10_carried:508033:article5_anchor",
+      "ec10_carried:508069:article5_anchor",
+      "ec10_carried:508070:article5_anchor",
+      "ec10_carried:676219:article5_anchor",
+      "orig_suppl:anchor_heads_S9_removed",
+      "orig_suppl:layer_flip_to_main",
+      "orig_suppl:node_item_missing",
+      "orig_suppl_r342:heads_S2_removed",
+      "orig_suppl_r342:heads_S3_removed",
+      "orig_suppl_r342:heads_S4_removed",
+      "orig_suppl_r342:heads_S5_removed",
+      "orig_suppl_r342:layer_flip_to_main",
+      "orig_suppl_r342:node_S999_injected",
+      "orig_suppl_r357:597059:article_S999",
+      "orig_suppl_r357:597059:heads_S6_removed",
+      "orig_suppl_r357:597059:layer_flip_to_main",
+      "orig_suppl_r357:597059:para_999",
+      "orig_suppl_v1_carried:13423:heads_S4_removed",
+      "orig_suppl_v1_carried:288277:heads_S5_removed",
+      "orig_suppl_v1_carried:355108:heads_S3_removed",
+      "orig_suppl_v1_carried:356400:heads_S3_removed",
+      "orig_suppl_v1_carried:356401:heads_S4_removed",
+      "orig_suppl_v1_carried:399811:heads_S17_removed",
+      "orig_suppl_v1_carried:405445:heads_S4_removed",
+      "orig_suppl_v1_carried:422810:heads_S6_removed",
+      "orig_suppl_v1_carried:422811:heads_S7_removed",
+      "orig_suppl_v1_carried:530873:heads_S5_removed",
+      "orig_suppl_v1_carried:530874:heads_S26_removed",
+      "orig_suppl_v1_carried:544136:heads_S4_removed",
+      "orig_suppl_v1_carried:594354:heads_S8_removed",
+      "orig_suppl_v1_carried:597007:heads_S6_removed",
+      "orig_suppl_v1_carried:597123:heads_S6_removed",
+      "orig_suppl_v1_carried:709038:heads_S45_removed",
+      "orig_suppl_v1_carried:709039:heads_S46_removed",
+      "orig_suppl_v1_carried:751452:heads_S47_removed",
+      "orig_suppl_v1_carried:803189:heads_S8_removed",
+      "orig_suppl_v1_carried:803253:heads_S8_removed",
+      "orig_suppl_v1_carried:804482:heads_S3_removed",
+      "orig_suppl_v1_carried:804493:heads_S4_removed",
+      "orig_suppl_v1_carried:855667:heads_S17_removed",
+      "orig_suppl_v1_carried:864543:heads_S17_removed",
+      "v1:bogus_empty_v2_payload",
+      "v2:deleted_node_interpolated:11462:11",
+      "v2:deleted_node_interpolated:11463:11",
+      "v2:deleted_node_interpolated:137512:35",
+      "v2:deleted_node_interpolated:1453:54",
+      "v2:deleted_node_interpolated:1454:54",
+      "v2:deleted_node_interpolated:156815:64",
+      "v2:deleted_node_interpolated:156816:64",
+      "v2:deleted_node_interpolated:168615:16_11",
+      "v2:deleted_node_interpolated:168616:16_11",
+      "v2:deleted_node_interpolated:205079:51",
+      "v2:deleted_node_interpolated:209299:51",
+      "v2:deleted_node_interpolated:209300:51",
+      "v2:deleted_node_interpolated:240920:64",
+      "v2:deleted_node_interpolated:240921:64",
+      "v2:deleted_node_interpolated:265556:49",
+      "v2:deleted_node_interpolated:265557:49",
+      "v2:deleted_node_interpolated:265608:49",
+      "v2:deleted_node_interpolated:265609:49",
+      "v2:deleted_node_interpolated:265721:49",
+      "v2:deleted_node_interpolated:265722:49",
+      "v2:deleted_node_interpolated:273942:44",
+      "v2:deleted_node_interpolated:273943:44",
+      "v2:deleted_node_interpolated:273945:58",
+      "v2:deleted_node_interpolated:273946:58",
+      "v2:deleted_node_interpolated:291254:157",
+      "v2:deleted_node_interpolated:291254:158",
+      "v2:deleted_node_interpolated:291255:157",
+      "v2:deleted_node_interpolated:291255:158",
+      "v2:deleted_node_interpolated:3212:9",
+      "v2:deleted_node_interpolated:329752:6/1/34",
+      "v2:deleted_node_interpolated:344836:42_7",
+      "v2:deleted_node_interpolated:344837:42_7",
+      "v2:deleted_node_interpolated:3516:10_3",
+      "v2:deleted_node_interpolated:3572:10_3",
+      "v2:deleted_node_interpolated:3600:10_3",
+      "v2:deleted_node_interpolated:3601:10_3",
+      "v2:deleted_node_interpolated:3607:10_3",
+      "v2:deleted_node_interpolated:3608:10_3",
+      "v2:deleted_node_interpolated:427500:4_5/2/25",
+      "v2:deleted_node_interpolated:46494:108_4",
+      "v2:deleted_node_interpolated:46495:108_4",
+      "v2:deleted_node_interpolated:465951:80",
+      "v2:deleted_node_interpolated:66788:4/1/2",
+      "v2:deleted_node_interpolated:66797:4/1/2",
+      "v2:deleted_node_interpolated:735272:2/1/30",
+      "v2:deleted_node_interpolated:735272:2/1/35",
+      "v2:deleted_node_interpolated:735272:2/1/52",
+      "v2:deleted_node_interpolated:735272:2/1/64",
+      "v2:deleted_node_interpolated:789734:11",
+      "v2:deleted_node_interpolated:789735:11",
+      "v2:deleted_node_interpolated:79672:72_2/10/4",
+      "v2:deleted_node_interpolated:803876:24",
+      "v2:deleted_node_interpolated:803876:26_10",
+      "v2:deleted_node_interpolated:803876:26_11",
+      "v2:deleted_node_interpolated:803876:26_5",
+      "v2:deleted_node_interpolated:803876:26_6",
+      "v2:deleted_node_interpolated:803876:26_7",
+      "v2:deleted_node_interpolated:803876:26_8",
+      "v2:deleted_node_interpolated:803876:26_9",
+      "v2:duplicate_node",
+      "v2:empty_nodes",
+      "v2:node_article_missing",
+      "v2:node_item_missing",
+      "v2:node_item_without_para",
+      "v2:node_para_missing",
+      "v2:part_label_unverified",
+      "v2:part_node_unverified",
+      "v2:part_後段_moved_to_para2:604357",
+      "v2:part_後段_moved_to_para2:604368",
+      "v2:part_後段_relabelled_ただし書:604357",
+      "v2:part_後段_relabelled_ただし書:604368",
+      "v2:part_後段_relabelled_前段:604357",
+      "v2:part_後段_relabelled_前段:604368",
+      "v2:part_後段_relabelled_本文:604357",
+      "v2:part_後段_relabelled_本文:604368",
+      "v2:part_後段_unverified_row",
+      "v2:schema_version_mismatch",
+      "v2:skipped_overlaps_node",
+      "v2:unknown_structure_class",
+      "v2:v2_payload_dropped_but_schema2"
+    ],
+    "published_head_entries_kept": {},
+    "head_entries_added": 298,
+    "nonstandard_destination_article_titles": {},
+    "backward_compat": {
+      "round356_rows_byte_unchanged": true,
+      "round357_minus_p6m11_rows_regzip_equals_round356_bin": true,
+      "r351_r353_r355_retracted_71_still_open": true,
+      "r352_held_16_still_open": true,
+      "r354_held_27_still_open": true,
+      "r356_held_5_still_open": true,
+      "cohort_260046_tracked_outside_only_523505": true,
+      "r337_to_r343_v2_rows_valid": 6572,
+      "carried_v1_orig_suppl_rows_valid": 24,
+      "carried_ec10_rows_valid": 27,
+      "resolved_tsv_columns_equal_r355": true
+    }
+  },
+  "sha256": {
+    "Round358.lean": "834e3f3980c8227ce0b537ee4363e48d11f6ad830015093703dbd2d6dbb8f038",
+    "open358": "650b687cfadd02cf8d9033d00a669dea9f54d2c7ecb4be94f33c6f6762555ba9",
+    "pending358": "67a31fbafe2bba30b154b2232b9f33ac0850382401d49ea0413c9d0972ad4fe0",
+    "round358": "29d8038580344b6242d2c60582f86795f6205afd9172c8b9b4fd8ae3211a0227",
+    "round358heads": "c1b78c6fb520db1adf78f637f419ffac0d03a4926e9af9177c795aab50860d6f",
+    "erratum358.json": "0707ba3c88b7bde71ea8e50dec780b976e3cbe6099c8fd6aa32e495324de530f",
+    "erratum358.tsv": "3f6fceb723e26cffa02cce0a1101edf4d3b3375116816e9ccaa32d6bd4216513",
+    "ROUND358.md": "8ce7453daf3bb60c6987989673409b90f5681131edad8277c94dd26951b296ea",
+    "parent_inputs": {
+      "pending357.tsv": "36c5da09d9a2f4ef9b9895143ccd460b5865ef045ae58b703f1aa19e4bf1b03d",
+      "open357.bin": "9a4d23cc3c161ae2805ba9af2d2696249189539a6a3a0e0eb52c03ff9f0c7ff9",
+      "round357.bin": "fbfa93445fee465e975f366ff2b70da2f1394b4005b7e4c0b69ccf8e717908ac",
+      "round357heads.bin": "c1b78c6fb520db1adf78f637f419ffac0d03a4926e9af9177c795aab50860d6f",
+      "ROUND357.manifest.json": "0c9baf20356bd840887fdd9ae8c09d63df5e08573afb62d869dbe600b4bf52ac"
+    }
+  }
+}

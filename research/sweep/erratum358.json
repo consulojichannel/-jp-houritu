@@ -1,0 +1,458 @@
+{
+ "round": 358,
+ "title": "第358次 訂正台帳（既公開1件の撤回、2件の独立確認）",
+ "decision": "オーナー承認（全部：0-FP最優先・専用訂正ラウンド先行。既公開欠陥は全面撤回）",
+ "accepted_new": 0,
+ "retracted": 1,
+ "guard_counts": {
+  "EC#206x": 1
+ },
+ "conservation": {
+  "round357": 195191,
+  "open357": 92978,
+  "round358": 195190,
+  "open358": 92979,
+  "total": 288169
+ },
+ "audit_source": "independent_item2_0950_phase6b_port_spec (erratum3_audit.tsv / .json; 3 rows); re-derived independently in review3_dual_xml.py",
+ "rows": [
+  {
+   "ID": "JP261214-687280",
+   "i": "687280",
+   "status": "unresolved",
+   "resolution": null,
+   "action": "retracted_to_open",
+   "retracted_in_round": 358,
+   "scope": "named_r356_r357_handover",
+   "guard": "EC#206x",
+   "defect_class": "article_shift",
+   "defect_class_jp": "条ズレ（用語が別の条にある）",
+   "published_round": 347,
+   "published_group": "W347-03",
+   "withdrawn_target_jp": "地方環境局組織規則第14条第6号",
+   "reason_jp": "「において同じ」とされた用語が引用先の条に無く、同じ法令の別の条（条の繰下げ後の番号）にある",
+   "evidence_location_jp": "地方環境局組織規則第15条第6号",
+   "review_note": "第13条・第14条の「第十四条第N号において同じ」5か所（13条2号・5号・8号・14号、14条25号）は、いずれも用語が第14条第N号に無く第15条第N号にある。第14条（野生生物課）の前に新しい条が入った後、参照の条番号が繰り下げられていない。687258・687266・687271・687313はR355で撤回済みで、687280は残る1件。",
+   "sibling_shift_check": [
+    {
+     "source_article": "13",
+     "term": "保全事業",
+     "cited_item": "1",
+     "in_14": false,
+     "in_15": true
+    },
+    {
+     "source_article": "13",
+     "term": "生態系維持回復事業",
+     "cited_item": "2",
+     "in_14": false,
+     "in_15": true
+    },
+    {
+     "source_article": "13",
+     "term": "公園事業",
+     "cited_item": "5",
+     "in_14": false,
+     "in_15": true
+    },
+    {
+     "source_article": "13",
+     "term": "生態系維持回復事業",
+     "cited_item": "6",
+     "in_14": false,
+     "in_15": true
+    },
+    {
+     "source_article": "14",
+     "term": "保全事業",
+     "cited_item": "10",
+     "in_14": false,
+     "in_15": true
+    }
+   ],
+   "withdrawn_record": {
+    "ID": "JP261214-687280",
+    "元": "417M60001000019",
+    "元条": "13",
+    "前後": "自然公園法第三十八条第一項に規定する生態系維持回復事業計画をいう。）の決定及び生態系維持回復事業（同法第二条第七号に規定する生態系維持回復事業をいう。第十四条第六号において同じ。）の実施に関すること（自然環境整備課の所掌に属するものを除く。）。\n自然公園法第二章第五節の二の規定による国立",
+    "位置": 1694,
+    "先条": "14",
+    "附則": 0,
+    "ordinal": 215621,
+    "区分": "W347-03",
+    "規則": "Phase6A括弧内自法",
+    "根拠": "第13条第1項本文。区画7818 417M60001000019第13条Phase6A括弧内自法（P6M04 Schema v1 P6M04_P6_K4a_PAREN_V1_auto_self_pd1：括弧内（pd≥1）の裸参照を外括弧所有者検証（EC#166）の上で解決・所有者判定「括弧深度1の自法帰属」・2系統（Track P：sources.sqlite＋正規表現／Track I：laws.zip＋非正規表現コードポイント走査）がそれぞれ固定版XMLから参照先法令・条項を独立再導出し一致・EC#1-EC#191統一ガード全通過・対象単位実在・Primary/Independent完全一致）。地方環境局組織規則第十四条第六号。",
+    "元出典": "https://laws.e-gov.go.jp/law/417M60001000019/20260701_508M60001000019",
+    "先": "417M60001000019",
+    "先出典": "https://laws.e-gov.go.jp/law/417M60001000019/20260701_508M60001000019",
+    "先名称": "地方環境局組織規則",
+    "先番号": "平成十七年環境省令第十九号",
+    "照合版": "収録版",
+    "直結項": "",
+    "直結号": "6",
+    "API": "https://laws.e-gov.go.jp/api/2/law_data/417M60001000019_20260701_508M60001000019?response_format=json&law_full_text_format=xml",
+    "元XML_SHA256": "3bb9560dfe2a96f787967726d969a9028d71d843df3e37e537f0189e410dae10",
+    "取得": "2026-12-15T00:26:28.309326+00:00",
+    "先API": "https://laws.e-gov.go.jp/api/2/law_data/417M60001000019_20260701_508M60001000019?response_format=json&law_full_text_format=xml",
+    "先XML_SHA256": "3bb9560dfe2a96f787967726d969a9028d71d843df3e37e537f0189e410dae10",
+    "先取得": "2026-12-15T00:26:28.309326+00:00",
+    "方式": "Phase6A括弧内自法",
+    "結果": "存在"
+   },
+   "primary_xml_evidence": {
+    "source_law": "417M60001000019",
+    "source_title": "地方環境局組織規則",
+    "source_rev": "417M60001000019_20260701_508M60001000019",
+    "source_article": "13",
+    "sweep_pos": 1694,
+    "published_target": {
+     "law": "417M60001000019",
+     "title": "地方環境局組織規則",
+     "rev": "417M60001000019_20260701_508M60001000019",
+     "suppl": 0,
+     "article": "14",
+     "para": "",
+     "item": "6"
+    },
+    "api": {
+     "source_sha256": "3bb9560dfe2a96f787967726d969a9028d71d843df3e37e537f0189e410dae10",
+     "citation_context": "国立公園における生態系維持回復事業計画（自然公園法第三十八条第一項に規定する生態系維持回復事業計画をいう。）の決定及び生態系維持回復事業（同法第二条第七号に規定する生態系維持回復事業をいう。第十四条第六号において同じ。）の実施に関すること（自然環境整備課の所掌に属するものを除く。）。",
+     "citation_literal": "第十四条第六号",
+     "named_articles": [
+      "14"
+     ],
+     "term": "生態系維持回復事業",
+     "aliases": [],
+     "published_unit_text": "六特定国内種事業（種の保存法第三十条第一項に規定する特定国内種事業をいう。）並びに特定国際種事業（種の保存法第三十三条の二第一項に規定する特定国際種事業をいう。）及び特別国際種事業（種の保存法第三十三条の六第一項に規定する特別国際種事業をいう。）に関すること。",
+     "term_absent_from_published_unit": true,
+     "term_absent_from_published_article": true,
+     "articles_containing_term": {
+      "生態系維持回復事業": [
+       "13",
+       "15"
+      ]
+     },
+     "shift_candidates": [
+      "15"
+     ],
+     "articles_defining_the_word_themselves": [],
+     "decision": "RETRACT",
+     "evidence_location": {
+      "law": "417M60001000019",
+      "article": "15",
+      "para": "",
+      "item": "6"
+     },
+     "evidence_unit_text": "六国立公園における生態系維持回復事業に係る施設の整備等に関すること。",
+     "sibling_shift_check": [
+      {
+       "source_article": "13",
+       "term": "保全事業",
+       "cited_item": "1",
+       "in_14": false,
+       "in_15": true
+      },
+      {
+       "source_article": "13",
+       "term": "生態系維持回復事業",
+       "cited_item": "2",
+       "in_14": false,
+       "in_15": true
+      },
+      {
+       "source_article": "13",
+       "term": "公園事業",
+       "cited_item": "5",
+       "in_14": false,
+       "in_15": true
+      },
+      {
+       "source_article": "13",
+       "term": "生態系維持回復事業",
+       "cited_item": "6",
+       "in_14": false,
+       "in_15": true
+      },
+      {
+       "source_article": "14",
+       "term": "保全事業",
+       "cited_item": "10",
+       "in_14": false,
+       "in_15": true
+      }
+     ],
+     "published_unit_caption": "（野生生物課の所掌事務）",
+     "evidence_article_caption": "（自然環境整備課の所掌事務）"
+    },
+    "legacy": {
+     "source_sha256": "adf239745ff31de1228ef08398fe36c044e5162501ad79caedaaf631642af6a8",
+     "citation_context": "国立公園における生態系維持回復事業計画（自然公園法第三十八条第一項に規定する生態系維持回復事業計画をいう。）の決定及び生態系維持回復事業（同法第二条第七号に規定する生態系維持回復事業をいう。第十四条第六号において同じ。）の実施に関すること（自然環境整備課の所掌に属するものを除く。）。",
+     "citation_literal": "第十四条第六号",
+     "named_articles": [
+      "14"
+     ],
+     "term": "生態系維持回復事業",
+     "aliases": [],
+     "published_unit_text": "六特定国内種事業（種の保存法第三十条第一項に規定する特定国内種事業をいう。）並びに特定国際種事業（種の保存法第三十三条の二第一項に規定する特定国際種事業をいう。）及び特別国際種事業（種の保存法第三十三条の六第一項に規定する特別国際種事業をいう。）に関すること。",
+     "term_absent_from_published_unit": true,
+     "term_absent_from_published_article": true,
+     "articles_containing_term": {
+      "生態系維持回復事業": [
+       "13",
+       "15"
+      ]
+     },
+     "shift_candidates": [
+      "15"
+     ],
+     "articles_defining_the_word_themselves": [],
+     "decision": "RETRACT",
+     "evidence_location": {
+      "law": "417M60001000019",
+      "article": "15",
+      "para": "",
+      "item": "6"
+     },
+     "evidence_unit_text": "六国立公園における生態系維持回復事業に係る施設の整備等に関すること。",
+     "sibling_shift_check": [
+      {
+       "source_article": "13",
+       "term": "保全事業",
+       "cited_item": "1",
+       "in_14": false,
+       "in_15": true
+      },
+      {
+       "source_article": "13",
+       "term": "生態系維持回復事業",
+       "cited_item": "2",
+       "in_14": false,
+       "in_15": true
+      },
+      {
+       "source_article": "13",
+       "term": "公園事業",
+       "cited_item": "5",
+       "in_14": false,
+       "in_15": true
+      },
+      {
+       "source_article": "13",
+       "term": "生態系維持回復事業",
+       "cited_item": "6",
+       "in_14": false,
+       "in_15": true
+      },
+      {
+       "source_article": "14",
+       "term": "保全事業",
+       "cited_item": "10",
+       "in_14": false,
+       "in_15": true
+      }
+     ],
+     "published_unit_caption": "（野生生物課の所掌事務）",
+     "evidence_article_caption": "（自然環境整備課の所掌事務）"
+    },
+    "api_legacy_agree": true
+   },
+   "reopen_condition_jp": "参照元と参照先法令の一次XMLから条・号を改めて導き、「において同じ」の用語が引用先の単位にあることを2系統で確認すること。evidence_location は所在の証拠で、再解決の結果ではない。",
+   "restored_from": {
+    "origin": "snapshot",
+    "pending": "pending346.tsv",
+    "open": "open346.bin",
+    "open_entry_original": [
+     3,
+     "複合語・引用内の出現と別法同番号を排除後に再開"
+    ]
+   },
+   "restored_pending_line": "JP261214-687280\t687280\t通常\t他法と自法の競合",
+   "restored_open_entry": [
+    3,
+    "複合語・引用内の出現と別法同番号を排除後に再開〔第358次訂正　第347次で公開した参照先「地方環境局組織規則第14条第6号」を撤回し、未確定へ戻した。理由　「において同じ」とされた用語が引用先の条に無く、同じ法令の別の条（条の繰下げ後の番号）にある。記録 erratum358.json〕"
+   ]
+  }
+ ],
+ "reviewed_kept": [
+  {
+   "ID": "JP261214-362961",
+   "i": "362961",
+   "decision": "keep_published",
+   "record": {
+    "ID": "JP261214-362961",
+    "元": "346M50000002010",
+    "元条": "8",
+    "前後": "使用済燃料を溶解した液体から核燃料物質その他の有用物質を分離した残りの液体（その放射能が三・七テラベクレル以上のものに限る。）をいう。第十九条の五及び第十九条の十五において同じ。）をガラスにより容器に固型化した物（第十九条の十五において「ガラス固化体」という。）を廃止措置対象施設から搬出した場",
+    "位置": 699,
+    "先条": "19_15",
+    "附則": 0,
+    "ordinal": 109298,
+    "区分": "W346-01",
+    "規則": "Phase6A非読替表自法",
+    "根拠": "第8条第1項の表第7行上欄。区画7581 346M50000002010第8条Phase6A非読替表自法（P6M03 Schema v1 P6M03_P6_K2b_TABLE_NONYOMI_V1_auto_table_nonyomi_self：非読替表・別表セルの条項を所有法令へ解決・所有者判定「非読替表の自法所有」・2系統（Track P：sources.sqlite＋正規表現／Track I：laws.zip＋非正規表現コードポイント走査）がそれぞれ固定版XMLから参照先法令・条項を独立再導出し一致・EC#1-EC#191統一ガード全通過・対象単位実在・Primary/Independent完全一致）。使用済燃料の再処理の事業に関する規則第十九条の十五。",
+    "元出典": "https://laws.e-gov.go.jp/law/346M50000002010/20261201_508M60080000008",
+    "先": "346M50000002010",
+    "先出典": "https://laws.e-gov.go.jp/law/346M50000002010/20261201_508M60080000008",
+    "先名称": "使用済燃料の再処理の事業に関する規則",
+    "先番号": "昭和四十六年総理府令第十号",
+    "照合版": "収録版",
+    "直結項": "",
+    "直結号": "",
+    "API": "https://laws.e-gov.go.jp/api/2/law_data/346M50000002010_20261201_508M60080000008?response_format=json&law_full_text_format=xml",
+    "元XML_SHA256": "6e02346976ec812af06817a0c91efab5fde24b5ba938304c2ce1c35c8a449f82",
+    "取得": "2026-12-15T02:36:03.008789+00:00",
+    "先API": "https://laws.e-gov.go.jp/api/2/law_data/346M50000002010_20261201_508M60080000008?response_format=json&law_full_text_format=xml",
+    "先XML_SHA256": "6e02346976ec812af06817a0c91efab5fde24b5ba938304c2ce1c35c8a449f82",
+    "先取得": "2026-12-15T02:36:03.008789+00:00",
+    "方式": "Phase6A非読替表自法",
+    "結果": "存在"
+   },
+   "term": "特定廃液",
+   "aliases": [
+    "ガラス固化体"
+   ],
+   "named_articles": [
+    "19_5",
+    "19_15"
+   ],
+   "articles_containing_term": {
+    "特定廃液": [
+     "8",
+     "19_5"
+    ],
+    "ガラス固化体": [
+     "8",
+     "16_3"
+    ]
+   },
+   "shift_candidates": [],
+   "articles_defining_the_word_themselves": [
+    "16_3"
+   ],
+   "corroboration": {
+    "19_4_2_item10": "十廃止措置期間中に性能を維持すべき再処理施設（第十九条の五及び第十九条の十五において「性能維持施設」という。）及びその性能並びにその性能を維持すべき期間",
+    "dest_caption": "（旧再処理事業者等に係る廃止措置対象施設の維持等）",
+    "dest_uses": [
+     "性能維持施設",
+     "廃止措置対象施設"
+    ],
+    "16_3_local_definition": "（次号において「ガラス固化体」という。）"
+   },
+   "api_sha256": "6e02346976ec812af06817a0c91efab5fde24b5ba938304c2ce1c35c8a449f82",
+   "legacy_sha256": "b633f42077593682a8ebe14df5582bebc8abd6ab4fe48b4f467f1e595ea9e691",
+   "reason_jp": "用語「特定廃液」と別名「ガラス固化体」は第19条の15に無いが、使う条は第8条・第19条の5（列挙済み）と、自ら「ガラス固化体」を定義する第16条の3だけで、番号の繰下げ先となる条が無い。第19条の4の2第10号も同じ組「第十九条の五及び第十九条の十五」で性能維持施設を定義し、第19条の15はそれを使う。同じ条の改正で語が消えた残りで、参照先は正しい。"
+  },
+  {
+   "ID": "JP261214-112207",
+   "i": "112207",
+   "decision": "keep_published",
+   "record": {
+    "ID": "JP261214-112207",
+    "元": "325M50080000018",
+    "元条": "37_27_7",
+    "前後": "及び連絡線を除く。）の無線設備及び関連情報送出装置（関連情報（デジタル放送の標準方式第三条第一項に規定する関連情報をいう。）を送出する装置をいう。以下第三十七条の二十七の九、第三十七条の二十七の十一の二、第三十七条の二十七の十二、第三十七条の二十七の十五及び第三十七条の二十七の十八において同じ。）から",
+    "位置": 211,
+    "先条": "37_27_9",
+    "附則": 0,
+    "ordinal": 34375,
+    "区分": "W346-06",
+    "規則": "Phase6A括弧内自法",
+    "根拠": "第37条の27条の7第1項本文。区画7542 325M50080000018第37_27_7条Phase6A括弧内自法（P6M03 Schema v1 P6M03_P6_K4a_PAREN_V1_auto_self_pd1：括弧内（pd≥1）の裸参照を外括弧所有者検証（EC#166）の上で解決・所有者判定「括弧深度1の自法帰属」・2系統（Track P：sources.sqlite＋正規表現／Track I：laws.zip＋非正規表現コードポイント走査）がそれぞれ固定版XMLから参照先法令・条項を独立再導出し一致・EC#1-EC#191統一ガード全通過・対象単位実在・Primary/Independent完全一致）。無線設備規則第三十七条の二十七の九。",
+    "元出典": "https://laws.e-gov.go.jp/law/325M50080000018/20261102_508M60000008126",
+    "先": "325M50080000018",
+    "先出典": "https://laws.e-gov.go.jp/law/325M50080000018/20261102_508M60000008126",
+    "先名称": "無線設備規則",
+    "先番号": "昭和二十五年電波監理委員会規則第十八号",
+    "照合版": "収録版",
+    "直結項": "",
+    "直結号": "",
+    "API": "https://laws.e-gov.go.jp/api/2/law_data/325M50080000018_20261102_508M60000008126?response_format=json&law_full_text_format=xml",
+    "元XML_SHA256": "759cb0a053a48770e994d1ae1baf0819e97d3e3ccba25c2d6c9d2a32b002882f",
+    "取得": "2026-12-14T20:35:40.457241+00:00",
+    "先API": "https://laws.e-gov.go.jp/api/2/law_data/325M50080000018_20261102_508M60000008126?response_format=json&law_full_text_format=xml",
+    "先XML_SHA256": "759cb0a053a48770e994d1ae1baf0819e97d3e3ccba25c2d6c9d2a32b002882f",
+    "先取得": "2026-12-14T20:35:40.457241+00:00",
+    "方式": "Phase6A括弧内自法",
+    "結果": "存在"
+   },
+   "term": "関連情報送出装置",
+   "aliases": [],
+   "named_articles": [
+    "37_27_9",
+    "37_27_11_2",
+    "37_27_12",
+    "37_27_15",
+    "37_27_18"
+   ],
+   "articles_containing_term": {
+    "関連情報送出装置": [
+     "37_27_7",
+     "37_27_11_2",
+     "37_27_15",
+     "37_27_18"
+    ]
+   },
+   "shift_candidates": [],
+   "articles_defining_the_word_themselves": [],
+   "corroboration": {
+    "sections": [
+     {
+      "section": "2_8",
+      "title": "第二節の八標準テレビジョン放送、高精細度テレビジョン放送又は超高精細度テレビジョン放送を行う地上基幹放送局（移動受信用地上基幹放送を行うものを除く。）の無線設備",
+      "articles": [
+       "37_27_9",
+       "37_27_10",
+       "37_27_10_2",
+       "37_27_11"
+      ],
+      "first_caption": "（適用の範囲）"
+     },
+     {
+      "section": "2_8_2",
+      "title": "第二節の八の二移動受信用地上基幹放送を行う地上基幹放送局の無線設備",
+      "articles": [
+       "37_27_11_2",
+       "37_27_11_3"
+      ],
+      "first_caption": "（適用の範囲）"
+     },
+     {
+      "section": "2_9",
+      "title": "第二節の九削除",
+      "articles": [
+       "37_27_12:37_27_14"
+      ],
+      "first_caption": ""
+     },
+     {
+      "section": "2_10",
+      "title": "第二節の十一一・七ＧＨｚを超え一二・二ＧＨｚ以下の周波数の電波を使用する標準テレビジョン放送、高精細度テレビジョン放送、超高精細度テレビジョン放送、超短波放送又はデータ放送を行う衛星基幹放送局及び当該衛星基幹放送局と通信を行う地球局の無線設備",
+      "articles": [
+       "37_27_15",
+       "37_27_16",
+       "37_27_17"
+      ],
+      "first_caption": "（適用の範囲）"
+     },
+     {
+      "section": "2_11",
+      "title": "第二節の十一一二・二ＧＨｚを超え一二・七五ＧＨｚ以下の周波数の電波を使用する標準テレビジョン放送、高精細度テレビジョン放送、超高精細度テレビジョン放送、超短波放送又はデータ放送を行う衛星基幹放送局及び当該衛星基幹放送局と通信を行う地球局の無線設備",
+      "articles": [
+       "37_27_18",
+       "37_27_19",
+       "37_27_20"
+      ],
+      "first_caption": "（適用の範囲）"
+     }
+    ],
+    "dest_caption": "（適用の範囲）",
+    "named_deleted": [
+     "37_27_12"
+    ]
+   },
+   "api_sha256": "759cb0a053a48770e994d1ae1baf0819e97d3e3ccba25c2d6c9d2a32b002882f",
+   "legacy_sha256": "442d4d22a11b9f4e184a56a143f505e65b3af84c7cfdebaea28f13fd7e22adbf",
+   "reason_jp": "用語「関連情報送出装置」は第37条の27の9に無いが、使う条は列挙済みの4条だけで、繰下げ先となる条が無い。列挙の5条は各節の冒頭（適用の範囲）の条で、第37条の27の12は節ごと削除済み（列挙が改正後も更新されていない）。第37条の27の9は今も第二節の八の冒頭（適用の範囲）の条で、参照先は正しい。"
+  }
+ ]
+}
