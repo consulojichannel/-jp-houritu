@@ -63,7 +63,7 @@ async function openSnapshot(name, spec) {
 
 function load(n){
  if(!cache.has(n)){
- const job=n==='open355'?openSnapshot(n,{"n":355,"base":160,"baseSHA":"3353a42a4656c39124e99cd14a830655360fde73b9e70170eba817a0361fc559","patchSHA":"414ff0707fec1c738338052611eed657c4b48845653ffe74b12329a66f40f7dc","fullSHA":"7d3e12fdebffb1541196405f62d8e6b774577353cf7a4249c573fab25a293430","pin":"4109e21e7eeb9e8078880b1980a97f2961e949e3"}):fetch('data/'+n+'.bin').then(async r=>{
+ const job=n==='open356'?openSnapshot(n,{"n":356,"base":160,"baseSHA":"3353a42a4656c39124e99cd14a830655360fde73b9e70170eba817a0361fc559","patchSHA":"2d276ebadf14fa4d079846a336a8831c3c9def303e7435d1cce6f6c518836349","fullSHA":"43655017864af2e275117e8b7bc314fc03d48fb6d1d227652a9b38c1d2fc15e0","pin":"b85ae5b181aa8f1f428fadf4bd35c8e6d032befa"}):fetch('data/'+n+'.bin').then(async r=>{
  if(!r.ok)throw Error(n)
  let b=await r.arrayBuffer()
    if(n==='blockamendb'&&Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',b)),x=>x.toString(16).padStart(2,'0')).join('')!=='0a7c58851e02a850b5f629085b3b74e55d85639335b37472b410948689e22640')throw Error('改正附則の照合記録が不一致')
@@ -81,7 +81,7 @@ let evidence={}
 let openReasons={}
 function patched(d,z){
  const entry=d&&openReasons.未確定?.[Number(d.ID.slice(-6))]
- if(entry){const more=openReasons.追補?.[Number(d.ID.slice(-6))]?.追跡;if(more&&!entry[1].includes(more))d={...d,追加確認:'前次追補　'+more+'。 '+d.追加確認};const [test,need]=openReasons.方法と再開条件[entry[0]-1];d={...d,追加確認:'第355次の試行　'+test+' ／ 保留　'+entry[1]+' ／ 再開に必要な資料　'+need+'。 '+d.追加確認}}
+ if(entry){const more=openReasons.追補?.[Number(d.ID.slice(-6))]?.追跡;if(more&&!entry[1].includes(more))d={...d,追加確認:'前次追補　'+more+'。 '+d.追加確認};const [test,need]=openReasons.方法と再開条件[entry[0]-1];d={...d,追加確認:'第356次の試行　'+test+' ／ 保留　'+entry[1]+' ／ 再開に必要な資料　'+need+'。 '+d.追加確認}}
  const v=d&&evidence[Number(d.ID.slice(-6))];if(v&&!z)return {...d,追加確認:v.理由+'。適用時点は未確定。 '+d.追加確認,附則追跡:v};return z?{...d,...z,附則追跡:z.附則追跡||v,規則:z.方式,比較のみ:[],追加確認:(z.再構成?'初回は本則として抽出。'+z.再構成+' 起点の原文「'+(z.起点原文||z.根拠)+'」 ':'')+'確認したのは'+z.照合版+'の番号表です。適用時点や文意は未確定です。'+(z.掲載照合?' 掲載先の追跡（追加計上なし） '+z.掲載照合.理由:'')+(z.附則追跡?' ／ 個別資料の照合　'+z.附則追跡.根拠+' 個別の適用条件は未確定。':'')}:d}
 let Z,C,I,F,U,N,K,S,active,prior,tag='',tabs=[],saved=[],compare=false,serial=0
 const title=k=>C[k]?.title||'未特定',short=(s,n=20)=>s.length>n?s.slice(0,n)+'…':s
@@ -230,7 +230,7 @@ async function openNote(){
 }
 function fail(){$('notice').textContent='読込に失敗しました。接続とIDを確認し再読み込みしてください。'}
 window.addEventListener('unhandledrejection',fail)
-Promise.all(['catalog','register','findings','sweepindex','sweepnotes','round355web','notices','open355'].map(load).concat(load('blockamendb').then(rows=>{amendmentRows=rows}).catch(e=>console.warn('改正附則の補証を表示できません',e)))).then(([c,i,f,u,n,z,ev,why])=>{evidence=ev;openReasons=why;
+Promise.all(['catalog','register','findings','sweepindex','sweepnotes','round356web','notices','open356'].map(load).concat(load('blockamendb').then(rows=>{amendmentRows=rows}).catch(e=>console.warn('改正附則の補証を表示できません',e)))).then(([c,i,f,u,n,z,ev,why])=>{evidence=ev;openReasons=why;
  C=c.laws;I=i;F=f;U=u;N=n;K=i.keys;Z=z;applyFurther(U,Z,K);S=Object.keys(i.states);tabs=[id(674),id(535)]
  try{saved=JSON.parse(localStorage.getItem('law-notes1')||'[]').filter(valid)}catch{}
  $('special').innerHTML=[id(674),id(535),id(64617),...Object.keys(F.cases).map(k=>'case-'+k)].map(k=>link(k)).join('')
