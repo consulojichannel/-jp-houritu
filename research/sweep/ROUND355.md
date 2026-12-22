@@ -1,6 +1,6 @@
 # 第355次　公開済み26件の撤回（訂正専用）
 
-[前次の未確定スナップショット](../../data/open354.bin) ／ [累積差分](https://github.com/consulojichannel/-jp-houritu/blob/ea0b37a56470a8f136c9718f299029f65df7defd/data/round355.bin) ／ [今回の未確定スナップショット](https://github.com/consulojichannel/-jp-houritu/blob/ea0b37a56470a8f136c9718f299029f65df7defd/data/open355.bin) ／ [訂正台帳](erratum355.json)
+[前次の未確定スナップショット](../../data/open354.bin) ／ [累積差分](https://github.com/consulojichannel/-jp-houritu/blob/b73f84ee543c64df97fe3e352ed38e819dfdff56/data/round355.bin) ／ [今回の未確定スナップショット](https://github.com/consulojichannel/-jp-houritu/blob/b73f84ee543c64df97fe3e352ed38e819dfdff56/data/open355.bin) ／ [訂正台帳](erratum355.json)
 
 新規の確定は0件。第354次で加えた検査（EC#204〜206）を公開済みの全行に当て直し、誤りと確認した26件を撤回して未確定へ戻した。他の法令の条を参照元の法令自身の条とした誤りが5件、「において同じ」の用語や引用された規定が別の条・項・号にある誤りが17件、単項の条に「第一項」と書かれた他の省令の複製表記を自法の条とした誤りが4件。正しい参照先への付替えはしていない。過去の回のファイルは変更していない。
 

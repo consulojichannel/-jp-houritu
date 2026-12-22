@@ -1,6 +1,6 @@
 ﻿# 法譜　第124次の再検査
 
-[第123次](ROUND123.md) ／ [累積差分](../../data/round124.bin) ／ [未確定](https://github.com/consulojichannel/-jp-houritu/blob/ea0b37a56470a8f136c9718f299029f65df7defd/data/open124.bin) ／ [反例検査](audit124.py)
+[第123次](ROUND123.md) ／ [累積差分](../../data/round124.bin) ／ [未確定](https://github.com/consulojichannel/-jp-houritu/blob/b73f84ee543c64df97fe3e352ed38e819dfdff56/data/open124.bin) ／ [反例検査](audit124.py)
 
 元260,046件のうち収録版107,524件、制定時限定4,997件、未確定147,525件（別管理373件を含む）。
 
