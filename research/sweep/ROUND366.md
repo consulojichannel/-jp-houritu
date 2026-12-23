@@ -1,6 +1,6 @@
 # 第366次　Phase 6C 第3波 P6C_M03（Schema v1）の正式統合 ― 未確定がはじめて 86,000 件を下回り 85,262 件へ
 
-[前次の未確定スナップショット](../../data/open365.bin) ／ [累積差分](https://github.com/consulojichannel/-jp-houritu/blob/fec779b856bee63ec78c3db85705457b863cb40d/data/round366.bin) ／ [今回の未確定スナップショット](https://github.com/consulojichannel/-jp-houritu/blob/fec779b856bee63ec78c3db85705457b863cb40d/data/open366.bin)
+[前次の未確定スナップショット](../../data/open365.bin) ／ [累積差分](https://github.com/consulojichannel/-jp-houritu/blob/104e7a41b4333f00825ec930a4384585bab3f497/data/round366.bin) ／ [今回の未確定スナップショット](https://github.com/consulojichannel/-jp-houritu/blob/104e7a41b4333f00825ec930a4384585bab3f497/data/open366.bin)
 
 Phase 6C の3つ目の波 `P6C_M03` を公開する（Phase 6C は P6C_M01〜P6C_M04 と P6C_V2_01 の5波）。設計書は design10968〜design11192 の 225 件で、設計書の番号がはじめて design11000 を越えた（うち design11047・design11166 の 2 件は全件保留の監査専用）。同法・同令の先行詞、読替表の上欄・中欄・下欄、読替字句、条内略称、自法定義括弧の参照 **893 件**を Schema v1（単一ノード）として確定した。参照元 223 法令 → 参照先 241 法令、380 の現行固定版（同一法令 230 件・他法令 663 件、すべて本則）。第365次までの行は1バイトも変えていない。未確定は **85,262 件**となり、はじめて 86,000 件を下回った。これで76回連続のリリースとなる。
 

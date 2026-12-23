@@ -1,6 +1,6 @@
 # 第364次　Phase 6C 開幕波 P6C_M01（Schema v1）の正式統合 ― 同法照応・読替表・読替字句の拡張、未確定は 87,050 件へ
 
-[前次の未確定スナップショット](../../data/open363.bin) ／ [累積差分](https://github.com/consulojichannel/-jp-houritu/blob/fec779b856bee63ec78c3db85705457b863cb40d/data/round364.bin) ／ [今回の未確定スナップショット](https://github.com/consulojichannel/-jp-houritu/blob/fec779b856bee63ec78c3db85705457b863cb40d/data/open364.bin)
+[前次の未確定スナップショット](../../data/open363.bin) ／ [累積差分](https://github.com/consulojichannel/-jp-houritu/blob/104e7a41b4333f00825ec930a4384585bab3f497/data/round364.bin) ／ [今回の未確定スナップショット](https://github.com/consulojichannel/-jp-houritu/blob/104e7a41b4333f00825ec930a4384585bab3f497/data/open364.bin)
 
 Phase 6C の最初の波 `P6C_M01` を公開する（Phase 6C は P6C_M01〜P6C_M04 と P6C_V2_01 の5波）。設計書は design10520〜design10742 の 223 件。同法・同令の先行詞（文頭・法令番号除去・表内・前文）、読替表の上欄と中欄、読替字句（同条・同項・後置括弧・定義語の入れ子）、読替表下欄の自法頭部と自法定義括弧の参照 **897 件**を Schema v1（単一ノード）として確定した。参照元 222 法令 → 参照先 225 法令、379 の現行固定版（同一法令 170 件・他法令 727 件、すべて本則）。第363次までの行は1バイトも変えていない。未確定は **87,050 件**となった。これで74回連続のリリースとなる。
 
