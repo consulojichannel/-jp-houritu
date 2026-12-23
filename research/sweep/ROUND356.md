@@ -1,6 +1,6 @@
 # Round 356 formal integration
 
-[前次の未確定スナップショット](../../data/open355.bin) ／ [累積差分](https://github.com/consulojichannel/-jp-houritu/blob/d942dc11ab7d690c6f68d8783bb6f7dfc6286867/data/round356.bin) ／ [今回の未確定スナップショット](https://github.com/consulojichannel/-jp-houritu/blob/d942dc11ab7d690c6f68d8783bb6f7dfc6286867/data/open356.bin)
+[前次の未確定スナップショット](../../data/open355.bin) ／ [累積差分](https://github.com/consulojichannel/-jp-houritu/blob/fec779b856bee63ec78c3db85705457b863cb40d/data/round356.bin) ／ [今回の未確定スナップショット](https://github.com/consulojichannel/-jp-houritu/blob/fec779b856bee63ec78c3db85705457b863cb40d/data/open356.bin)
 
 Formal Lean 4.12.0 proof verified (`Round356.lean` SHA-256 `1319a780ff210ee639106388049dd2be194543ca71cefd31c03a2523c2d22cf7`, `round356.bin` SHA-256 `5fecb0935abd9b9b34aaf7a03883e2c3a0819520a47c7411843c2e360bc69b18`, `open356.bin` SHA-256 `43655017864af2e275117e8b7bc314fc03d48fb6d1d227652a9b38c1d2fc15e0`, `round356heads.bin` SHA-256 `f8c04708037202deb83bb6719334e56357b2cf6d1497376264a230cde10a1dc7`, two independent runs, exit code 0). Parent inputs match the published R355 state (`pending355.tsv` `fc6d43822d85b4c654968716b38155707ad84e00f152f35dae52b0bebe3f5278`, `open355.bin` `7d3e12fdebffb1541196405f62d8e6b774577353cf7a4249c573fab25a293430`, `round355.bin` `4d9ff3b9d027479de47fa2d8dd6969e95e42f0146bb782cd8e6c1fc014516954`).
 
